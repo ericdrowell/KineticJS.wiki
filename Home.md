@@ -18,7 +18,7 @@ You can draw your own shapes or images using the existing canvas API, add event 
 
 ## Tutorials
 
-The official KineticJS tutorials are hosted here: http://www.html5canvastutorials.com/kineticjs/html5-canvas-events-tutorials-introduction-with-kineticjs/
+http://www.html5canvastutorials.com/kineticjs/html5-canvas-events-tutorials-introduction-with-kineticjs/
 
 ## Documentation
 
