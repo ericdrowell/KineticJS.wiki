@@ -24,6 +24,10 @@ The official KineticJS tutorials are hosted here: http://www.html5canvastutorial
 
 http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php
 
+## Examples and Community Demos
+
+http://kineticjs.com/
+
 ## Forum
 
 http://www.kineticjs.com/forum/
