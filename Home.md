@@ -6,9 +6,8 @@ You can draw your own shapes or images using the existing canvas API, add event 
 
 * Object Oriented API
 * Node nesting and event bubbling
-* Support for path detection and pixel detection
+* Support for high performance path detection or pixel detection
 * Layering support
-* High performance path detection
 * Animation support
 * Transition support
 * Drag and drop with configurable constraints and bounds
