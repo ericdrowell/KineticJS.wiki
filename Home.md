@@ -13,7 +13,7 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Drag and drop with configurable constraints and bounds
 * Ready to use shapes including rectangles, circles, images, text, polygons, and many more
 * Custom shapes
-* Internal transformation matrices used for high performance transforms
+* Node transformation matrix mirroring so that all nodes have access to their relative and absolute transformation matrices
 
 ## Tutorials
 
