@@ -13,7 +13,6 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Drag and drop with configurable constraints and bounds
 * Ready to use shapes including rectangles, circles, images, text, polygons, and many more
 * Custom shapes
-* High performance layer rendering
 * Internal transformation matrices used for high performance transforms
 
 ## Tutorials
