@@ -14,7 +14,7 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Ready to use shapes including rectangles, circles, images, text, polygons, and many more
 * Custom shapes
 * Serialization & de-serialization
-* Selector support e.g. _stage.get('#foo')_ and layer.get('.bar');
+* Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
 * Node transformation matrix mirroring so that all nodes have access to their relative and absolute transformation matrices
 
 ## Tutorials
