@@ -17,18 +17,9 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
 * Node transformation matrix mirroring so that all nodes have access to their relative and absolute transformation matrices
 
-## Tutorials
+## Links
 
-http://www.html5canvastutorials.com/kineticjs/html5-canvas-events-tutorials-introduction-with-kineticjs/
-
-## Documentation
-
-http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php
-
-## Examples and Community Demos
-
-http://kineticjs.com/
-
-## Forum
-
-http://www.kineticjs.com/forum/
+[http://www.html5canvastutorials.com/kineticjs/html5-canvas-events-tutorials-introduction-with-kineticjs/](Tutorials)
+[http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php](Documentation)
+[http://kineticjs.com/](Examples and Community Demos)
+[http://www.kineticjs.com/forum/](Forum)
