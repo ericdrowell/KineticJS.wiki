@@ -23,3 +23,4 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * [Documentation](http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php)
 * [Examples and Community Demos](http://kineticjs.com/)
 * [Forum](http://www.kineticjs.com/forum/)
+* [Change Log](http://kineticjs.com/change-log.php)
