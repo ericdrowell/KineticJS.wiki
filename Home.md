@@ -19,6 +19,7 @@ You can draw your own shapes or images using the existing canvas API, add event 
 
 ## Links
 
+* [How it Works](http://www.kineticjs.com/how-it-works.php)
 * [Tutorials](http://www.html5canvastutorials.com/kineticjs/html5-canvas-events-tutorials-introduction-with-kineticjs/)
 * [Documentation](http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php)
 * [Examples and Community Demos](http://kineticjs.com/)
