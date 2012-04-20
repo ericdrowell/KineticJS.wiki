@@ -21,7 +21,8 @@ You can draw your own shapes or images using the existing canvas API, add event 
 
 * Speed
 * Flexibility
-* Familiar API (inspiration from DOM node nesting, CSS, and DOM libraries like jQuery and YUI)
+* Familiar Looking API (for devs with HTML, CSS, JS, and jQuery backgrounds)
+* Easily Extensible
 
 ## Links
 
