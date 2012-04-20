@@ -17,6 +17,12 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
 * Node transformation matrix mirroring so that all nodes have access to their relative and absolute transformation matrices
 
+## Guiding Principles
+
+* Speed
+* Flexibility
+* Familiar API (inspiration from DOM node nesting, CSS, and DOM libraries like jQuery and YUI)
+
 ## Links
 
 * [How it Works](http://www.kineticjs.com/how-it-works.php)
