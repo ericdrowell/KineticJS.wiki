@@ -15,7 +15,6 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Custom shapes
 * Serialization & de-serialization
 * Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
-* Node transformation matrix mirroring
 * Supports desktop and mobile events
    * mousedown
    * mouseup
