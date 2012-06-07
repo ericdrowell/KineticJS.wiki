@@ -6,7 +6,7 @@ You can draw your own shapes or images using the existing canvas API, add event 
 
 * Object Oriented API
 * Node nesting and event bubbling
-* Desktop, mobile, and tablet event support
+* Supports desktop and mobile events
    * mousedown
    * mouseup
    * mouseover
