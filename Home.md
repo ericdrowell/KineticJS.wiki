@@ -6,6 +6,16 @@ You can draw your own shapes or images using the existing canvas API, add event 
 
 * Object Oriented API
 * Node nesting and event bubbling
+* High performance path detection, pixel detection, and collision detection
+* Layering support
+* Animation support
+* Transition support
+* Drag and drop with configurable constraints and bounds
+* Ready to use shapes including rectangles, circles, images, text, polygons, SVG Paths, and many more
+* Custom shapes
+* Serialization & de-serialization
+* Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
+* Node transformation matrix mirroring
 * Supports desktop and mobile events
    * mousedown
    * mouseup
@@ -22,16 +32,6 @@ You can draw your own shapes or images using the existing canvas API, add event 
    * dragstart
    * dragmove
    * dragend
-* High performance path detection, pixel detection, and collision detection
-* Layering support
-* Animation support
-* Transition support
-* Drag and drop with configurable constraints and bounds
-* Ready to use shapes including rectangles, circles, images, text, polygons, SVG Paths, and many more
-* Custom shapes
-* Serialization & de-serialization
-* Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
-* Node transformation matrix mirroring so that all nodes have access to their relative and absolute transformation matrices
 
 ## Guiding Principles
 
