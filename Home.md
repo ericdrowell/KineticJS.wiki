@@ -37,7 +37,7 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Speed
 * Flexibility
 * Familiar API (for devs with HTML, CSS, JS, and jQuery backgrounds)
-* Easily Extensible
+* Extensibility
 
 ## Links
 
