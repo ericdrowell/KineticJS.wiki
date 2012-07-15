@@ -8,9 +8,11 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Node nesting and event bubbling
 * High performance path detection, pixel detection, and collision detection
 * Layering support
+* Data URLS, image data, and caching support for the stage, layers, groups, and shapes
 * Animation support
 * Transition support
 * Drag and drop with configurable constraints and bounds
+* Filters
 * Ready to use shapes including rectangles, circles, images, text, lines, polygons, SVG Paths, and more
 * Custom shapes
 * Event driven architecture which enables developers to subscribe to attr change events, layer draw events, and many more
