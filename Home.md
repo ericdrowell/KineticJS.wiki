@@ -13,9 +13,9 @@ You can draw your own shapes or images using the existing canvas API, add event 
 * Transition support
 * Drag and drop with configurable constraints and bounds
 * Filters
-* Ready to use shapes including rectangles, circles, images, text, lines, polygons, SVG Paths, and more
+* Ready to use shapes including rectangles, circles, images, text, lines, polygons, SVG paths, and more
 * Custom shapes
-* Event driven architecture which enables developers to subscribe to attr change events, layer draw events, and many more
+* Event driven architecture which enables developers to subscribe to attr change events, layer draw events, and more
 * Serialization & de-serialization
 * Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
 * Desktop and mobile events
