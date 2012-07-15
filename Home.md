@@ -8,7 +8,8 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 * Node nesting and event bubbling
 * High performance path detection, pixel detection, and collision detection
 * Layering support
-* Data URLS, image data, and caching support for the stage, layers, groups, and shapes
+* Node caching to improve draw performance
+* Nodes can be converted into data URLs, image data, or image objects
 * Animation support
 * Transition support
 * Drag and drop with configurable constraints and bounds
