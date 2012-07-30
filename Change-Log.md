@@ -34,3 +34,21 @@
    * afterFrame Sprite event handler now correctly fires on the defined index
 
 
+## v3.10.2 Jul 1 2012
+* New Features
+   * Text automatic wordwrap is now supported based on width and height properties
+   * new Text lineHeight property
+   * Text boxes can now have rounded corners
+   * Text width and height properties now define the text box width and height
+   * new Text getBoxWidth() and getBoxHeight() return the text box dimensions
+   * new clearBeforeDraw layer attribute which allows you to skip layer clearing on each draw
+* Enhancements
+   * Text align property now reffers to the text alignment inside of the text box. The verticalAlign property has been removed
+   * Text shape detection type is now defaulted to path.
+   * improved drawing performance
+   * you can now unset any attribute with null, 0, or ''. Setting an attribute to undefined will have no effect
+   * transition attr updates now trigger attr change events
+* Bug Fixes
+   * toJSON() no longer unsets attr functions and images (thanks Jonathan Griggs!)
+   * attr change event now correctly fires for root attrs when setting child attr
+   * Ellipse radius change no longer fires duplicate attr change event
