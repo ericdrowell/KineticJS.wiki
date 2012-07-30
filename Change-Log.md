@@ -1,7 +1,6 @@
 ## v3.10.4 Jul 22 2012 (Current)
 Shape caching, filter support, enhancements, and bug fixes
 
-
 * New Features
    * new toImage() method converts any node into an image for the purpose of caching which can greatly improve drawing performance (as much as 4x faster for simple shapes)
    * new applyFilter() method which enables you to apply filter logic to images (e.g. grayscale, inverting colors, etc.)
