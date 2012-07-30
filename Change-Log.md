@@ -11,6 +11,7 @@
   * layer canvas context is now correctly removed from the dom when a layer is removed from the stage
   * text fill now works correctly when text shadow has been applied and no textbox fill has been applied
 * Pending
+  * transition callback is called before node is drawn
   * when setting font size, box height is not reflected
   * stop() method may have a bug related to not correctly removing an animation id from the animations array.  take a look
 
