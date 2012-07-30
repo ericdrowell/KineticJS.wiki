@@ -20,21 +20,25 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 * Serialization & de-serialization
 * Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
 * Desktop and mobile events
-   * mousedown
-   * mouseup
-   * mouseover
-   * mouseout
-   * mousemove
-   * click
-   * dblclick
-   * touchstart
-   * touchend
-   * touchmove
-   * tap
-   * dbltap
-   * dragstart
-   * dragmove
-   * dragend
+
+## Events
+* mousedown
+* mouseup
+* mouseover
+* mouseout
+* mousemove
+* click
+* dblclick
+* touchstart
+* touchend
+* touchmove
+* tap
+* dbltap
+* dragstart
+* dragmove
+* dragend
+* beforeDraw
+* afterDraw
 
 ## Guiding Principles
 
