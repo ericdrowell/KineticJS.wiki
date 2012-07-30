@@ -57,4 +57,5 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 * [Documentation](http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php)
 * [Forum](http://www.kineticjs.com/forum/)
 * [Change Log](http://kineticjs.com/change-log.php)
+* [Todo List](https://github.com/ericdrowell/KineticJS/wiki/Todo-List)
 * [Store](http://www.kineticjs.com/store.php)
