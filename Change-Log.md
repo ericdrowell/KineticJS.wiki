@@ -11,6 +11,7 @@
   * layer canvas context is now correctly removed from the dom when a layer is removed from the stage
   * text fill now works correctly when text shadow has been applied and no textbox fill has been applied
 * Pending
+  * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
   * are hidden shapes trapping mouse events?
   * event handlers stick around after node has been removed http://www.kineticjs.com/forum/viewtopic.php?f=8&t=976
   * transition callback is called before node is drawn
