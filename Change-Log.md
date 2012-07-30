@@ -1,5 +1,4 @@
 ## v3.10.4 Jul 22 2012 (Current)
-Shape caching, filter support, enhancements, and bug fixes
 * New Features
    * new toImage() method converts any node into an image for the purpose of caching which can greatly improve drawing performance (as much as 4x faster for simple shapes)
    * new applyFilter() method which enables you to apply filter logic to images (e.g. grayscale, inverting colors, etc.)
@@ -15,3 +14,23 @@ Shape caching, filter support, enhancements, and bug fixes
    * the stage ids and names hashes are now updated correctly whenever a node's id or name changes (thanks Andreas Gerstmayr for getting this started!)
    * Image getWidth() and getHeight() now correctly return width and height regardless if the width and height were set or not during instantiation
    * getContentPosition now correctly takes into account CSS styling (Thanks Yannick!)
+
+
+## v3.10.3 Jul 8 2012
+* New Features
+   * new inheritiance model which enables you to more easily extend or add custom methods to Kinetic classes
+   * new Text newline support '\n'
+   * new clone method which clones any Kinetic object, including the object's user defined event listeners (kicked off by matteo78)
+* Enhancements
+   * getIntersections can now be called from any Container, including Groups and Layers.
+   * greatly improved Sprite animation performance by hooking into the global animation object
+* Bug Fixes
+   * RegularPolygon Shape now generates the correct getters and setters
+   * Container remove() method now correctly removes children nodes
+   * mouseout is no longer triggered when moving from one node to another node inside the same container
+   * stage.on() now correctly binds events
+   * getIntersections no longer returns invisible shapes
+   * attr change events no longer bubble
+   * afterFrame Sprite event handler now correctly fires on the defined index
+
+
