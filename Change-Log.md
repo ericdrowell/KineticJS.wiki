@@ -10,7 +10,9 @@
 * Bug Fixes
   * layer canvas context is now correctly removed from the dom when a layer is removed from the stage
   * text fill now works correctly when text shadow has been applied and no textbox fill has been applied
-  * --- when setting font size, box height is not reflected
+* Pending
+  * when setting font size, box height is not reflected
+  * stop() method may have a bug related to not correctly removing an animation id from the animations array.  take a look
 
 ## v3.10.4 Jul 22 2012 (Current)
 * New Features
