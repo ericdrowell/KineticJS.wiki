@@ -11,6 +11,7 @@
   * layer canvas context is now correctly removed from the dom when a layer is removed from the stage
   * text fill now works correctly when text shadow has been applied and no textbox fill has been applied
 * Pending
+  * are hidden shapes trapping mouse events?
   * event handlers stick around after node has been removed http://www.kineticjs.com/forum/viewtopic.php?f=8&t=976
   * transition callback is called before node is drawn
   * when using image fill, event detection performance is really bad.  Need to investigate path context customization
