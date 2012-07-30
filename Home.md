@@ -46,6 +46,7 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 * Flexibility
 * Familiar API (for devs with HTML, CSS, JS, and jQuery backgrounds)
 * Extensibility
+* Enterprise Class Reliability
 
 ## Links
 
