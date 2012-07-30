@@ -45,10 +45,12 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 
 ## Links
 
+* [Home Page](http://kineticjs.com/)
+* [Examples](http://kineticjs.com/)
+* [Community Demos](http://kineticjs.com/)
 * [How it Works](http://www.kineticjs.com/how-it-works.php)
 * [Tutorials](http://www.html5canvastutorials.com/kineticjs/html5-canvas-events-tutorials-introduction-with-kineticjs/)
 * [Documentation](http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php)
-* [Home Page, Examples, and Community Demos](http://kineticjs.com/)
 * [Forum](http://www.kineticjs.com/forum/)
 * [Change Log](http://kineticjs.com/change-log.php)
 * [Store](http://www.kineticjs.com/store.php)
