@@ -1,3 +1,16 @@
+## Coming soon
+* New Features
+   * new TextPath plugin that lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
+* Enhancements
+   * animations are now silky smooth
+   * removed layer draw throttling and event throttling, as they weren't working very well with the dynamic animation frame rates, and were causing uncessary problems with a lot of developers.  
+   * Improved drag and drop performance by introducing dragThrottle
+   * Path, TextPath, Star, and Polygon are now plugins and can be downloaded separately from the core dist files
+   * improved drawing performance
+* Bug Fixes
+  * bug fix: layer canvas context is now correctly removed from the dom when a layer is removed from the stage
+  * bug fix: text fill now works correctly when text shadow has been applied and no textbox fill has been applied
+
 ## v3.10.4 Jul 22 2012 (Current)
 * New Features
    * new toImage() method converts any node into an image for the purpose of caching which can greatly improve drawing performance (as much as 4x faster for simple shapes)
