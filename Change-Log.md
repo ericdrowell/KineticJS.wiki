@@ -10,7 +10,7 @@ Shape caching, filter support, enhancements, and bug fixes
    * saveImageData() and clearImageData() now work with any node, including the stage, layers, and groups
    * new on beforeAttrChange event handler which fires immediately before setting an attribute (in contrast to on attrChange, which fires immediately after an attr is updated)
    * custom shapes draw functions are now passed a context to draw onto.
-* Bug fixes
+* Bug Fixes
    * getTransform() now takes into account center offset which fixes a bug related to the getAbsoluteTransform method not working correctly when parent nodes had an offset (Thanks Vijai!)
    * the stage ids and names hashes are now updated correctly whenever a node's id or name changes (thanks Andreas Gerstmayr for getting this started!)
    * Image getWidth() and getHeight() now correctly return width and height regardless if the width and height were set or not during instantiation
