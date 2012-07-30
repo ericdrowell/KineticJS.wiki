@@ -43,10 +43,10 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 ## Guiding Principles
 
 * Speed
+* Enterprise Class Reliability
 * Flexibility
 * Familiar API (for devs with HTML, CSS, JS, and jQuery backgrounds)
 * Extensibility
-* Enterprise Class Reliability
 
 ## Links
 
