@@ -3,7 +3,7 @@
    * new TextPath plugin that lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
 * Enhancements
    * animations are now silky smooth
-   * removed layer draw throttling and event throttling, as they weren't working very well with the dynamic animation frame rates, and were causing uncessary problems with a lot of developers.  
+   * removed layer draw throttling and event throttling because they weren't working very well with the dynamic animation frame rates, and were causing uncessary problems.  
    * Improved drag and drop performance by introducing dragThrottle
    * Path, TextPath, Star, and Polygon are now plugins and can be downloaded separately from the core dist files
    * improved drawing performance
