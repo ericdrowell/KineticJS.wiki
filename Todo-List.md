@@ -1,4 +1,5 @@
 Here's my todo list of some of the things that will be coming, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
+* problem with crop and scaling http://www.kineticjs.com/forum/viewtopic.php?f=8&t=991&p=3155#p3155
 * group.toImage() may not be working correctly http://www.kineticjs.com/forum/viewtopic.php?f=8&t=981&p=3151#p3151
 * coerce Number to String if dev defines text property as a number and not a string
 * possible problem when selecting groups from stage or layer using .get()
