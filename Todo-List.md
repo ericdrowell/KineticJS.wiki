@@ -1,4 +1,5 @@
 Here's my todo list of some of the things that will be coming, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
+* coerce Number to String if dev defines text property as a number and not a string
 * possible problem when selecting groups from stage or layer using .get()
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
 * skew transform					
