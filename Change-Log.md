@@ -1,4 +1,4 @@
-## Coming soon
+# Coming soon
 * New Features
    * new TextPath plugin that lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
 * Enhancements
