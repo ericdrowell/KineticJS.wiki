@@ -1,6 +1,6 @@
 ## Coming soon
 * New Features
-   * new TextPath plugin that lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
+   * new TextPath plugin lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
 * Enhancements
    * animations are now silky smooth
    * removed layer draw throttling and event throttling because they weren't working very well with the dynamic animation frame rates, and were causing uncessary problems.  
