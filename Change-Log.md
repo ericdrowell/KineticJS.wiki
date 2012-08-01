@@ -3,7 +3,9 @@
    * new TextPath plugin lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
 * Enhancements
    * animations are now silky smooth
-   * removed layer draw throttling and event throttling because they weren't working very well with the dynamic animation frame rates, and were causing uncessary problems.  
+   * removed layer draw throttling and event throttling because they weren't working very well with the dynamic animation 
+   * transition callback is now executed immediately after node draw
+frame rates, and were causing uncessary problems.  
    * Improved drag and drop performance by introducing dragThrottle
    * improved drawing performance
 * Bug Fixes
@@ -14,7 +16,6 @@
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * are hidden shapes trapping mouse events?
    * event handlers stick around after node has been removed http://www.kineticjs.com/forum/viewtopic.php?f=8&t=976
-   * transition callback is called before node is drawn
    * when using image fill, event detection performance is really bad.  Need to investigate path context customization
    * when setting font size, box height is not reflected
    * stop() method may have a bug related to not correctly removing an animation id from the animations array.  take a look
