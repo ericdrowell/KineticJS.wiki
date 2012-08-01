@@ -8,6 +8,7 @@
 frame rates, and were causing uncessary problems.  
    * Improved drag and drop performance by introducing dragThrottle
    * improved drawing performance
+   * Kinetic.Global tempNodes array has been converted into a hash to improve performance
 * Bug Fixes
    * layer canvas context is now correctly removed from the dom when a layer is removed from the stage
    * text fill now works correctly when text shadow has been applied and no textbox fill has been applied
