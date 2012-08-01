@@ -1,4 +1,4 @@
-Here's my todo list of some of the things that will be coming, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
+Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 * Create module on the home page that lets you configure a custom build to reduce file size. 
 * tempNodes should be a hash since order doesn't matter.  could be a large performance improvement in special situations
 * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
