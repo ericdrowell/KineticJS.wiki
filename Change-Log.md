@@ -16,7 +16,6 @@ frame rates, and were causing uncessary problems.
    * pixel detection fails in FF http://www.kineticjs.com/forum/viewtopic.php?f=8&t=998&p=3176#p3176 
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * are hidden shapes trapping mouse events?
-   * event handlers stick around after node has been removed http://www.kineticjs.com/forum/viewtopic.php?f=8&t=976
    * when using image fill, event detection performance is really bad.  Need to investigate path context customization
    * stop() method may have a bug related to not correctly removing an animation id from the animations array.  take a look
 
