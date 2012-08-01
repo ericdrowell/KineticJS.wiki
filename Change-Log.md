@@ -11,13 +11,13 @@ frame rates, and were causing uncessary problems.
 * Bug Fixes
    * layer canvas context is now correctly removed from the dom when a layer is removed from the stage
    * text fill now works correctly when text shadow has been applied and no textbox fill has been applied
+   * changing the font size now correctly updates the text data
 * Pending
    * pixel detection fails in FF http://www.kineticjs.com/forum/viewtopic.php?f=8&t=998&p=3176#p3176 
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * are hidden shapes trapping mouse events?
    * event handlers stick around after node has been removed http://www.kineticjs.com/forum/viewtopic.php?f=8&t=976
    * when using image fill, event detection performance is really bad.  Need to investigate path context customization
-   * when setting font size, box height is not reflected
    * stop() method may have a bug related to not correctly removing an animation id from the animations array.  take a look
 
 ## v3.10.4 Jul 22 2012 (Current)
