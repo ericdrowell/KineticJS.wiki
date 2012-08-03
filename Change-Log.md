@@ -3,11 +3,11 @@
    * new TextPath plugin lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
 * Enhancements
    * animations are now silky smooth
+   * Improved drag and drop performance by introducing dragThrottle
+   * improved drawing performance
    * removed layer draw throttling and event throttling because they weren't working very well with the dynamic animation 
    * transition callback is now executed immediately after node draw
 frame rates, and were causing uncessary problems.  
-   * Improved drag and drop performance by introducing dragThrottle
-   * improved drawing performance
 * Bug Fixes
    * layer canvas context is now correctly removed from the dom when a layer is removed from the stage
    * text fill now works correctly when text shadow has been applied and no textbox fill has been applied
