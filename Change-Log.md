@@ -1,4 +1,4 @@
-## Coming soon
+## v3.10.5 Aug 2 2012 (Current)
 * New Features
    * new TextPath plugin lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
 * Enhancements
@@ -14,7 +14,7 @@ frame rates, and were causing uncessary problems.
    * changing the font size now correctly updates the text data
    * stage.stop() no longer throws a JS error if an animation has been started and restarted several times
 
-## v3.10.4 Jul 22 2012 (Current)
+## v3.10.4 Jul 22 2012
 * New Features
    * new toImage() method converts any node into an image for the purpose of caching which can greatly improve drawing performance (as much as 4x faster for simple shapes)
    * new applyFilter() method which enables you to apply filter logic to images (e.g. grayscale, inverting colors, etc.)
