@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* investigate pixel color hash hit detection threshold with custom context rendering
 * setTouchPos may not be working on mobile when page is scrolled 
 * transitioning radius property doesn't work
 * increasing dragThrottle should actually slow the drag and drop down.  I have it backwards
