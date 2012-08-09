@@ -1,3 +1,11 @@
+## Coming Soon
+* New Features
+* Enhancements
+   * Kinetic.Animation is no longer tied to the stage.  You can now create as many animations as you like using new Kinetic.Animation();
+frame rates, and were causing uncessary problems.  
+* Bug Fixes
+   * Animation last time calculate is now correctly updated after stopping and restarting an animation
+
 ## v3.10.5 Aug 2 2012 (Current)
 * New Features
    * new TextPath plugin lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
