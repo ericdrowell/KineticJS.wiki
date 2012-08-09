@@ -11,6 +11,7 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * when using image fill, event detection performance is really bad.  Need to investigate path context customization
 * Create module on the home page that lets you configure a custom build to reduce file size. 
 * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
+* move dragAnim property from the stage to Kinetic.Global
 * investigate isObject, because it apparently isn't working as expected http://www.kineticjs.com/forum/viewtopic.php?f=8&t=769&p=3156#p3156
 * problem with crop and scaling http://www.kineticjs.com/forum/viewtopic.php?f=8&t=991&p=3155#p3155
 * group.toImage() may not be working correctly http://www.kineticjs.com/forum/viewtopic.php?f=8&t=981&p=3151#p3151
