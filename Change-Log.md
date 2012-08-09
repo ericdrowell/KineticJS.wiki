@@ -2,7 +2,7 @@
 * New Features
 * Enhancements
    * Kinetic.Animation is no longer tied to the stage.  You can now create as many animations as you like using new Kinetic.Animation()
-   * drag and drop frame updates is now hooked into the animation engine for dynamic frame rates.  This greatly helps performance on mobile devices
+   * drag and drop is now hooked into the animation engine for dynamic frame rates.  This greatly helps performance on mobile devices
 frame rates, and were causing uncessary problems.  
 * Bug Fixes
    * Animation last time calculate is now correctly updated after stopping and restarting an animation
