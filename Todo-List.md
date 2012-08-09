@@ -2,13 +2,7 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 
 * investigate pixel color hash hit detection threshold with custom context rendering (proposed by Ben from Platfora)
 * setTouchPos may not be working on mobile when page is scrolled 
-* transitioning radius property doesn't work
-* pixel detection fails in FF http://www.kineticjs.com/forum/viewtopic.php?f=8&t=998&p=3176#p3176 
-* JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
-* are hidden shapes trapping mouse events?
-* when using image fill, event detection performance is really bad.  Need to investigate path context customization
 * Create module on the home page that lets you configure a custom build to reduce file size. 
-* once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * move dragAnim property from the stage to Kinetic.Global
 * investigate isObject, because it apparently isn't working as expected http://www.kineticjs.com/forum/viewtopic.php?f=8&t=769&p=3156#p3156
 * problem with crop and scaling http://www.kineticjs.com/forum/viewtopic.php?f=8&t=991&p=3155#p3155
@@ -16,10 +10,7 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * coerce Number to String if dev defines text property as a number and not a string
 * possible problem when selecting groups from stage or layer using .get()
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
-* skew transform					
-* need to look into possibly finding another way to handle animation restarts, people are having issues because things get confusing when there's multiple stages.  maybe each stage needs to keep track of its own animation time		
-* line caps for Path			
-* consider adding drag and drop draw logic to animation engine
+* skew transform										
 * setSize and getSize could be moved to node level
 * change alpha to opacity
 * cloak and uncloak methods to hide and show shapes while still listening
@@ -33,7 +24,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * consider passing node to transition callback function
 * reinvestigate dragBounds and dragConstraint logic.  stage and layer drag constraints don't work as expected.  need to revise
 * reinvestigate remove() from Container class
-* text shadow only applies to first line of multi-line text
 * fill image rotation
 * corner radius should accept a number or array [0, 0, 10, 10]
 * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
@@ -52,3 +42,4 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * (device pixel ratio) http://www.kineticjs.com/forum/viewtopic.php?f=4&t=510
 * full screen mode?
 * color transitions
+* nodejs support
