@@ -3,8 +3,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * investigate pixel color hash hit detection threshold with custom context rendering (proposed by Ben from Platfora)
 * setTouchPos may not be working on mobile when page is scrolled 
 * transitioning radius property doesn't work
-* increasing dragThrottle should actually slow the drag and drop down.  I have it backwards
-* each Animation frame object should keep track of the time, timeDiff, and lastTime properties
 * pixel detection fails in FF http://www.kineticjs.com/forum/viewtopic.php?f=8&t=998&p=3176#p3176 
 * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
 * are hidden shapes trapping mouse events?
