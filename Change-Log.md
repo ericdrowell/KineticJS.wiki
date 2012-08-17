@@ -12,12 +12,6 @@
    * Animation last time is now correctly calculated after stopping and restarting an animation
 * Pending
    * need to re-implement intersects method
-   * transitioning radius property doesn't work
-   * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
-   * are hidden shapes trapping mouse events?
-   * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
-   * line caps for Path
-   * text shadow only applies to first line of multi-line text
 
 ## v3.10.5 Aug 2 2012 (Current)
 * New Features
