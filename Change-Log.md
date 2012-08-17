@@ -9,7 +9,7 @@
    * There's no longer a distinction between path detection and pixel detection.  The event engine now uses one strategy
    * alpha property has changed to opacity
 * Bug Fixes
-   * Animation last time calculate is now correctly updated after stopping and restarting an animation
+   * Animation last time is now correctly calculated after stopping and restarting an animation
 * Pending
    * need to re-implement intersects method
    * transitioning radius property doesn't work
