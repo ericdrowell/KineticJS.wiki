@@ -13,10 +13,8 @@
 * Pending
    * need to re-implement intersects method
    * transitioning radius property doesn't work
-   * pixel detection fails in FF http://www.kineticjs.com/forum/viewtopic.php?f=8&t=998&p=3176#p3176 
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * are hidden shapes trapping mouse events?
-   * when using image fill, event detection performance is really bad.  Need to investigate path context customization
    * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
    * line caps for Path
    * text shadow only applies to first line of multi-line text
