@@ -1,6 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* need to add drawBuffer() and drawScene() methods to stage.  This will require custom drawChildren methods
+* need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
 * transitioning radius property doesn't work
 * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
 * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
