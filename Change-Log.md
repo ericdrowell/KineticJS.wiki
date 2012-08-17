@@ -1,6 +1,7 @@
 ## v4.0.0 Coming Soon
 * New Features
-   * new drawBuffer() method which redraws only the buffer canvas
+   * new drawBuffer() method which only redraws the buffer canvas
+   * new drawScene() method which only redraws the scene
    * new getIntersection() method returns an object with shape and pixel data
 * Enhancements
    * new hit detection algorithm with complexity of O(1), which means that hit detection performance is constant regardless of the number of shapes.  i.e. you can have tens or hundreds of thousands of nodes, and event detection will still be lightning fast
