@@ -13,6 +13,7 @@
 * Pending
    * need to re-implement intersects method
    * are hidden shapes trapping mouse events?
+   * need a mechanism for hit detection on images with transparent pixels
 
 ## v3.10.5 Aug 2 2012 (Current)
 * New Features
