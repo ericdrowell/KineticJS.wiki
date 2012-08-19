@@ -17,7 +17,6 @@
 * Pending
    * rewrite filtering logic
    * rewrite node caching logic
-   * rewrite intersects() and getIntersections() methods
 
 ## v3.10.5 Aug 2 2012 (Current)
 * New Features
