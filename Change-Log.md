@@ -3,11 +3,14 @@
    * new drawBuffer() method which only redraws the buffer canvas
    * new drawScene() method which only redraws the scene
    * new getIntersection() method returns an object with shape and pixel data
+   * new createBufferImage() method which generates a special image to be drawn on the buffer which enables high precision event detections
+   * new clearBufferImage() method to clear the buffer image and return to the default buffer rectangle
 * Enhancements
    * new hit detection algorithm with complexity of O(1), which means that hit detection performance is constant regardless of the number of shapes.  i.e. you can have tens or hundreds of thousands of nodes, and event detection will still be lightning fast
    * Kinetic.Animation is no longer tied to the stage.  You can now create as many animations as you like using new Kinetic.Animation()
    * drag and drop is now hooked into the animation engine to leverage dynamic frame rates.  This greatly improves performance on mobile devices 
    * There's no longer a distinction between path detection and pixel detection.  The event engine now uses one strategy
+   * removed saveImageData() and clearImageData() methods
    * alpha property has changed to opacity
 * Bug Fixes
    * Animation last time is now correctly calculated after stopping and restarting an animation
