@@ -17,7 +17,6 @@
 * Pending
    * rewrite filtering logic
    * rewrite node caching logic
-   * are hidden shapes trapping mouse events?
 
 ## v3.10.5 Aug 2 2012 (Current)
 * New Features
