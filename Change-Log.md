@@ -15,8 +15,7 @@
 * Bug Fixes
    * Animation last time is now correctly calculated after stopping and restarting an animation
 * Pending
-   * rewrite filtering logic
-   * rewrite node caching logic
+   * integration tests
 
 ## v3.10.5 Aug 2 2012 (Current)
 * New Features
