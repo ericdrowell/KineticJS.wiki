@@ -12,7 +12,6 @@
    * There's no longer a distinction between path detection and pixel detection.  The event engine now uses one strategy
    * removed saveImageData() and clearImageData() methods
    * alpha property has changed to opacity
-   * major refactoring in several modules to improve code stability
 * Bug Fixes
    * Animation last time is now correctly calculated after stopping and restarting an animation
 * Pending
