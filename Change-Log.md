@@ -6,7 +6,7 @@
    * new createBufferImage() method generates a special image to be drawn on the buffer which enables high precision event detections for images
    * new clearBufferImage() method clears the buffer image and return to the default buffer rectangle
 * Enhancements
-   * new hit detection algorithm with complexity of O(1), which means that hit detection performance is constant regardless of the number of shapes.  i.e. you can have tens or hundreds of thousands of nodes, and event detection will still be lightning fast.  THANK YOU Ben and the Platfora team for suggesting this change!
+   * new hit detection algorithm with complexity of O(1), which means that hit detection performance is constant regardless of the number of shapes.  i.e. you can have tens or hundreds of thousands of nodes, and event detection will still be lightning fast.  **Thank you Ben and the Platfora team for suggesting this change!**
    * Kinetic.Animation is no longer tied to the stage.  You can now create as many animations as you like using new Kinetic.Animation()
    * drag and drop is now hooked into the animation engine to leverage dynamic frame rates.  This greatly improves performance on mobile devices 
    * There's no longer a distinction between path detection and pixel detection.  The event engine now uses one strategy
