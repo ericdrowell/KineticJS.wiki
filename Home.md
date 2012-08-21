@@ -6,7 +6,7 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 
 * Object Oriented API
 * Node nesting and event bubbling
-* High performance path detection, pixel detection, and collision detection
+* High performance event detection via color mapping hash
 * Layering support
 * Node caching to improve draw performance
 * Nodes can be converted into data URLs, image data, or image objects
