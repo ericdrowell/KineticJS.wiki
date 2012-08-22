@@ -61,7 +61,6 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 * [Home Page](http://kineticjs.com/)
 * [Examples](http://kineticjs.com/)
 * [Community Demos](http://kineticjs.com/)
-* [How it Works](http://www.kineticjs.com/how-it-works.php)
 * [Tutorials](http://www.html5canvastutorials.com/kineticjs/html5-canvas-events-tutorials-introduction-with-kineticjs/)
 * [Documentation](http://www.kineticjs.com/docs/symbols/Kinetic.Stage.php)
 * [Forum](http://www.kineticjs.com/forum/)
