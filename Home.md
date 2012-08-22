@@ -6,9 +6,9 @@ You can draw things onto the stage, add event listeners to them, move them, scal
 
 Kinetic stages are made up of user defined layers.  Each layer has two canvas contexts, a scene context and a buffer context.  The scene context is what you can see, and the buffer context is a special hidden context that's used for high performance event detection.  Each layer can contain shapes, or shapes nested inside of groups.  The stage, layers, groups, and shapes extend Node.  
 
-All nodes can be styled and transformed.  Although KineticJS has prebuilt shapes available, such as rectangles, circles, Images, Sprites, Text, Lines, Polygons, RegularPolygons, Paths, Stars, etc., you can also create custom shapes by instantiating the Shape class and creating a draw function.
+All nodes can be styled and transformed.  Although KineticJS has prebuilt shapes available, such as rectangles, circles, images, sprites, text, lines, polygons, regular polygons, paths, stars, etc., you can also create custom shapes by instantiating the Shape class and creating a draw function.
 
-Once you have a stage set up with layers and shapes, you can bind event listeners to the nodes, transition nodes to different states, and run animations.
+Once you have a stage set up with layers and shapes, you can bind event listeners, transition nodes, and run animations.
 
 ## Features:
 
