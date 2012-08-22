@@ -1,4 +1,4 @@
-## v4.0.0 Coming Soon
+## v4.0.0 Aug 21 2012
 * New Features
    * new drawBuffer() method which only redraws the buffer canvas
    * new drawScene() method which only redraws the scene
@@ -17,7 +17,7 @@
 * Pending
    * integration tests
 
-## v3.10.5 Aug 2 2012 (Current)
+## v3.10.5 Aug 2 2012
 * New Features
    * new TextPath plugin lets you write text along arbitrary paths (Thanks jfollas!!  This was quite an undertaking)
 * Enhancements
