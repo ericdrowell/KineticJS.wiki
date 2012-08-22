@@ -14,8 +14,6 @@
    * alpha property has changed to opacity
 * Bug Fixes
    * Animation last time is now correctly calculated after stopping and restarting an animation
-* Pending
-   * integration tests
 
 ## v3.10.5 Aug 2 2012
 * New Features
