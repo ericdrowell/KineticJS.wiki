@@ -1,5 +1,8 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* sprite should have applyFilter and createImageBuffer methods that inherit from Image
+* remove color key when shape is removed from stage
+* punch action for sprite tutorial seems to speed up frame rate
 * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
 * transitioning radius property doesn't work
 * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
