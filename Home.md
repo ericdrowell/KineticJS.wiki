@@ -2,6 +2,14 @@ Greetings fellow webonauts! KineticJS is an HTML5 Canvas JavaScript library that
 
 You can draw things onto the stage, add event listeners to them, move them, scale them, and rotate them independently from other shapes to support high performance animations, even if your application uses thousands of shapes.  Served hot with a side of awesomeness.
 
+## How It Works
+
+Kinetic stages are made up of user defined layers.  Each layer has two canvas contexts, a scene context and a buffer context.  The scene context is what you can see, and the buffer context is a special hidden context that's used for high performance event detection.  Each layer can contain shapes, or shapes nested inside of groups.  The stage, layers, groups, and shapes are all nodes.  
+
+All nodes can be styled and transformed.  Although KineticJS has prebuilt shapes available, such as rectangles, circles, Images, Sprites, Text, Lines, Polygons, RegularPolygons, Paths, Stars, etc., you can also create custom shapes by instantiating the Shape class and creating a draw function.
+
+Once you have a stage set up with layers and shapes, you can bind event listeners to the nodes, transition nodes to different states, and run animations.
+
 ## Features:
 
 * Object Oriented API
