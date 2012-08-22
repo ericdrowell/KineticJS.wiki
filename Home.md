@@ -10,7 +10,7 @@ All nodes can be styled and transformed.  Although KineticJS has prebuilt shapes
 
 Once you have a stage set up with layers and shapes, you can bind event listeners, transition nodes, and run animations.
 
-## Features:
+## Features
 
 * Object Oriented API
 * Node nesting and event bubbling
