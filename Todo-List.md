@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* be sure to round the position coordinates for imageData because it may fail in FF
 * toJSON and load() methods at Node level
 * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
 * sprite should have applyFilter and createImageBuffer methods that inherit from Image
