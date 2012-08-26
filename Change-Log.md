@@ -5,6 +5,7 @@
 * Bug Fixes
    * layer moveToTop(), moveToBottom(), moveUp(), and moveDown() now correctly reorder the scene canvases
    * Sprite afterFrame function now only executes once because its purpose is for animation key switching.  Once the key has switched, it doesn't make sense to continue executing the afterFrame function because the sprite is now on a different animation.
+   * getIntersections now returns the correct shapes that intersect a point
 * Pending
    * event detection may not be working on mobile devices when zoomed in. 
    * in the function _getContentPosition, you are using document.documentElement.scrollTop and document.documentElement.scrollLeft to find out how many pixels the screen has been scrolled.
