@@ -4,6 +4,7 @@
    * Reintroduced full Circle shape, in which Kinetic.Circle no longer points to Kinetic.Ellipse.  There were too many issues arising from the mixed data type of radius, in which the Ellipse radius could be a number or an object with an x and y property.  Separating the two classes adds a small bit of code to the build file (the Circle class is small), in exchange for a much simpler and stable code base.
 * Bug Fixes
    * layer moveToTop(), moveToBottom(), moveUp(), and moveDown() now correctly reorder the scene canvases
+   * Sprite afterFrame function now only executes once because its purpose is for animation key switching.  Once the key has switched, it doesn't make sense to continue executing the afterFrame function because the sprite is now on a different animation.
 * Pending
    * event detection may not be working on mobile devices when zoomed in. 
    * in the function _getContentPosition, you are using document.documentElement.scrollTop and document.documentElement.scrollLeft to find out how many pixels the screen has been scrolled.
@@ -15,7 +16,6 @@ Maybe use something like document.documentElement.scrollTop || document.body.scr
    * be sure to round the position coordinates for imageData because it may fail in FF
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
    * remove color key when shape is removed from stage
-   * punch action for sprite tutorial seems to speed up frame rate
    * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
