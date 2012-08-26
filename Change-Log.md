@@ -1,6 +1,7 @@
 ## v4.0.1 Coming Soon
 * Enhancements
    * Dependency on Class utility has been removed because it was really slowing down Node instantiations.  New custom solution is about 2x faster
+   * Reintroduced full Circle shape, in which Kinetic.Circle no longer points to Kinetic.Ellipse.  There were too many issues arising from the mixed data type of radius, in which the Ellipse radius could be a number or an object with an x and y property.  Separating the two classes adds a small bit of code to the build file (the Circle class is small), in exchange for a much simpler and stable code base.
 * Bug Fixes
    * layer moveToTop(), moveToBottom(), moveUp(), and moveDown() now correctly reorder the scene canvases
 * Pending
@@ -16,7 +17,6 @@ Maybe use something like document.documentElement.scrollTop || document.body.scr
    * remove color key when shape is removed from stage
    * punch action for sprite tutorial seems to speed up frame rate
    * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-   * transitioning radius property doesn't work
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
    * text shadow only applies to first line of multi-line text
