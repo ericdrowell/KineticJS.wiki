@@ -1,3 +1,9 @@
+## v4.0.1 Coming Soon
+* Enhancements
+   * Dependency on Class utility has been removed because it was really slowing down Node instantiations.  New custom solution is about 2x faster
+* Bug Fixes
+* Pending
+
 ## v4.0.0 Aug 21 2012
 * New Features
    * new drawBuffer() method which only redraws the buffer canvas
