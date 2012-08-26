@@ -1,31 +1,11 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* event detection may not be working on mobile devices when zoomed in. 
-* in the function _getContentPosition, you are using document.documentElement.scrollTop and document.documentElement.scrollLeft to find out how many pixels the screen has been scrolled.
-But it seems like document.documentElement.scrollTop is not supported by all browser.
-On iPhone safari, the value is always 0, even if the screen has been scrolled vertically.
-This is causing the event detection to stop working when the page has been scrolled.
-Maybe use something like document.documentElement.scrollTop || document.body.scrollTop?
-* Node.moveTo() bypasses completely the Container.add() / Container.remove() methods, including the optional ._add() and ._remove() making it harder for a container to add logic for each node.
-The set of methods on Node to change the z-index also access the Container.children array directly, hiding those changes from the container.
 * Investigate static Sprites using the Sprite class
-* getIntersections may not be working.  check unit tests
-* layering Layers may not be working.  Write unit test for this case
 * provide ability to set dragValidator which is a custom function that determines drag bounds and constraints
-* be sure to round the position coordinates for imageData because it may fail in FF
 * toJSON and load() methods at Node level
-* the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
 * sprite should have applyFilter and createImageBuffer methods that inherit from Image
-* remove color key when shape is removed from stage
-* punch action for sprite tutorial seems to speed up frame rate
-* need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-* transitioning radius property doesn't work
-* JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
-* once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * line caps for Path
-* text shadow only applies to first line of multi-line text
 * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
-* setTouchPos may not be working on mobile when page is scrolled 
 * Create module on the home page that lets you configure a custom build to reduce file size. 
 * move dragAnim property from the stage to Kinetic.Global
 * investigate isObject, because it apparently isn't working as expected http://www.kineticjs.com/forum/viewtopic.php?f=8&t=769&p=3156#p3156
