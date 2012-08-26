@@ -1,5 +1,8 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* Investigate static Sprites using the Sprite class
+* getIntersections may not be working.  check unit tests
+* layering Layers may not be working.  Write unit test for this case
 * provide ability to set dragValidator which is a custom function that determines drag bounds and constraints
 * be sure to round the position coordinates for imageData because it may fail in FF
 * toJSON and load() methods at Node level
