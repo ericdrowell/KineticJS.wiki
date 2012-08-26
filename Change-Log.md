@@ -13,7 +13,6 @@ But it seems like document.documentElement.scrollTop is not supported by all bro
 On iPhone safari, the value is always 0, even if the screen has been scrolled vertically.
 This is causing the event detection to stop working when the page has been scrolled.
 Maybe use something like document.documentElement.scrollTop || document.body.scrollTop?
-   * getIntersections may not be working.  check unit tests
    * be sure to round the position coordinates for imageData because it may fail in FF
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
    * remove color key when shape is removed from stage
