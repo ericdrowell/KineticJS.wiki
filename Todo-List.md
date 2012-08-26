@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* event detection may not be working on mobile devices when zoomed in. 
 * in the function _getContentPosition, you are using document.documentElement.scrollTop and document.documentElement.scrollLeft to find out how many pixels the screen has been scrolled.
 But it seems like document.documentElement.scrollTop is not supported by all browser.
 On iPhone safari, the value is always 0, even if the screen has been scrolled vertically.
