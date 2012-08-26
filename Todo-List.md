@@ -1,5 +1,10 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* in the function _getContentPosition, you are using document.documentElement.scrollTop and document.documentElement.scrollLeft to find out how many pixels the screen has been scrolled.
+But it seems like document.documentElement.scrollTop is not supported by all browser.
+On iPhone safari, the value is always 0, even if the screen has been scrolled vertically.
+This is causing the event detection to stop working when the page has been scrolled.
+Maybe use something like document.documentElement.scrollTop || document.body.scrollTop?
 * Node.moveTo() bypasses completely the Container.add() / Container.remove() methods, including the optional ._add() and ._remove() making it harder for a container to add logic for each node.
 The set of methods on Node to change the z-index also access the Container.children array directly, hiding those changes from the container.
 * Investigate static Sprites using the Sprite class
