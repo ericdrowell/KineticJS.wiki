@@ -1,5 +1,7 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* Node.moveTo() bypasses completely the Container.add() / Container.remove() methods, including the optional ._add() and ._remove() making it harder for a container to add logic for each node.
+The set of methods on Node to change the z-index also access the Container.children array directly, hiding those changes from the container.
 * Investigate static Sprites using the Sprite class
 * getIntersections may not be working.  check unit tests
 * layering Layers may not be working.  Write unit test for this case
