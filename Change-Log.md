@@ -2,6 +2,7 @@
 * Enhancements
    * Dependency on Class utility has been removed because it was really slowing down Node instantiations.  New custom solution is about 2x faster
 * Bug Fixes
+   * layer moveToTop(), moveToBottom(), moveUp(), and moveDown() now correctly reorder the scene canvases
 * Pending
    * event detection may not be working on mobile devices when zoomed in. 
    * in the function _getContentPosition, you are using document.documentElement.scrollTop and document.documentElement.scrollLeft to find out how many pixels the screen has been scrolled.
@@ -12,7 +13,6 @@ Maybe use something like document.documentElement.scrollTop || document.body.scr
    * Node.moveTo() bypasses completely the Container.add() / Container.remove() methods, including the optional ._add() and ._remove() making it harder for a container to add logic for each node.
 The set of methods on Node to change the z-index also access the Container.children array directly, hiding those changes from the container.
    * getIntersections may not be working.  check unit tests
-   * layering Layers may not be working.  Write unit test for this case
    * be sure to round the position coordinates for imageData because it may fail in FF
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
    * remove color key when shape is removed from stage
