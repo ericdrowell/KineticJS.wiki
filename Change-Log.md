@@ -7,6 +7,7 @@
    * Sprite afterFrame function now only executes once because its purpose is for animation key switching.  Once the key has switched, it doesn't make sense to continue executing the afterFrame function because the sprite is now on a different animation.
    * getIntersections now returns the correct shapes that intersect a point
    * radius property is now transitionable
+   * FF should no longer fail when using non integer coordinates with methods dependent on getImageData() because the pixel coordinates are now rounded
 * Pending
    * event detection may not be working on mobile devices when zoomed in. 
    * in the function _getContentPosition, you are using document.documentElement.scrollTop and document.documentElement.scrollLeft to find out how many pixels the screen has been scrolled.
@@ -15,7 +16,6 @@ On iPhone safari, the value is always 0, even if the screen has been scrolled ve
 This is causing the event detection to stop working when the page has been scrolled.
 Maybe use something like document.documentElement.scrollTop || document.body.scrollTop?
    * setTouchPos may not be working on mobile when page is scrolled 
-   * be sure to round the position coordinates for imageData because it may fail in FF
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
    * remove color key when shape is removed from stage
    * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
