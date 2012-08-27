@@ -17,10 +17,6 @@ On iPhone safari, the value is always 0, even if the screen has been scrolled ve
 This is causing the event detection to stop working when the page has been scrolled.
 Maybe use something like document.documentElement.scrollTop || document.body.scrollTop?
    * setTouchPos may not be working on mobile when page is scrolled 
-   * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
-   * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-   * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
-   * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
    * text shadow only applies to first line of multi-line text
 
 ## v4.0.0 Aug 21 2012
