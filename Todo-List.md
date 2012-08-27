@@ -51,3 +51,4 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * full screen mode?
 * color transitions
 * nodejs support
+* investigate promise pattern for async operations
