@@ -8,6 +8,7 @@
    * getIntersections now returns the correct shapes that intersect a point
    * radius property is now transitionable
    * now removing color key from shapes hash when a shape is removed from stage
+   * multi line text now correctly supports shadows
    * FF should no longer fail when using non integer coordinates with methods dependent on getImageData() because the pixel coordinates are now rounded
 * Pending
    * event detection may not be working on mobile devices when zoomed in. 
@@ -17,7 +18,6 @@ On iPhone safari, the value is always 0, even if the screen has been scrolled ve
 This is causing the event detection to stop working when the page has been scrolled.
 Maybe use something like document.documentElement.scrollTop || document.body.scrollTop?
    * setTouchPos may not be working on mobile when page is scrolled 
-   * text shadow only applies to first line of multi-line text
 
 ## v4.0.0 Aug 21 2012
 * New Features
