@@ -1,4 +1,4 @@
-## v4.0.1 Coming Soon
+## v4.0.1 Aug 26 2012 (Current)
 * Enhancements
    * Dependency on Class utility has been removed because it was really slowing down Node instantiations.  New custom solution is about 2x faster
    * Reintroduced full Circle shape, in which Kinetic.Circle no longer points to Kinetic.Ellipse.  There were too many issues arising from the mixed data type of radius, in which the Ellipse radius could be a number or an object with an x and y property.  Separating the two classes adds a small bit of code to the build file (the Circle class is small), in exchange for a much simpler and stable code base.
