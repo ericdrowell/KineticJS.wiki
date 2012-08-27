@@ -1,7 +1,7 @@
 ## v4.0.1 Aug 26 2012 (Current)
 * Enhancements
    * Dependency on Class utility has been removed because it was really slowing down Node instantiations.  New custom solution is about 2x faster
-   * Reintroduced full Circle shape, in which Kinetic.Circle no longer points to Kinetic.Ellipse.  There were too many issues arising from the mixed data type of radius, in which the Ellipse radius could be a number or an object with an x and y property.  Separating the two classes adds a small bit of code to the build file (the Circle class is small), in exchange for a much simpler and stable code base.
+   * Reintroduced full Circle shape, in which Kinetic.Circle no longer points to Kinetic.Ellipse.
 * Bug Fixes
    * layer moveToTop(), moveToBottom(), moveUp(), and moveDown() now correctly reorder the scene canvases
    * Sprite afterFrame function now only executes once because its purpose is for animation key switching.  Once the key has switched, it doesn't make sense to continue executing the afterFrame function because the sprite is now on a different animation.
