@@ -1,3 +1,12 @@
+## v4.0.2 Coming Soon
+* Pending
+   * investigate adding stage management methods to the Kinetic namespace
+   * investigate custom request anim frame solution.  browser implementation is sometimes jumpy
+   * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
+   * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
+   * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
+   * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
+
 ## v4.0.1 Aug 26 2012 (Current)
 * Enhancements
    * Dependency on Class utility has been removed because it was really slowing down Node instantiations.  New custom solution is about 2x faster
