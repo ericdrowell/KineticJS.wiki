@@ -3,8 +3,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * Investigate static Sprites using the Sprite class
 * provide ability to set dragValidator which is a custom function that determines drag bounds and constraints
 * toJSON and load() methods at Node level
-* sprite should have applyFilter and createImageBuffer methods that inherit from Image
-* line caps for Path
 * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
 * Create module on the home page that lets you configure a custom build to reduce file size. 
 * move dragAnim property from the stage to Kinetic.Global
