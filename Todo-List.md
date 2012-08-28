@@ -14,12 +14,10 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
 * skew transform										
 * setSize and getSize could be moved to node level
-* change alpha to opacity
 * cloak and uncloak methods to hide and show shapes while still listening
 * change simulate to fire
 * transitionTo rotationDeg doesn't work
 * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
-* don't try and detect events if _listening = false (private listening, not to be confused with public listening);
 * set clipping area to layer for drawing performance with Layer property clip
 * transitionTo should convert data types (i.e. radius, scale, etc)
 * use getBlah() instead of attrs.blah internally in the code.  someone requested it because they overwrote a getter method which isn't getting applied internally.
@@ -28,7 +26,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * reinvestigate remove() from Container class
 * fill image rotation
 * corner radius should accept a number or array [0, 0, 10, 10]
-* stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
 * enable simultaneous transitions.  For example, you might want to transition the position with a linear transition, and it's scale with an ease-in-out transition
 * optimize json and don't add defaulted attrs to it
 * optimize event handlers by setting them to outer functions, not inner functions (for performance reasons)
