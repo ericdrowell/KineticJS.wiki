@@ -17,7 +17,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * cloak and uncloak methods to hide and show shapes while still listening
 * change simulate to fire
 * transitionTo rotationDeg doesn't work
-* off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
 * set clipping area to layer for drawing performance with Layer property clip
 * transitionTo should convert data types (i.e. radius, scale, etc)
 * use getBlah() instead of attrs.blah internally in the code.  someone requested it because they overwrote a getter method which isn't getting applied internally.
