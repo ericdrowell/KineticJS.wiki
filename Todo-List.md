@@ -1,11 +1,5 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* investigate adding stage management methods to the Kinetic namespace
-* investigate custom request anim frame solution.  browser implementation is sometimes jumpy
-* the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
-* need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-* JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
-* once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * Investigate static Sprites using the Sprite class
 * provide ability to set dragValidator which is a custom function that determines drag bounds and constraints
 * toJSON and load() methods at Node level
