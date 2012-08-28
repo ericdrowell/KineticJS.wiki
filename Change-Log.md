@@ -1,5 +1,6 @@
 ## v4.0.2 Coming Soon
 * Pending
+   * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
    * investigate adding stage management methods to the Kinetic namespace
    * investigate custom request anim frame solution.  browser implementation is sometimes jumpy
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
