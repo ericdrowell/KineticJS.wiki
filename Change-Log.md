@@ -7,6 +7,7 @@
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
    * sprite should have applyFilter and createImageBuffer methods that inherit from Image
+   * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
    * line caps for Path
 
 ## v4.0.1 Aug 26 2012 (Current)
