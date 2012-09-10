@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* create distinction between simulate() and fire().  fire() will fire a synthetic event, while simulate simulates a true event with bubbling.
 * change evt.shape to evt.targetShape
 * Investigate static Sprites using the Sprite class
 * provide ability to set dragValidator which is a custom function that determines drag bounds and constraints
