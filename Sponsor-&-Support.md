@@ -15,3 +15,12 @@ Please [contact me](http://www.kineticjs.com/contact.php) if you're interested!
 Are you a developer who's gotten a lot of value out of KineticJS and would like to give something back, but you're low on dough?  No worries!  You can also purchase t-shirts and stickers from the KineticJS store to help keep the project going strong.
 
 ##Purchase a Support License
+
+Is your company looking to get the most out of KineticJS?  Are there priority bug fixes or enhancements that you need with the library? The KineticJS Forum currently has thousands of threads, and it's impossible to keep up with all of them.  Purchasing a support license is a great way to get help directly from the source, while ensuring that your enhancement request and bug reports are addressed before everyone else. 
+
+For just $300 per developer per month, you'll be able to:
+
+* email me directly with questions and get a response within 24 hours
+* file priority enhancement requests and bug fixes that will usually make it to the following release within 1 - 2 weeks
+
+Please [contact me](http://www.kineticjs.com/contact.php) if you're interested! 
