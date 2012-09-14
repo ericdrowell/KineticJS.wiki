@@ -51,7 +51,7 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 ## Guiding Principles
 
 * Speed
-* Scale (Enterprise Applications)
+* Scale (lots of nodes)
 * Flexibility
 * Familiar API (for devs with HTML, CSS, JS, and jQuery backgrounds)
 * Extensibility
