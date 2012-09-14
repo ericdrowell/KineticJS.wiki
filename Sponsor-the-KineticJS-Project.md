@@ -7,6 +7,7 @@ For $500 per month, you'll get:
 * Your company logo and info on a sponsor page in Github
 * Your company logo and link on the footer of every www.html5canvastutorials.com page (700,000+ unique page views per month)
 * Your company logo and info at the beginning of KineticJS presentations (when applicable)
+* Your company and link at the top of the download and source files
 
 Please [contact me](http://www.kineticjs.com/contact.php) if you're interested! 
 
