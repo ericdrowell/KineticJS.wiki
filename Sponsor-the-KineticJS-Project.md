@@ -11,4 +11,6 @@ For $500 per month, you'll get:
 
 Please [contact me](http://www.kineticjs.com/contact.php) if you're interested! 
 
+## KineticJS Store
+
 Are you a developer who's gotten a lot of value out of KineticJS and would like to give something back, but you're low on dough?  No worries!  You can also purchase t-shirts and stickers from the [KineticJS Store](http://www.kineticjs.com/store.php) to help keep the project going strong.
