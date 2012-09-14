@@ -11,7 +11,7 @@ For $300 per developer per month, you'll be able to:
 * If I do not reply within three days, I'll return the full fee for that month.
 * You can cancel the support license at any time.
 * The license does not include debugging your code base.  If however you have specific code questions, you can setup a [jsfiddle](http://www.jsfiddle.net) demo and I can help you there.
-* I cannot guarantee that suggested bug fixes and enhancements will make it into the KineticJS codebase.  For the most part, all bug fix requests, if valid, will be resolved and pushed to the following release.  Enhancement requests are subject to the KineticJS [Guiding Principles](https://github.com/ericdrowell/KineticJS/wiki).
+* I cannot guarantee that suggested bug fixes and enhancements will make it into the KineticJS codebase.  For the most part, all bug fix requests, if valid, will be resolved and included with the following release.  Enhancement requests are subject to the KineticJS [Guiding Principles](https://github.com/ericdrowell/KineticJS/wiki).
 
 
 Please [contact me](http://www.kineticjs.com/contact.php) if you're interested! 
