@@ -6,7 +6,7 @@ For $300 per developer per month, you'll be able to:
 * file priority enhancement requests and bug fixes that will usually make it to the following release within 1 - 2 weeks
 
 ## Terms and Conditions
-* All queries will be made via email to the address that I'll provide for you.  Due to an incredibly busy schedule, I'm not available for phone calls.
+* All queries will be made via email to the address that I provide.  Due to an incredibly busy schedule, I'm not available for phone calls.
 * Full payment must be received before services are rendered.  The license expires one month after payment is received.
 * If I do not reply within three days, I'll return the full fee for that month.
 * You can cancel the support license at any time.
