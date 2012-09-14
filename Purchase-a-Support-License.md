@@ -1,4 +1,4 @@
-Is your company looking to get the most out of KineticJS?  Do you have priority bug fixes or enhancements that you need as soon as possible? Purchasing a support license is a great way to get help directly from the source, while ensuring that your enhancement request and bug reports are addressed before everyone else. 
+Is your company looking to get the most out of KineticJS?  Do you have priority bug fixes or enhancements that need to be addressed as soon as possible? Purchasing a support license is a great way to get help directly from the source, while ensuring that your enhancement request and bug reports are addressed before everyone else. 
 
 For $300 per developer per month, you'll be able to:
 
