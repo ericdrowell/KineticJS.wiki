@@ -2,7 +2,9 @@ Is your company looking to get the most out of KineticJS?  Are there priority bu
 
 For $300 per developer per month, you'll be able to:
 
-* email me directly with questions and get a response within 24 hours
+* email me directly with questions and get a response within 36 hours
 * file priority enhancement requests and bug fixes that will usually make it to the following release within 1 - 2 weeks
+
+Note: a support license does not include debugging your code base.  If however you have specific code questions, you can setup a [jsfiddle](http://www.jsfiddle.net) demo and I can help you there.
 
 Please [contact me](http://www.kineticjs.com/contact.php) if you're interested! 
