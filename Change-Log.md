@@ -4,6 +4,7 @@
 * Bug Fixes
    * Fix Layer.moveToBottom() when only one layer is present (Thanks Adam Wróbel!)
 * Pending
+   * add isListening method which maps to getListening.  or remove getListening all together.  It's not consistent with isVisible
    * mousewheel click and scroll support
    * setting text to an integer via setText() fails
    * shapes inside layer with visible=false may still be catching events
