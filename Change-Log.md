@@ -1,6 +1,7 @@
 ## v4.0.2 Coming Soon
 * Enhancements
    * clone() now does a deep copy by also cloning children nodes (Thanks David Johansson!)
+   * when calling layer.show() or hide(), the physical canvas element is shown or hidden rather than drawing or clearing the context.  This greatly improves layer hide and show performance.  (Thanks Adam Wróbel!)
 * Bug Fixes
    * Fix Layer.moveToBottom() when only one layer is present (Thanks Adam Wróbel!)
 * Pending
