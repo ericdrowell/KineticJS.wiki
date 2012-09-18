@@ -4,6 +4,7 @@
 * Bug Fixes
    * Fix Layer.moveToBottom() when only one layer is present (Thanks Adam Wróbel!)
 * Pending
+   * mousewheel click and scroll support
    * setting text to an integer via setText() fails
    * shapes inside layer with visible=false may still be catching events
    * should be able to bind listeners to an array of nodes like this: layer.get('.foo').on('click', ...);
