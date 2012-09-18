@@ -1,4 +1,6 @@
 ## v4.0.2 Coming Soon
+* Bug Fixes
+   * Fix Layer.moveToBottom/moveDown when only one layer is present (Thanks Adam Wróbel!)
 * Pending
    * shapes inside layer with visible=false may still be catching events
    * should be able to bind listeners to an array of nodes like this: layer.get('.foo').on('click', ...);
