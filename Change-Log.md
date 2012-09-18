@@ -1,6 +1,6 @@
 ## v4.0.2 Coming Soon
 * Enhancements
-   * clone() now does a deep clone by also cloning children nodes (Thanks David Johansson!)
+   * clone() now does a deep copy by also cloning children nodes (Thanks David Johansson!)
 * Bug Fixes
    * Fix Layer.moveToBottom() when only one layer is present (Thanks Adam Wróbel!)
 * Pending
