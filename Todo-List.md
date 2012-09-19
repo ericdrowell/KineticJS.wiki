@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* add() should work like moveTo() if the node has already been added to stage
 * inner shadow vs outer shadow
 * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
 * create distinction between simulate() and fire().  fire() will fire a synthetic event, while simulate simulates a true event with bubbling.
