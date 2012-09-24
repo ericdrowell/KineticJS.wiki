@@ -7,7 +7,7 @@
 * Bug Fixes
    * Fix Layer.moveToBottom() when only one layer is present (Thanks Adam Wróbel!)
    * setting text to an integer via setText() no longer fails
-   * If a framework extendning the DOM is used (like MooTools or prototype) toJSON now serializes "Number"-object correctly (Thanks David Johansson!)
+   * If a framework extending the DOM is used (like MooTools or prototype) toJSON now serializes "Number"-object correctly (Thanks David Johansson!)
 * Pending
    * rect rounded corners can accept an array.  images should also be able to use rounded corners
    * mousewheel click and scroll support   
