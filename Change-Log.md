@@ -6,10 +6,10 @@
    * added isListening and isDraggable aliases for consistency
 * Bug Fixes
    * Fix Layer.moveToBottom() when only one layer is present (Thanks Adam Wróbel!)
+   * setting text to an integer via setText() no longer fails
 * Pending
    * rect rounded corners can accept an array.  images should also be able to use rounded corners
-   * mousewheel click and scroll support
-   * setting text to an integer via setText() fails
+   * mousewheel click and scroll support   
    * shapes inside layer with visible=false may still be catching events
    * should be able to bind listeners to an array of nodes like this: layer.get('.foo').on('click', ...);
    * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
