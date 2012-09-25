@@ -13,7 +13,6 @@
    * rect rounded corners can accept an array.  images should also be able to use rounded corners
    * mousewheel click and scroll support   
    * shapes inside layer with visible=false may still be catching events
-   * should be able to bind listeners to an array of nodes like this: layer.get('.foo').on('click', ...);
    * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
    * investigate adding stage management methods to the Kinetic namespace
    * investigate custom request anim frame solution.  browser implementation is sometimes jumpy
