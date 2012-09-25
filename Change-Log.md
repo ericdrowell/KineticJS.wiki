@@ -11,6 +11,7 @@
    * If a framework extending the DOM is used (like MooTools or prototype) toJSON now serializes "Number"-object correctly (Thanks David Johansson!)
    * You can now dynamically switch between different fill types, including colors, linear gradients, radial gradients, and patterns
    * text shadows now work correctly with text paths (Thanks David Johansson!)
+   * Corrected Kinetic.Path.getPointOnLine() to work in negative x direction (Thanks David Johansson!)
 
 ## v4.0.1 Aug 26 2012 (Current)
 * Enhancements
