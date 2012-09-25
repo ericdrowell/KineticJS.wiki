@@ -10,19 +10,6 @@
    * setting text to an integer via setText() no longer fails
    * If a framework extending the DOM is used (like MooTools or prototype) toJSON now serializes "Number"-object correctly (Thanks David Johansson!)
    * You can now dynamically switch between different fill types, including colors, linear gradients, radial gradients, and patterns
-* Pending
-   * rect rounded corners can accept an array.  images should also be able to use rounded corners
-   * mousewheel click and scroll support   
-   * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
-   * investigate adding stage management methods to the Kinetic namespace
-   * investigate custom request anim frame solution.  browser implementation is sometimes jumpy
-   * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
-   * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-   * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
-http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
-   * sprite should have applyFilter and createImageBuffer methods that inherit from Image
-   * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
-   * line caps for Path
 
 ## v4.0.1 Aug 26 2012 (Current)
 * Enhancements
