@@ -1,5 +1,6 @@
 ## v4.0.2 Coming Soon
 * Enhancements
+   * improved attr setting performance
    * New Collections class enables you to apply methods to all of the nodes returned from get().  e.g. `stage.get('.foo').apply('setX', 400);`.  The Collections class also has a handy `each()` method for quickly iterating over an array of nodes (Thanks David Johansson for getting this going!)
    * clone() now does a deep copy by also cloning children nodes (Thanks David Johansson!)
    * when calling layer.show() or hide(), the physical canvas element is shown or hidden rather than drawing or clearing the context.  This greatly improves layer hide and show performance.  (Thanks Adam Wróbel!)
