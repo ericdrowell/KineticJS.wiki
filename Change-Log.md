@@ -9,6 +9,7 @@
    * Fix Layer.moveToBottom() when only one layer is present (Thanks Adam Wróbel!)
    * setting text to an integer via setText() no longer fails
    * If a framework extending the DOM is used (like MooTools or prototype) toJSON now serializes "Number"-object correctly (Thanks David Johansson!)
+   * You can now dynamically switch between different fill types, including colors, linear gradients, radial gradients, and patterns
 * Pending
    * rect rounded corners can accept an array.  images should also be able to use rounded corners
    * mousewheel click and scroll support   
@@ -18,7 +19,7 @@
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
    * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
-   * once you set an image fill, you can't change it to a gradient fill http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
+http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
    * sprite should have applyFilter and createImageBuffer methods that inherit from Image
    * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
    * line caps for Path
