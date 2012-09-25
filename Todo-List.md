@@ -1,6 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* setZIndex doesn't reorder layer canvas element
+* setZIndex doesn't reorder layer canvas element. need to create a layer extender
 * once the configurator is available, I should add an image loader utility class to help devs with loading images
 * add() should work like moveTo() if the node has already been added to stage
 * inner shadow vs outer shadow
