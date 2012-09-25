@@ -1,17 +1,17 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-   * rect rounded corners can accept an array.  images should also be able to use rounded corners
-   * mousewheel click and scroll support   
-   * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
-   * investigate adding stage management methods to the Kinetic namespace
-   * investigate custom request anim frame solution.  browser implementation is sometimes jumpy
-   * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
-   * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-   * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
+* rect rounded corners can accept an array.  images should also be able to use rounded corners
+* mousewheel click and scroll support   
+* off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
+* investigate adding stage management methods to the Kinetic namespace
+* investigate custom request anim frame solution.  browser implementation is sometimes jumpy
+* the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
+* need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
+* JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
 http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
-   * sprite should have applyFilter and createImageBuffer methods that inherit from Image
-   * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
-   * line caps for Path
+* sprite should have applyFilter and createImageBuffer methods that inherit from Image
+* stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
+* line caps for Path
 * setZIndex doesn't reorder layer canvas element. need to create a layer extender
 * once the configurator is available, I should add an image loader utility class to help devs with loading images
 * add() should work like moveTo() if the node has already been added to stage
