@@ -3,6 +3,7 @@
    * New Collections class enables you to apply methods to all of the nodes returned from get().  e.g. `stage.get('.foo').apply('setX', 400);`.  The Collections class also has a handy `each()` method for quickly iterating over an array of nodes.  You can also use `stage.get('.foo').on('click', '...')` (Thanks David Johansson for getting this going!)
    * new `dragBoundFunc` property which enables you to define the drag and drop bounds function.  In addition to constraining the drag and drop motion vertically and horizontally, you can also create custom functions that constrain the motion diagonally, radially, or whatever you can come up with.  The `dragBoundFunc` property has replaced the `dragBounds` and `dragConstraint` properties because they are no redundant. (Thanks David Johansson!)
 * Enhancements
+   * `remove()` method now only requires the node that needs to be removed.  i.e. to remove a node, you no longer use `node.getParent().remove(node)`.  Now you just use `node.remove()`;
    * improved attr setting performance
    * clone() now does a deep copy by also cloning children nodes (Thanks David Johansson!)
    * when calling layer.show() or hide(), the physical canvas element is shown or hidden rather than drawing or clearing the context.  This greatly improves layer hide and show performance.  (Thanks Adam Wróbel!)
