@@ -20,7 +20,6 @@ http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * create distinction between simulate() and fire().  fire() will fire a synthetic event, while simulate simulates a true event with bubbling.
 * change evt.shape to evt.targetShape
 * Investigate static Sprites using the Sprite class
-* provide ability to set dragValidator which is a custom function that determines drag bounds and constraints
 * toJSON and load() methods at Node level
 * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
 * Create module on the home page that lets you configure a custom build to reduce file size. 
@@ -28,20 +27,15 @@ http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * investigate isObject, because it apparently isn't working as expected http://www.kineticjs.com/forum/viewtopic.php?f=8&t=769&p=3156#p3156
 * problem with crop and scaling http://www.kineticjs.com/forum/viewtopic.php?f=8&t=991&p=3155#p3155
 * group.toImage() may not be working correctly http://www.kineticjs.com/forum/viewtopic.php?f=8&t=981&p=3151#p3151
-* coerce Number to String if dev defines text property as a number and not a string
-* possible problem when selecting groups from stage or layer using .get()
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
 * skew transform										
-* setSize and getSize could be moved to node level
 * cloak and uncloak methods to hide and show shapes while still listening
-* change simulate to fire
 * transitionTo rotationDeg doesn't work
 * set clipping area to layer for drawing performance with Layer property clip
 * transitionTo should convert data types (i.e. radius, scale, etc)
 * use getBlah() instead of attrs.blah internally in the code.  someone requested it because they overwrote a getter method which isn't getting applied internally.
 * consider passing node to transition callback function
-* reinvestigate dragBounds and dragConstraint logic.  stage and layer drag constraints don't work as expected.  need to revise
-* reinvestigate remove() from Container class
+* remove multiple bindings by namespace .off('.foobar')
 * fill image rotation
 * corner radius should accept a number or array [0, 0, 10, 10]
 * enable simultaneous transitions.  For example, you might want to transition the position with a linear transition, and it's scale with an ease-in-out transition
