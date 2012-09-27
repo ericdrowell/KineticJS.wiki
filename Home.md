@@ -8,7 +8,7 @@ Kinetic stages are made up of user defined layers.  Each layer has two canvas co
 
 All nodes can be styled and transformed.  Although KineticJS has prebuilt shapes available, such as rectangles, circles, images, sprites, text, lines, polygons, regular polygons, paths, stars, etc., you can also create custom shapes by instantiating the Shape class and creating a draw function.
 
-Once you have a stage set up with layers and shapes, you can bind event listeners, transition nodes, and run animations.
+Once you have a stage set up with layers and shapes, you can bind event listeners, transition nodes, run animations, apply filters, and much more.
 
 ## Features
 
