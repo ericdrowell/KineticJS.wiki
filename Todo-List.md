@@ -1,6 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* if node is not listening, make sure event object bubbles through it ang continues up the tree
+* if node is not listening, make sure event object bubbles through it and continues up the tree
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * mousewheel click and scroll support   
 * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
