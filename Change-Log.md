@@ -1,4 +1,4 @@
-## v4.0.2 Coming Soon
+## v4.0.2 Sep 27 2012 (Current)
 * New Features
    * New Collections class enables you to apply methods to all of the nodes returned from get().  e.g. `stage.get('.foo').apply('setX', 400);`.  The Collections class also has a handy `each()` method for quickly iterating over an array of nodes.  You can also use `stage.get('.foo').on('click', '...')` (Thanks David Johansson for getting this going!)
    * new `dragBoundFunc` property which enables you to define the drag and drop bounds function.  In addition to constraining the drag and drop motion vertically and horizontally, you can also create custom functions that constrain the motion diagonally, radially, or whatever you can come up with.  The `dragBoundFunc` property has replaced the `dragBounds` and `dragConstraint` properties because they are no redundant. (Thanks David Johansson!)
@@ -16,7 +16,7 @@
    * text shadows now work correctly with text paths (Thanks David Johansson!)
    * Corrected Kinetic.Path.getPointOnLine() to work in negative x direction (Thanks David Johansson!)
 
-## v4.0.1 Aug 26 2012 (Current)
+## v4.0.1 Aug 26 2012
 * Enhancements
    * Dependency on Class utility has been removed because it was really slowing down Node instantiations.  New custom solution is about 2x faster
    * Reintroduced full Circle shape, in which Kinetic.Circle no longer points to Kinetic.Ellipse.
