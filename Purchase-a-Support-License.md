@@ -9,7 +9,7 @@ For $300 per developer per month, you'll be able to:
 * All queries will be made via email to the address that I provide.  Due to an incredibly busy schedule, I'm not available for phone calls.
 * Full payment must be received before services are rendered.  The license expires one month after payment is received.
 * If I do not reply within three days, I'll return the full fee for that month.
-* The license does not include debugging your code base.  If however you have specific code questions, you can setup a [jsfiddle](http://www.jsfiddle.net) demo and I can help you there.
+* **The license does not include debugging your code base**.  If however you have specific code questions, you can setup a [jsfiddle](http://www.jsfiddle.net) demo and I can help you there.
 * I cannot guarantee that suggested bug fixes and enhancements will make it into the KineticJS codebase.  For the most part, all bug fix requests, if valid, will be resolved and included with the next release.  Enhancement requests are subject to the KineticJS [Guiding Principles](https://github.com/ericdrowell/KineticJS/wiki).
 
 
