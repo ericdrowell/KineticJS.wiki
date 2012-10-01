@@ -1,4 +1,4 @@
-## v4.0.3 Comong Soon
+## v4.0.3 Coming Soon
 * Pending
    * setZIndex doesn't reorder layer canvases
    * provide a way to set non attrs such as zinder with instance config
