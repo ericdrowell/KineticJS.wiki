@@ -1,3 +1,8 @@
+## v4.0.3 Comong Soon
+* Pending
+   * setZIndex doesn't reorder layer canvases
+   * provide a way to set non attrs such as zinder with instance config
+
 ## v4.0.2 Sep 27 2012 (Current)
 * New Features
    * New Collections class enables you to apply methods to all of the nodes returned from get().  e.g. `stage.get('.foo').apply('setX', 400);`.  The Collections class also has a handy `each()` method for quickly iterating over an array of nodes.  You can also use `stage.get('.foo').on('click', '...')` (Thanks David Johansson for getting this going!)
