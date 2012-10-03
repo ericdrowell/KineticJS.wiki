@@ -1,6 +1,8 @@
 ## v4.0.3 Coming Soon
 * New Features
    * new mouseenter and mouseleave events which work similarly to jQuery.  This enables stronger event delegation support
+* Enhancements
+   * you can now remove groups of listeners via a name selector with the off() method (Thanks David Johansson!)
 * Bug Fixes
    * layer children events no longer fire when layer is hidden (Thanks Adam Wróbel for getting this started!)
 * Pending
