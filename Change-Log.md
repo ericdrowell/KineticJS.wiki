@@ -1,6 +1,8 @@
 ## v4.0.3 Coming Soon
+* Bug Fixes
+   * layer children events no longer fire when layer is hidden (Thanks Adam Wróbel for getting this started!)
 * Pending
-   * layer children events are still firing even when layer is hidden
+   * mouseover is behaving like mouseenter.  Need a true mouseover and mouseout event in order to properly support event delegation
    * setZIndex doesn't reorder layer canvases
    * provide a way to set non attrs such as zindex with instance config
 
