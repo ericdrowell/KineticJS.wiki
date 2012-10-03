@@ -1,8 +1,10 @@
 ## v4.0.3 Coming Soon
+* New Features
+   * new mouseenter and mouseleave events which work similarly to jQuery.  This enables stronger event delegation support
 * Bug Fixes
    * layer children events no longer fire when layer is hidden (Thanks Adam Wróbel for getting this started!)
 * Pending
-   * mouseover is behaving like mouseenter.  Need a true mouseover and mouseout event in order to properly support event delegation
+   * reinvestigate shape type selectors e.g. .get('Rect'), and also reinvestigate .get(selector).on to make sure it's working properly.  Add more unit tests
    * setZIndex doesn't reorder layer canvases
    * provide a way to set non attrs such as zindex with instance config
 
