@@ -1,5 +1,6 @@
 ## v4.0.3 Coming Soon
 * Pending
+   * layer children events are still firing even when layer is hidden
    * setZIndex doesn't reorder layer canvases
    * provide a way to set non attrs such as zindex with instance config
 
