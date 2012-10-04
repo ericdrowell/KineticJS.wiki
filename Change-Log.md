@@ -1,6 +1,6 @@
 ## v4.0.3 Coming Soon
 * New Features
-   * new mouseenter and mouseleave events which work similarly to jQuery.  This enables stronger event delegation support
+   * new mouseenter and mouseleave events.  This enables stronger event delegation support
 * Enhancements
    * you can now remove groups of listeners via a name selector with the off() method (Thanks David Johansson!)
    * toJSON() method can now serialize any node, including the stage, layers, groups, and shapes.
