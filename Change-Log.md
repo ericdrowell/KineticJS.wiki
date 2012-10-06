@@ -5,6 +5,7 @@
    * you can now remove groups of listeners via a name selector with the off() method (Thanks David Johansson!)
    * toJSON() method can now serialize any node, including the stage, layers, groups, and shapes.
    * removed stage.load() method.  You can now deserialize any node, including the stage, layers, groups, and shapes, by creating a node from a json string using Kinetic.Node.create()
+   * line caps styles are now enabled for paths
 * Bug Fixes
    * layer children events no longer fire when layer is hidden (Thanks Adam Wróbel for getting this started!)
    * setZIndex() now correctly reorders layer canvases
