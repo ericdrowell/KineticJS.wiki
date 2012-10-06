@@ -7,9 +7,9 @@
    * removed stage.load() method.  You can now deserialize any node, including the stage, layers, groups, and shapes, by creating a node from a json string using Kinetic.Node.create()
 * Bug Fixes
    * layer children events no longer fire when layer is hidden (Thanks Adam Wróbel for getting this started!)
+   * setZIndex() now correctly reorders layer canvases
 * Pending
    * reinvestigate shape type selectors e.g. .get('Rect'), and also reinvestigate .get(selector).on to make sure it's working properly.  Add more unit tests
-   * setZIndex doesn't reorder layer canvases
    * provide a way to set non attrs such as zindex with instance config
 
 ## v4.0.2 Sep 27 2012 (Current)
