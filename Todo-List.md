@@ -13,8 +13,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * sprite should have applyFilter and createImageBuffer methods that inherit from Image
 * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
-* line caps for Path
-* setZIndex doesn't reorder layer canvas element. need to create a layer extender
 * once the configurator is available, I should add an image loader utility class to help devs with loading images
 * add() should work like moveTo() if the node has already been added to stage
 * inner shadow vs outer shadow
