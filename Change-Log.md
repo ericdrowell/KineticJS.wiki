@@ -12,9 +12,6 @@
    * setZIndex() now correctly reorders layer canvases
    * opacity can now be applied to the stage (Thanks David Johansson!)
    * text shadow offset now works correctly
-* Pending
-   * reinvestigate shape type selectors e.g. .get('Rect'), and also reinvestigate .get(selector).on to make sure it's working properly.  Add more unit tests
-   * provide a way to set non attrs such as zindex with instance config
 
 ## v4.0.2 Sep 27 2012 (Current)
 * New Features
