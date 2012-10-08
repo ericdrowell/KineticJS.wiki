@@ -12,6 +12,7 @@
    * setZIndex() now correctly reorders layer canvases
    * opacity can now be applied to the stage (Thanks David Johansson!)
    * text shadow offset now works correctly
+   * layer.toDataURL() and stage.toDataURL() now work correctly when using hidden layers
 
 ## v4.0.2 Sep 27 2012 (Current)
 * New Features
