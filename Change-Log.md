@@ -14,7 +14,7 @@
    * text shadow offset now works correctly
    * layer.toDataURL() and stage.toDataURL() now work correctly when using hidden layers
 * Pending
-   * move width and height attrs to the node level.  Create getters and setters that use bounding boxes around nodes (including shapes).  For example, to define the size of an ellipse, you could also set its width and height rather than setting the radius.
+   * move width and height attrs to the node level.  Create getters and setters that use bounding boxes around nodes (including shapes).  For example, to define the size of an ellipse, you could set its width and height rather than setting the radius.
 
 ## v4.0.2 Sep 27 2012 (Current)
 * New Features
