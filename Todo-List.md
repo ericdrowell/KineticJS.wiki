@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* TextPath getTextWidth and Text getBoxWidth are inconsistent.  Reevaluate API
 * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
 * if node is not listening, make sure event object bubbles through it and continues up the tree
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
@@ -15,12 +16,10 @@ http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
 * once the configurator is available, I should add an image loader utility class to help devs with loading images
 * add() should work like moveTo() if the node has already been added to stage
-* inner shadow vs outer shadow
 * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
 * create distinction between simulate() and fire().  fire() will fire a synthetic event, while simulate simulates a true event with bubbling.
 * change evt.shape to evt.targetShape
 * Investigate static Sprites using the Sprite class
-* toJSON and load() methods at Node level
 * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
 * Create module on the home page that lets you configure a custom build to reduce file size. 
 * move dragAnim property from the stage to Kinetic.Global
@@ -35,15 +34,12 @@ http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * transitionTo should convert data types (i.e. radius, scale, etc)
 * use getBlah() instead of attrs.blah internally in the code.  someone requested it because they overwrote a getter method which isn't getting applied internally.
 * consider passing node to transition callback function
-* remove multiple bindings by namespace .off('.foobar')
 * fill image rotation
-* corner radius should accept a number or array [0, 0, 10, 10]
 * enable simultaneous transitions.  For example, you might want to transition the position with a linear transition, and it's scale with an ease-in-out transition
 * optimize json and don't add defaulted attrs to it
 * optimize event handlers by setting them to outer functions, not inner functions (for performance reasons)
 * have a way to cancel events before they happen, like canceling dragmove or dragend
 * .add(node1, node2, node3, node4)
-* make stroke an object and add type property which can be inner, outer, or center
 * give ability to apply alpha to stroke and fill separately.
 * loop transitions
 * rewind transitions
