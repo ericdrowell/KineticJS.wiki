@@ -1,5 +1,5 @@
 ## Oct 29th - Nov 1st 2012
-* **Session:** Custom Graphics for Your Web Application: The HTML5 Canvas and Kinetic.js
+* **Session:** [Custom Graphics for Your Web Application: The HTML5 Canvas and Kinetic.js](http://devconnections.com/shows/fall2012/sessions.aspx?s=189)
 * **Event:** [DevConnections](http://devconnections.com/shows/fall2012/sessions.aspx?s=189)
 * **Speaker:** [Jason Follas](http://devconnections.com/shows/fall2012/speakers.aspx?s=189&sp=2762)
 * **Place:** Los Vegas, NV at the Belagio
