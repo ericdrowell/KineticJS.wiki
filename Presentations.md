@@ -3,4 +3,4 @@
 * **Speaker:** [Jason Follas](http://devconnections.com/shows/fall2012/speakers.aspx?s=189&sp=2762)
 * **Date:** Oct 29th - Nov 1st 2012
 * **Place:** Los Vegas, NV at the Belagio
-* **Presentation:**  
+* **Presentation:** [https://github.com/jfollas/CanvasKineticDemo](https://github.com/jfollas/CanvasKineticDemo) 
