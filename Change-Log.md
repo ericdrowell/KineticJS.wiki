@@ -7,14 +7,13 @@
    * removed stage.load() method.  You can now deserialize any node, including the stage, layers, groups, and shapes, by creating a node from a json string using Kinetic.Node.create()
    * line caps styles are now enabled for paths
    * get() now also supports shape type selectors (Thanks David Johansson!)
+   * moved width and height attrs to the node level.  Created getters and setters that use bounding boxes around select nodes.  For example, to define the size of an ellipse, you could set its width and height rather than setting the radius.
 * Bug Fixes
    * layer children events no longer fire when layer is hidden (Thanks Adam Wróbel for getting this started!)
    * setZIndex() now correctly reorders layer canvases
    * opacity can now be applied to the stage (Thanks David Johansson!)
    * text shadow offset now works correctly
    * layer.toDataURL() and stage.toDataURL() now work correctly when using hidden layers
-* Pending
-   * move width and height attrs to the node level.  Create getters and setters that use bounding boxes around nodes (including shapes).  For example, to define the size of an ellipse, you could set its width and height rather than setting the radius.
 
 ## v4.0.2 Sep 27 2012 (Current)
 * New Features
