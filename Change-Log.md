@@ -8,6 +8,7 @@
    * line caps styles are now enabled for paths
    * get() now also supports shape type selectors (Thanks David Johansson!)
    * moved width and height attrs to the node level.  Created getters and setters that use bounding boxes around select nodes.  For example, to define the size of an ellipse, you could set its width and height rather than setting the radius.
+   * Kinetic.Text getWidth() and getHeight() now return calculated width and height.  Removed getBoxWidth() and getBoxHeight() methods.
 * Bug Fixes
    * layer children events no longer fire when layer is hidden (Thanks Adam Wróbel for getting this started!)
    * setZIndex() now correctly reorders layer canvases
