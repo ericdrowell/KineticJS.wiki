@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* replace all double quotes with single quotes for consistency
 * new Arc shape
 * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
 * if node is not listening, make sure event object bubbles through it and continues up the tree
