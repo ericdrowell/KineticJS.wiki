@@ -1,3 +1,7 @@
+## v4.0.4 Coming Soon
+* New Features
+   * new configurator support which enables custom builds to reduce the KineticJS file size as much as possible
+
 ## v4.0.3 Oct 11 2012 (Current)
 * New Features
    * new mouseenter and mouseleave events.  This enables more flexibility with event delegation
