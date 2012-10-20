@@ -1,6 +1,6 @@
 ## v4.0.4 Oct 19 2012 (Current)
 * New Features
-   * new custom build configurator support which enables you to specify the minimal modules needed for your application in order to reduce the JavaScript file size as much as possible
+   * new custom build configurator support which enables you to specify the exact modules needed for your application in order to reduce the JavaScript file size as much as possible
 
 ## v4.0.3 Oct 11 2012
 * New Features
