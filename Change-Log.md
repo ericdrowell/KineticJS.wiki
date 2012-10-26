@@ -1,3 +1,8 @@
+## v4.0.5 Coming Soon
+* Pending
+   * create custom requestAnimFrame implementation because animations are sometimes a bit jumpy https://github.com/ericdrowell/KineticJS/issues/127
+   * clone() breaks sometimes https://github.com/ericdrowell/KineticJS/issues/128
+
 ## v4.0.4 Oct 19 2012 (Current)
 * New Features
    * new custom build configurator support which enables you to specify the exact modules needed for your application in order to reduce the JavaScript file size as much as possible
