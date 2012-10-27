@@ -2,6 +2,7 @@
 * Pending
    * create custom requestAnimFrame implementation because animations are sometimes a bit jumpy https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
+   * event object continues to bubble past the canvas when cancelBubble = true
 
 ## v4.0.4 Oct 19 2012 (Current)
 * New Features
