@@ -7,6 +7,7 @@
    * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
+   * shear transform attr
 
 
 ## v4.0.4 Oct 19 2012 (Current)
