@@ -3,6 +3,11 @@
    * create custom requestAnimFrame implementation because animations are sometimes a bit jumpy https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
    * event object continues to bubble past the canvas when cancelBubble = true
+   * if node is not listening, make sure event object bubbles through it and continues up the tree
+   * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
+   * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
+   * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
+
 
 ## v4.0.4 Oct 19 2012 (Current)
 * New Features
