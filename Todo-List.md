@@ -3,15 +3,10 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * replace all double quotes with single quotes for consistency
 * new Arc shape
 * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
-* if node is not listening, make sure event object bubbles through it and continues up the tree
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * mousewheel click and scroll support   
-* off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
 * investigate adding stage management methods to the Kinetic namespace
-* investigate custom request anim frame solution.  browser implementation is sometimes jumpy
-* the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
 * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-* JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
 http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * sprite should have applyFilter and createImageBuffer methods that inherit from Image
 * stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
@@ -22,20 +17,17 @@ http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * change evt.shape to evt.targetShape
 * Investigate static Sprites using the Sprite class
 * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
-* Create module on the home page that lets you configure a custom build to reduce file size. 
-* move dragAnim property from the stage to Kinetic.Global
 * investigate isObject, because it apparently isn't working as expected http://www.kineticjs.com/forum/viewtopic.php?f=8&t=769&p=3156#p3156
 * problem with crop and scaling http://www.kineticjs.com/forum/viewtopic.php?f=8&t=991&p=3155#p3155
 * group.toImage() may not be working correctly http://www.kineticjs.com/forum/viewtopic.php?f=8&t=981&p=3151#p3151
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
 * skew transform										
-* cloak and uncloak methods to hide and show shapes while still listening
+* cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
 * transitionTo rotationDeg doesn't work
 * set clipping area to layer for drawing performance with Layer property clip
 * transitionTo should convert data types (i.e. radius, scale, etc)
 * use getBlah() instead of attrs.blah internally in the code.  someone requested it because they overwrote a getter method which isn't getting applied internally.
 * consider passing node to transition callback function
-* fill image rotation
 * enable simultaneous transitions.  For example, you might want to transition the position with a linear transition, and it's scale with an ease-in-out transition
 * optimize json and don't add defaulted attrs to it
 * optimize event handlers by setting them to outer functions, not inner functions (for performance reasons)
