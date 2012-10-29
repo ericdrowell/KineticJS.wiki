@@ -8,6 +8,7 @@
    * the all transitions tutorial seems a little jumpy at the end, as if it's forcing a completion too soon
    * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * shear transform attr
+   * invert colors filter
 
 
 ## v4.0.4 Oct 19 2012 (Current)
