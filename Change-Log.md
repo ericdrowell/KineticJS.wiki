@@ -1,5 +1,6 @@
 ## v4.0.5 Coming Soon
 * Pending
+   * use fire() for custom events and simulate() for mouse / touch events
    * create custom requestAnimFrame implementation because animations are sometimes a bit jumpy https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
    * event object continues to bubble past the canvas when cancelBubble = true
