@@ -13,6 +13,7 @@
    * reinvestigate toImage API.  Would rather use two params instead of a config object
    * toImage documentation is wrong.  needs to be a Node method, not stage method
    * investigate AMD support
+   * setDrawFunc() is apparently broken
 
 
 ## v4.0.4 Oct 19 2012 (Current)
