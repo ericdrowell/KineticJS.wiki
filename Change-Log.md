@@ -14,6 +14,7 @@
    * toImage documentation is wrong.  needs to be a Node method, not stage method
    * investigate AMD support
    * setDrawFunc() is apparently broken
+   * investigate animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773&p=2959&hilit=onFrame#p2959
 
 
 ## v4.0.4 Oct 19 2012 (Current)
