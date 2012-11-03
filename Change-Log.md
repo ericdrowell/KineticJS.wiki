@@ -12,7 +12,6 @@ https://github.com/ericdrowell/KineticJS/issues/127
    * shear transform attr
    * invert colors filter
    * reinvestigate toImage API.  Would rather use two params instead of a config object
-   * toImage documentation is wrong.  needs to be a Node method, not stage method
    * setDrawFunc() is apparently broken
    * investigate animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773&p=2959&hilit=onFrame#p2959
 
