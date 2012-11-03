@@ -1,6 +1,6 @@
 ## v4.0.5 Coming Soon
 * New Features
-   * animation objects now contain frame rate property for convenience
+   * animation objects now contain frameRate property for convenience
 * Enhancements
    * Greatly improved animation, transition, and drag and drop performance by introducing dynamic switching between fixed frame rates and dynamic frame rates
 * Pending
