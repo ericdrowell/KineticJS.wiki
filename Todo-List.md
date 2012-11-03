@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* shear transform attr
 * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
 * event object continues to bubble past the canvas when cancelBubble = true
 * investigate AMD support
