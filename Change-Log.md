@@ -1,6 +1,7 @@
 ## v4.0.5 Coming Soon
 * New Features
    * new Brighten filter
+   * new Invert filter
    * new fire() method fires synthetic events without event bubbling
    * animation objects now contain frameRate property for convenience
 * Enhancements
@@ -12,7 +13,6 @@
    * Kinetic.Global.warn() now works correctly in IE9 running on Windows 7 64bit (Thanks soulBit!)
 * Pending
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
-   * invert colors filter
    * investigate animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773&p=2959&hilit=onFrame#p2959
 
 ## v4.0.4 Oct 19 2012 (Current)
