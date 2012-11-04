@@ -1,5 +1,6 @@
 ## v4.0.5 Coming Soon
 * New Features
+   * new Brighten filter
    * new fire() method fires synthetic events without event bubbling
    * animation objects now contain frameRate property for convenience
 * Enhancements
