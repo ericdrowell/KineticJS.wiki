@@ -5,11 +5,12 @@
 * Enhancements
    * Greatly improved animation, transition, and drag and drop performance by introducing dynamic switching between fixed frame rates and dynamic frame rates
    * simulate() method is now used to simulate user events, such as click, mousemove, mouseover, etc.  When events are simulated, they can bubble up the Node tree.
+* Bug Fixes
+   * setDraggable(false) now correctly cancels stage drag and drop when dragging
 * Pending
 https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
    * if node is not listening, make sure event object bubbles through it and continues up the tree
-   * JS error when using setDraggable(false) http://www.kineticjs.com/forum/viewtopic.php?f=8&t=994&p=3175#p3175
    * invert colors filter
    * reinvestigate toImage API.  Would rather use two params instead of a config object
    * setDrawFunc() is apparently broken
