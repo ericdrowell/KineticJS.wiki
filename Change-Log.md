@@ -4,7 +4,7 @@
    * animation objects now contain frameRate property for convenience
 * Enhancements
    * Greatly improved animation, transition, and drag and drop performance by introducing dynamic switching between fixed frame rates and dynamic frame rates
-   * simulate() method is now used specifically to simulate user events, such as click, mousemove, mouseover, etc.  When events are simulated, they also bubble up the Node tree.
+   * simulate() method is now used to simulate user events, such as click, mousemove, mouseover, etc.  When events are simulated, they can bubble up the Node tree.
 * Pending
 https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
