@@ -1,10 +1,11 @@
 ## v4.0.5 Coming Soon
 * New Features
+   * new fire() method fires synthetic events without event bubbling
    * animation objects now contain frameRate property for convenience
 * Enhancements
    * Greatly improved animation, transition, and drag and drop performance by introducing dynamic switching between fixed frame rates and dynamic frame rates
+   * simulate() method is now used specifically to simulate user events, such as click, mousemove, mouseover, etc.  When events are simulated, they also bubble up the Node tree.
 * Pending
-   * use fire() for custom events and simulate() for mouse / touch events
 https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
    * if node is not listening, make sure event object bubbles through it and continues up the tree
