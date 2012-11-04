@@ -7,10 +7,10 @@
    * simulate() method is now used to simulate user events, such as click, mousemove, mouseover, etc.  When events are simulated, they can bubble up the Node tree.
 * Bug Fixes
    * setDraggable(false) now correctly cancels stage drag and drop when dragging
+   * isListening() now takes into account ancestor listening status
 * Pending
 https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
-   * if node is not listening, make sure event object bubbles through it and continues up the tree
    * invert colors filter
    * reinvestigate toImage API.  Would rather use two params instead of a config object
    * setDrawFunc() is apparently broken
