@@ -13,7 +13,6 @@
 https://github.com/ericdrowell/KineticJS/issues/127
    * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
    * invert colors filter
-   * reinvestigate toImage API.  Would rather use two params instead of a config object
    * setDrawFunc() is apparently broken
    * investigate animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773&p=2959&hilit=onFrame#p2959
 
