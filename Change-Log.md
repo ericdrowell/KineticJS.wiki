@@ -1,4 +1,4 @@
-## v4.0.5 Coming Soon
+## v4.0.5 Nov 4 2012 (Current)
 * New Features
    * new Brighten filter (Thanks for getting this started Witali Mik!)
    * new Invert filter
@@ -13,7 +13,7 @@
    * Kinetic.Global.warn() now works correctly in IE9 running on Windows 7 64bit (Thanks soulBit!)
    * Sprite cloning now works correctly
 
-## v4.0.4 Oct 19 2012 (Current)
+## v4.0.4 Oct 19 2012
 * New Features
    * new custom build configurator support which enables you to specify the exact modules needed for your application in order to reduce the JavaScript file size as much as possible
 
