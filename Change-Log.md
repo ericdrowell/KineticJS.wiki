@@ -11,8 +11,8 @@
    * setDraggable(false) now correctly cancels stage drag and drop when dragging
    * isListening() now takes into account ancestor listening status
    * Kinetic.Global.warn() now works correctly in IE9 running on Windows 7 64bit (Thanks soulBit!)
+   * Sprite cloning now works correctly
 * Pending
-   * clone() throwing JS errors https://github.com/ericdrowell/KineticJS/issues/128
    * investigate animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773&p=2959&hilit=onFrame#p2959
 
 ## v4.0.4 Oct 19 2012 (Current)
