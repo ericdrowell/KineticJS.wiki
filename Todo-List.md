@@ -3,7 +3,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
 * reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object
 * shear transform attr
-* off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
 * event object continues to bubble past the canvas when cancelBubble = true
 * investigate AMD support
 * replace all double quotes with single quotes for consistency
@@ -12,20 +11,13 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * mousewheel click and scroll support   
 * investigate adding stage management methods to the Kinetic namespace
-* need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
-http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * sprite should have applyFilter and createImageBuffer methods that inherit from Image
-* stop animation race condition http://www.kineticjs.com/forum/viewtopic.php?f=8&t=773
-* once the configurator is available, I should add an image loader utility class to help devs with loading images
 * add() should work like moveTo() if the node has already been added to stage
 * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
-* create distinction between simulate() and fire().  fire() will fire a synthetic event, while simulate simulates a true event with bubbling.
 * change evt.shape to evt.targetShape
 * Investigate static Sprites using the Sprite class
 * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
-* investigate isObject, because it apparently isn't working as expected http://www.kineticjs.com/forum/viewtopic.php?f=8&t=769&p=3156#p3156
-* problem with crop and scaling http://www.kineticjs.com/forum/viewtopic.php?f=8&t=991&p=3155#p3155
-* group.toImage() may not be working correctly http://www.kineticjs.com/forum/viewtopic.php?f=8&t=981&p=3151#p3151
+* problem with crop and scaling
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
 * skew transform										
 * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
@@ -49,4 +41,3 @@ http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
 * full screen mode?
 * color transitions
 * nodejs support
-* investigate promise pattern for async operations
