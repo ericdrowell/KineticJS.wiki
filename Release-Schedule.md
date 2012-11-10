@@ -5,3 +5,8 @@
       * investigate using the module pattern with cached methods to improve instantiation performance
       * encapsulate namespaces and create variable cache to improve performance
       * change Animation API.  It would be much more natural to pass in a function and node rather than config object
+      * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
+      * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
+http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
+      * make unit tests that cover simultaneous animations with start stop
+      * group.toImage() may not be working correctly 
