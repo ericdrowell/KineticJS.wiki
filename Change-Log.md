@@ -1,9 +1,3 @@
-## v4.0.6 Coming Soon
-   * Pending
-      * Separate drawFunc methods into drawScene and drawBuffer.  This will enable much more flexibility in regards to hit detection behavior https://github.com/ericdrowell/KineticJS/issues/145
-      * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
-      * investigate using the module pattern with cached methods to improve instantiation performance
-
 ## v4.0.5 Nov 4 2012 (Current)
 * New Features
    * new Brighten filter (Thanks for getting this started Witali Mik!)
