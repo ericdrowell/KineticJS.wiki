@@ -1,4 +1,4 @@
-## v4.0.6 Late November 2012
+## v4.1.0 Late November 2012
    * Pending
       * Separate drawFunc methods into drawScene and drawBuffer.  This will enable much more flexibility in regards to hit detection behavior https://github.com/ericdrowell/KineticJS/issues/145
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
