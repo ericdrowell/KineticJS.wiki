@@ -10,3 +10,4 @@
 http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
       * make unit tests that cover simultaneous animations with start stop
       * group.toImage() may not be working correctly 
+      * fill rotation
