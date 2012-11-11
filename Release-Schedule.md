@@ -11,4 +11,6 @@ http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
       * make unit tests that cover simultaneous animations with start stop
       * group.toImage() may not be working correctly 
       * fill rotation
+      * reinvestigate applyFilter apply.  don't want it to be a config object
+      * reinvestigate toImage API.  dont want it to be a config object
       * Container.remove() https://github.com/ericdrowell/KineticJS/issues/29 and https://github.com/ericdrowell/KineticJS/issues/143
