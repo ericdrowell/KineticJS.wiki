@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* test pages are getting huge.  Need to break them up into smaller files, and then create a build process to concatenate them together.
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
 * reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object
 * shear transform attr
