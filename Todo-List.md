@@ -7,6 +7,9 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * investigate AMD support
 * replace all double quotes with single quotes for consistency
 * new Arc shape
+* new Wedge shape
+* new Ring shape
+* new Spline shape
 * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * mousewheel click and scroll support   
