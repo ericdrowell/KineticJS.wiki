@@ -1,6 +1,6 @@
 ## v4.1.0 Late November 2012
    * Enhancements
-      * you can now create custom hit detection drawing algorithms
+      * you can now create custom hit detection drawing algorithms with the drawBufferFunc attr
       * scene graph and buffer graph drawing performance have been greatly improved, especially for the Image and Sprite shapes
    * Pending
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
