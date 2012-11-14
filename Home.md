@@ -18,7 +18,7 @@ Kinetic stages are made up of user defined layers.  Each layer has two canvas co
         |           |
         +       +---+---+
         |       |       |
-     Shape   Group  Group
+     Shape   Group    Shape
                 |
                 +
                 |
