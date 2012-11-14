@@ -11,6 +11,7 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * new Wedge shape
 * new Ring shape
 * new Spline shape
+* new Triangle shape
 * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * mousewheel click and scroll support   
