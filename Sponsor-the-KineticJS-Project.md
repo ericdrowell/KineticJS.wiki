@@ -1,6 +1,6 @@
 Is your company interested in partnering with an open source project that's pushing the limits of web technology?  KineticJS is actively seeking sponsors from companies just like you who are passionate about technology and innovation.  
 
-For $500 per month, you'll get:
+For $300 per month, you'll get:
 
 * Your company logo and info above the fold on the KineticJS home page (100,000+ unique page views per month)
 * Your company logo and link on the footer of each KineticJS page
