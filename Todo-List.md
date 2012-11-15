@@ -1,5 +1,8 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* investigate using the module pattern with cached methods to improve instantiation performance
+* encapsulate namespaces and create variable cache to improve performance
+* off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
 * reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object
 * shear transform attr
