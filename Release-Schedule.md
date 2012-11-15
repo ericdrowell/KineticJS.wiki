@@ -3,6 +3,7 @@
       * you can now create custom hit detection drawing algorithms with the drawBufferFunc attr
       * scene graph and buffer graph drawing performance have been greatly improved, especially for the Image and Sprite shapes
    * Pending
+      * redo shadows.  create fillShadow and strokeShadow
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
       * investigate using the module pattern with cached methods to improve instantiation performance
       * encapsulate namespaces and create variable cache to improve performance
