@@ -6,6 +6,7 @@
       * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
 
    * Pending
+      * need a way to easily handle fill and stroke shadows for custom draw funcs with multiple paths
       * don't listen to events while dragging https://github.com/ericdrowell/KineticJS/pull/85 
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
       * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
