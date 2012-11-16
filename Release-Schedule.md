@@ -12,6 +12,5 @@
       * need to add drawBuffer() and drawScene() methods to stage.  This will require special drawChildren methods
 http://www.kineticjs.com/forum/viewtopic.php?f=8&t=921
       * make unit tests that cover simultaneous animations with start stop
-      * group.toImage() may not be working correctly 
       * fill rotation
       * Container.remove() https://github.com/ericdrowell/KineticJS/issues/29 and https://github.com/ericdrowell/KineticJS/issues/143
