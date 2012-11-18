@@ -6,6 +6,7 @@
       * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
 
    * Pending
+      * listening bug for layers with homogeneous listening state
       * go ahead and make sure Shape constructor doesn't overwrite a user defined drawFunc.
       * need a way to easily handle fill and stroke shadows for custom draw funcs with multiple paths
       * don't listen to events while dragging https://github.com/ericdrowell/KineticJS/pull/85 
