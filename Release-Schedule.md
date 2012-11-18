@@ -2,7 +2,7 @@
    * Enhancements
       * you can now create custom hit detection drawing algorithms with the drawBufferFunc attr
       * scene graph and buffer graph drawing performance have been greatly improved, especially for the  Image and Sprite shapes
-      * Improved drag and drop performance by skipping buffer redraws on drag move https://github.com/ericdrowell/KineticJS/pull/85
+      * Improved drag and drop performance by skipping buffer redraws on drag move
       * Kinetic.Animation constructor now takes in a function and optional node, rather than a config object
       * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
       
