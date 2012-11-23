@@ -10,6 +10,7 @@
       * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
 
    * Pending
+      * Text should use Rect drawing method for box
       * need a way to easily handle fill and stroke shadows for custom draw funcs with multiple paths
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
       * make unit tests that cover simultaneous animations with start stop
