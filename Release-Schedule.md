@@ -13,3 +13,12 @@
    * Pending
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
       * Container.remove() https://github.com/ericdrowell/KineticJS/issues/29 and https://github.com/ericdrowell/KineticJS/issues/143
+
+## v4.1.1 Mid December 2012
+   * Pending
+      * new Wedge shape
+      * new Arc shape
+      * AMD support
+      * static sprite sheets
+      * build-in image caching investigation
+      * pixel ratio investigation
