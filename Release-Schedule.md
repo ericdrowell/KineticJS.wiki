@@ -20,5 +20,5 @@
       * new Arc shape
       * AMD support
       * static sprite sheets
-      * build-in image caching investigation
+      * built-in image caching investigation
       * pixel ratio investigation
