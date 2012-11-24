@@ -11,6 +11,5 @@
       * Kinetic.Animation constructor now takes in a function and optional node, rather than a config object
       * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
    * Pending
-      * Text should use Rect drawing method for box
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
       * Container.remove() https://github.com/ericdrowell/KineticJS/issues/29 and https://github.com/ericdrowell/KineticJS/issues/143
