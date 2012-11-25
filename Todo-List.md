@@ -1,6 +1,5 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* make unit tests that cover simultaneous animations with start stop
 * fill rotation
 * investigate using the module pattern with cached methods to improve instantiation performance
 * encapsulate namespaces to reduce file size (don't have to use Kinetic.XXX everywhere, which can't be minified)
