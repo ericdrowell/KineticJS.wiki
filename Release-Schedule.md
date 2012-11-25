@@ -10,9 +10,10 @@
       * Improved drag and drop performance by skipping hit func redraws on drag move
       * Kinetic.Animation constructor now takes in a function and optional node, rather than a config object
       * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
+   * Bug Fixes
+      * When node.remove() is called, parent property is unset
    * Pending
       * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
-      * Container.remove() https://github.com/ericdrowell/KineticJS/issues/29 and https://github.com/ericdrowell/KineticJS/issues/143
 
 ## v4.1.1 Mid December 2012
    * Pending
