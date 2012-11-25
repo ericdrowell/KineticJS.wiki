@@ -12,8 +12,6 @@
       * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
    * Bug Fixes
       * when node.remove() is called, parent property is unset
-   * Pending
-      * problem with moveTo() https://github.com/ericdrowell/KineticJS/issues/70
 
 ## v4.1.1 Mid December 2012
    * Pending
