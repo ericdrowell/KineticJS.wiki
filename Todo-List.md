@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* investigate CDN - look into cloudflare http://cdnjs.com/
 * fill rotation
 * investigate using the module pattern with cached methods to improve instantiation performance
 * encapsulate namespaces to reduce file size (don't have to use Kinetic.XXX everywhere, which can't be minified)
