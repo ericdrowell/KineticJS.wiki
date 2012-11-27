@@ -8,3 +8,4 @@
       * pixel ratio investigation
       * each animation should contain its own time and timeDiff property.  The object passed into the user defined function will contain properties from the global frame object and the local animation time object.  This will fix issues with start and stop
       * make unit tests that cover simultaneous animations with start stop
+      * finish wrapping modules with anonymous function
