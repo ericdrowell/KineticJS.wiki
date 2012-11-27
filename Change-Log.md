@@ -1,4 +1,19 @@
-## v4.0.5 Nov 4 2012 (Current)
+## v4.1.0 Nov 26 2012 (Current)
+   * New Features
+      * you can now create custom hit detection drawing algorithms by setting the drawHitFunc attr
+      * stage now has access to drawScene() and drawHit() methods
+      * Shape constructors now accept custom drawFunc and drawHitFunc properties
+      * new textShadow attr
+      * new fillStroke() method which fills, strokes, and applies shadows to the current path
+   * Enhancements  
+      * scene, hit, and buffer graph drawing performance have been greatly improved, especially for the  Image and Sprite shapes  
+      * Improved drag and drop performance by skipping hit func redraws on drag move
+      * Kinetic.Animation constructor now takes in a function and optional node, rather than a config object
+      * Image.applyFilter() now takes in a required filter function, optional config object, and optional callback, rather than a config object that contained these three properties.
+   * Bug Fixes
+      * when node.remove() is called, parent property is unset
+
+## v4.0.5 Nov 4 2012
 * New Features
    * new Brighten filter (Thanks for getting this started Witali Mik!)
    * new Invert filter
