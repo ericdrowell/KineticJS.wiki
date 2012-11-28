@@ -1,4 +1,4 @@
-## v4.1.1 Mid December 2012
+## v4.1.2 Mid December 2012
    * Pending
       * new Wedge shape
       * new Arc shape
@@ -6,6 +6,7 @@
       * static sprite sheets
       * built-in image caching investigation
       * pixel ratio investigation
+      * leverage setLineDash for browsers that support it
       * each animation should contain its own time and timeDiff property.  The object passed into the user defined function will contain properties from the global frame object and the local animation time object.  This will fix issues with start and stop
       * make unit tests that cover simultaneous animations with start stop
       * finish wrapping modules with anonymous function
