@@ -1,4 +1,8 @@
-## v4.1.0 Nov 26 2012 (Current)
+## v4.1.1 Nov 27 Hot Fix (Current) 
+   * Bug Fixes
+      * hit graph now correctly renders for non Webkit browsers, including Firefox and IE9.
+
+## v4.1.0 Nov 26 2012
    * New Features
       * you can now create custom hit detection drawing algorithms by setting the drawHitFunc attr
       * stage now has access to drawScene() and drawHit() methods
