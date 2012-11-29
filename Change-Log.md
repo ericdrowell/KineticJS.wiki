@@ -6,7 +6,7 @@
       * Image hit drawing functions now correctly render the image stroke
       * added Kinetic warning for cases when toDataURL() fails due to security error
 
-## v4.1.1 Nov 27 Hot Fix
+## v4.1.1 Nov 27
    * Bug Fixes
       * hit graph now correctly renders for non Webkit browsers, including Firefox and IE9.
 
