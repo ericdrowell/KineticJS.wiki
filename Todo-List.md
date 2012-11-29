@@ -1,5 +1,7 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* Canvas is no longer a util, move it to root dir
+* add try catch to toDataURL in case it fails due to security
 * investigate CDN - look into cloudflare http://cdnjs.com/
 * fill rotation
 * investigate using the module pattern with cached methods to improve instantiation performance
