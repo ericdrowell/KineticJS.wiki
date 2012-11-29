@@ -1,6 +1,7 @@
 ## v4.1.2 Nov 28 (Current)
-   * Bug Fixes
+   * Enhancements
       * changed createImageBuffer() to createImageHitRegion() for consistency
+   * Bug Fixes
       * createImageHitRegion() now correctly renders the hit graph for images with transparent pixels
       * Image hit drawing functions now correctly render the image stroke
       * added Kinetic warning for cases when toDataURL() fails due to security error
