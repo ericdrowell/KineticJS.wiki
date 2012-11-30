@@ -1,7 +1,7 @@
-
 ## v4.1.3 Mid December 2012
-   * Pending
+   * New Features
       * new Wedge shape
+   * Pending
       * new Arc shape
       * AMD support
       * static sprite sheets
