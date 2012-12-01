@@ -14,7 +14,7 @@
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
 
 
-### 4.1.4 Mid Jan 2012
+## 4.1.4 Mid Jan 2012
    * Pending
       * leverage setLineDash for browsers that support it
       * new Arc shape
