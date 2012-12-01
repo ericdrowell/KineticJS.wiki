@@ -1,20 +1,13 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* Canvas is no longer a util, move it to root dir
-* add try catch to toDataURL in case it fails due to security
+
 * investigate CDN - look into cloudflare http://cdnjs.com/
-* fill rotation
 * investigate using the module pattern with cached methods to improve instantiation performance
-* encapsulate namespaces to reduce file size (don't have to use Kinetic.XXX everywhere, which can't be minified)
 * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
 * reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object
 * shear transform attr
 * event object continues to bubble past the canvas when cancelBubble = true
-* investigate AMD support
-* replace all double quotes with single quotes for consistency
-* new Arc shape
-* new Wedge shape
 * new Ring shape
 * new Spline shape
 * new Triangle shape
@@ -26,9 +19,7 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * add() should work like moveTo() if the node has already been added to stage
 * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
 * change evt.shape to evt.targetShape
-* Investigate static Sprites using the Sprite class
 * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
-* problem with crop and scaling
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
 * skew transform										
 * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
