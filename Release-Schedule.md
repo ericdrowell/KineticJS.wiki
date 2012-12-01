@@ -1,8 +1,7 @@
 ## v4.1.3 Mid December 2012
    * New Features
       * new Wedge shape
-   * Pending
-      * new Arc shape
+   * Pending 
       * AMD support
       * static sprite sheets
       * built-in image caching investigation
@@ -13,3 +12,9 @@
       * remove buffer white lists from Global
       * investigate Sprite image hit region using an image source with transparent pixels
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
+
+
+### 4.1.4 Mid Jan 2012
+   * Pending
+      * leverage setLineDash for browsers that support it
+      * new Arc shape
