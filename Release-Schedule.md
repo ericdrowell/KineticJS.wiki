@@ -21,3 +21,4 @@
       * replace all double quotes with single quotes for consistency
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
+      * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
