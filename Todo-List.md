@@ -2,7 +2,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 
 * investigate CDN - look into cloudflare http://cdnjs.com/
 * investigate using the module pattern with cached methods to improve instantiation performance
-* off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
 * reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object
 * shear transform attr
@@ -12,7 +11,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * mousewheel click and scroll support   
 * investigate adding stage management methods to the Kinetic namespace
-* sprite should have applyFilter and createImageBuffer methods that inherit from Image
 * add() should work like moveTo() if the node has already been added to stage
 * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
 * change evt.shape to evt.targetShape
@@ -25,10 +23,9 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * set clipping area to layer for drawing performance with Layer property clip
 * transitionTo should convert data types (i.e. radius, scale, etc)
 * use getBlah() instead of attrs.blah internally in the code.  someone requested it because they overwrote a getter method which isn't getting applied internally.
-* consider passing node to transition callback function
+* consider passing node to transition callback function, or be able to use this
 * enable simultaneous transitions.  For example, you might want to transition the position with a linear transition, and it's scale with an ease-in-out transition
 * optimize json and don't add defaulted attrs to it
-* optimize event handlers by setting them to outer functions, not inner functions (for performance reasons)
 * have a way to cancel events before they happen, like canceling dragmove or dragend
 * .add(node1, node2, node3, node4)
 * give ability to apply alpha to stroke and fill separately.
@@ -38,6 +35,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * if you transition a node, and then move the node into another layer, the transition object node needs to be updated
 * true multi touch
 * (device pixel ratio) http://www.kineticjs.com/forum/viewtopic.php?f=4&t=510
-* full screen mode?
+* full screen mode
 * color transitions
 * nodejs support
