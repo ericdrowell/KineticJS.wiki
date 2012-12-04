@@ -1,6 +1,5 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
-* animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
 * investigate CDN - look into cloudflare http://cdnjs.com/
 * investigate using the module pattern with cached methods to improve instantiation performance
 * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
