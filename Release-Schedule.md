@@ -19,3 +19,4 @@
       * new Arc shape
       * fill rotation
       * replace all double quotes with single quotes for consistency
+      * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
