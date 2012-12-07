@@ -1,4 +1,4 @@
-## v4.1.3 Mid December 2012
+## v4.1.3 Late December 2012
    * New Features
       * new Wedge shape
       * AMD support
@@ -12,7 +12,7 @@
       * remove custom dash array logic from Line.  Hook into canvas dashArray property instead.  This is to prepare for the spline feature in next release 
       * fill rotation
 
-## 4.1.4 Mid Jan 2012
+## 4.1.4 Late Jan 2012
    * Pending
       * Introduce new property which will enable splines, such as curviness: 3.5
       * create memory test page and make sure that node removal reduces memory footprint
