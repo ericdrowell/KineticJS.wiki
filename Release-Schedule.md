@@ -11,6 +11,7 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
       * create memory test page and make sure that node removal reduces memory footprint
+      * remove custom dash array logic from Line.  Hook into canvas dashArray property instead.  Introduce new property which will enable splines, such as curvyness: 3.5
 
 
 ## 4.1.4 Mid Jan 2012
