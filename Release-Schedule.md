@@ -10,13 +10,13 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
       * remove custom dash array logic from Line.  Hook into canvas dashArray property instead.  This is to prepare for the spline feature in next release 
+      * fill rotation
 
 ## 4.1.4 Mid Jan 2012
    * Pending
       * Introduce new property which will enable splines, such as curviness: 3.5
       * create memory test page and make sure that node removal reduces memory footprint
       * new Arc shape
-      * fill rotation
       * replace all double quotes with single quotes for consistency
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
