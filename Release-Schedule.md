@@ -3,17 +3,17 @@
       * new Wedge shape
       * AMD support
    * Pending 
-      * static sprite sheets
-      * built-in image caching investigation
+      * new SpriteSheet Plugin
       * pixel ratio investigation
       * each animation should contain its own time and timeDiff property.  The object passed into the user defined function will contain properties from the global frame object and the local animation time object.  This will fix issues with start and stop
       * make unit tests that cover simultaneous animations with start stop
       * investigate Sprite image hit region using an image source with transparent pixels
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
-      * remove custom dash array logic from Line.  Hook into canvas dashArray property instead.  Introduce new property which will enable splines, such as curvyness: 3.5
+      * remove custom dash array logic from Line.  Hook into canvas dashArray property instead.  This is to prepare for the spline feature in next release 
 
 ## 4.1.4 Mid Jan 2012
    * Pending
+      * Introduce new property which will enable splines, such as curviness: 3.5
       * create memory test page and make sure that node removal reduces memory footprint
       * new Arc shape
       * fill rotation
