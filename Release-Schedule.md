@@ -11,6 +11,7 @@
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
       * remove custom dash array logic from Line.  Hook into canvas dashArray property instead.  This is to prepare for the spline feature in next release 
       * fill rotation
+      * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
 
 ## 4.1.4 Late Jan 2012
    * Pending
