@@ -3,7 +3,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * investigate CDN - look into cloudflare http://cdnjs.com/
 * investigate using the module pattern with cached methods to improve instantiation performance
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
-* reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object
 * shear transform attr
 * event object continues to bubble past the canvas when cancelBubble = true
 * new Ring shape
