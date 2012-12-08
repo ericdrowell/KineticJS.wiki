@@ -4,6 +4,7 @@
       * AMD support
       * Fill patterns can now be translated, rotated, scaled, and offset, similarly to nodes
    * Pending 
+      * new SpriteSheet Plugin
       * pixel ratio investigation
       * each animation should contain its own time and timeDiff property.  The object passed into the user defined function will contain properties from the global frame object and the local animation time object.  This will fix issues with start and stop
       * make unit tests that cover simultaneous animations with start stop
@@ -14,7 +15,6 @@
 
 ## 4.1.4 Late Jan 2012
    * Pending
-      * new SpriteSheet Plugin
       * Introduce new property which will enable splines, such as curviness: 3.5
       * create memory test page and make sure that node removal reduces memory footprint
       * new Arc shape
