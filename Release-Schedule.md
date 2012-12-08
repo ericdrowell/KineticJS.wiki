@@ -3,6 +3,7 @@
       * new Wedge shape
       * AMD support
       * Fill patterns can now be translated, rotated, scaled, and offset, similarly to nodes
+      * moved dashArray attr to Shape level.  Dash arrays are now rendered using the canvas API setLineDash() method, which enables dashed lines for any type of stroke, not just straight lines.  This was also done in preparation for the new spline feature for the next release.  Since not all browsers support dash arrays at the moment, a warning will be issued when trying to render a dash array in a browser which hasn't implemented it yet
    * Pending 
       * new SpriteSheet Plugin
       * pixel ratio investigation
@@ -10,7 +11,6 @@
       * make unit tests that cover simultaneous animations with start stop
       * investigate Sprite image hit region using an image source with transparent pixels
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
-      * remove custom dash array logic from Line.  Hook into canvas dashArray property instead.  This is to prepare for the spline feature in next release 
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
 
 ## 4.1.4 Late Jan 2012
