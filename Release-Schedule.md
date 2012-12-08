@@ -9,7 +9,6 @@
       * pixel ratio investigation
       * each animation should contain its own time and timeDiff property.  The object passed into the user defined function will contain properties from the global frame object and the local animation time object.  This will fix issues with start and stop
       * make unit tests that cover simultaneous animations with start stop
-      * investigate Sprite image hit region using an image source with transparent pixels
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
 
@@ -23,3 +22,4 @@
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
       * reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object.  Need to be able to define x and y position
       * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
+      * investigate Sprite image hit region using an image source with transparent pixels
