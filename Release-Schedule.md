@@ -21,4 +21,5 @@
       * replace all double quotes with single quotes for consistency
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
+      * reinvestigate toImage API and also shape caching usage.  Would rather use two params instead of a config object.  Need to be able to define x and y position
       * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
