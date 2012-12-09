@@ -1,4 +1,4 @@
-## v4.1.3 Late December 2012
+## v4.2.0 Late December 2012
    * New Features
       * new Wedge shape
       * AMD support
@@ -12,7 +12,7 @@
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
 
-## 4.1.4 Late Jan 2012
+## 4.2.1 Late Jan 2012
    * Pending
       * Introduce new property which will enable splines, such as curviness: 3.5
       * create memory test page and make sure that node removal reduces memory footprint
