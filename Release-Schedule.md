@@ -3,6 +3,8 @@
       * new Wedge shape
       * AMD support
       * Fill patterns can now be translated, rotated, scaled, and offset, similarly to nodes
+   * Enhancements
+      * shape draw functions are now passed a Canvas renderer, not a canvas context.  If your application uses custom shapes, please be sure to check out the custom shape tutorial to see what changes will need to be made.
       * moved dashArray attr to Shape level.  Dash arrays are now rendered using the canvas API setLineDash() method, which enables dashed lines for any type of stroke, not just straight lines.  This was also done in preparation for the new spline feature for the next release.  Since not all browsers support dash arrays at the moment, a warning will be issued when trying to render a dash array in a browser which hasn't implemented it yet
    * Pending 
       * new SpriteSheet Plugin
