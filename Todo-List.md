@@ -18,7 +18,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag		
 * skew transform										
 * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
-* toImage() and toDataURL() should also be able to accept x and y to define top left corner position
 * transitionTo rotationDeg doesn't work
 * set clipping area to layer for drawing performance with Layer property clip
 * transitionTo should convert data types (i.e. radius, scale, etc)
