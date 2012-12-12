@@ -15,7 +15,7 @@
       * make unit tests that cover simultaneous animations with start stop
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
 
-## 4.2.1 Late Jan 2012
+## 4.2.1 Late Jan 2013
    * Pending
       * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
@@ -29,6 +29,6 @@
       * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
       * investigate Sprite image hit region using an image source with transparent pixels
 
-## 4.2.2 Late Feb 2012
+## 4.2.2 Late Feb 2013
    * Pending
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
