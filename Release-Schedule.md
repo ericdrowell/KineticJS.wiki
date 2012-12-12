@@ -17,7 +17,7 @@
 
 ## 4.2.1 Late Jan 2012
    * Pending
-      * auto shape caching (big effort)
+      * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * Introduce new property which will enable splines, such as curviness: 3.5
