@@ -1,4 +1,4 @@
-## Hooking every draw into the asynchronous rendering engine
+### Hooking every draw into the asynchronous rendering engine
 
 Currently, animations, transitions, drag and drop, and sprite animations hook into the asynchronous rendering engine in order to group layers that need to be re-rendered, and wait to render a series of node updates all at once, during each animation frame.  This is a great thing, and drastically improves draw performance.  I've also considered hooking every draw into the asynchronous rendering engine, including layer.draw() actions, but have currently decided against it for the following reasons:
 
