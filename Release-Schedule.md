@@ -8,11 +8,10 @@
       * moved dashArray attr to Shape level.  Dash arrays are now rendered using the canvas API setLineDash() method, which enables dashed lines for any type of stroke, not just straight lines.  This was also done in preparation for the new spline feature for the next release.  Since not all browsers support dash arrays at the moment, a warning will be issued when trying to render a dash array in a browser which hasn't implemented it yet
       * toImage() now accepts x and y params so that you can define the cache rectangle position
    * Bug Fixes
-      * fixed several issues with toImage()
+      * toImage() now works correctly with the stage and layers
+      * animation frame object time, timeDiff, and lastTime properties are now updated correctly when multiple animations are running at the same time.
    * Pending 
       * pixel ratio investigation
-      * each animation should contain its own time and timeDiff property.  The object passed into the user defined function will contain properties from the global frame object and the local animation time object.  This will fix issues with start and stop
-      * make unit tests that cover simultaneous animations with start stop
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
 
 ## 4.2.1 Late Jan 2013
