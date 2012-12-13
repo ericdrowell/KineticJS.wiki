@@ -13,10 +13,10 @@
       * nodes are now correctly removed in cases where node.remove() is called from a mousedown or click handler on self, and the node is draggable
    * Pending 
       * pixel ratio investigation
-      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
 
 ## 4.2.1 Late Jan 2013
    * Pending
+      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
