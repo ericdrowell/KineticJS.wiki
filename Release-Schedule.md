@@ -13,6 +13,7 @@
    * Pending 
       * pixel ratio investigation
       * remove inside on() causes JS error https://github.com/ericdrowell/KineticJS/issues/169
+      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
 
 ## 4.2.1 Late Jan 2013
    * Pending
