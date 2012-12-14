@@ -1,5 +1,6 @@
 ## v4.2.0 Late December 2012
    * New Features
+      * pixel ratio optimization to sharpen text and image rendering on devices with a pixel ratio > 1
       * new Wedge shape
       * AMD support
       * Fill patterns can now be translated, rotated, scaled, and offset, similarly to nodes
