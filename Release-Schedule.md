@@ -12,8 +12,6 @@
       * toImage() now works correctly with the stage and layers
       * animation frame object time, timeDiff, and lastTime properties are now updated correctly when multiple animations are running at the same time.
       * nodes are now correctly removed in cases where node.remove() is called from a mousedown or click handler on self, and the node is draggable
-   * Pending 
-      * pixel ratio investigation
 
 ## 4.2.1 Late Jan 2013
    * Pending
