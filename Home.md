@@ -46,6 +46,8 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 * Serialization & de-serialization
 * Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
 * Desktop and mobile events
+* AMD support
+* Pixel ratio optimizations for sharp text and image rendering
 
 ## Events
 * mousedown
