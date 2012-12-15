@@ -3,7 +3,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * Text vertical align
 * consider reversing offset attr notation (at times it seems backwards)
 * investigate using classes to create rotation, position, scale, and offset properties, so that you can do stuff like shape.getFill().rotateDeg(45);
-* investigate CDN - look into cloudflare http://cdnjs.com/
 * investigate using the module pattern with cached methods to improve instantiation performance
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
 * shear transform attr
