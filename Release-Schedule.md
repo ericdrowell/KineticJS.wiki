@@ -20,7 +20,9 @@
       * new SpriteSheet Plugin
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * Introduce new property which will enable splines, such as curviness: 3.5
+      * investigate remove() and make sure all references are removed      
       * create memory test page and make sure that node removal reduces memory footprint
+      * enhance AMD support by wrapping entire Kinetic namespace in define()
       * new Arc shape
       * replace all double quotes with single quotes for consistency
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
