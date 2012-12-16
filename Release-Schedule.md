@@ -16,6 +16,7 @@
 
 ## 4.2.1 Late Jan 2013
    * Pending
+      * include pixel ratio scale with transformation construction
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
