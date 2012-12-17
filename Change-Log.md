@@ -1,4 +1,4 @@
-## v4.2.0 Dec 16 (Current)
+## v4.2.0 Dec 16 2012 (Current)
    * New Features
       * pixel ratio optimization to sharpen text and image rendering on devices with a pixel ratio > 1
       * new Wedge shape
@@ -14,7 +14,7 @@
       * animation frame object time, timeDiff, and lastTime properties are now updated correctly when multiple animations are running at the same time.
       * nodes are now correctly removed in cases where node.remove() is called from a mousedown or click handler on self, and the node is draggable
 
-## v4.1.2 Nov 28
+## v4.1.2 Nov 28 2012
    * Enhancements
       * changed createImageBuffer() to createImageHitRegion() for consistency
    * Bug Fixes
@@ -22,7 +22,7 @@
       * Image hit drawing functions now correctly render the image stroke
       * added Kinetic warning for cases when toDataURL() fails due to security error
 
-## v4.1.1 Nov 27
+## v4.1.1 Nov 27 2012
    * Bug Fixes
       * hit graph now correctly renders for non Webkit browsers, including Firefox and IE9.
 
