@@ -1,4 +1,20 @@
-## v4.1.2 Nov 28 (Current)
+## v4.2.0 Dec 16 (Current)
+   * New Features
+      * pixel ratio optimization to sharpen text and image rendering on devices with a pixel ratio > 1
+      * new Wedge shape
+      * AMD support
+      * Fill patterns can now be translated, rotated, scaled, and offset, similarly to nodes
+      * KineticJS is now hosted on a CDN which means you can hotlink to the download url and still get wicked fast http responses.
+   * Enhancements
+      * shape draw functions are now passed a Canvas renderer, not a canvas context.  If your application uses custom shapes, please be sure to check out the custom shape tutorial to see what changes will need to be made.
+      * moved dashArray attr to Shape level.  Dash arrays are now rendered using the canvas API setLineDash() method, which enables dashed lines for any type of stroke, not just straight lines.  This was also done in preparation for the new spline feature for the next release.  Since not all browsers support dash arrays at the moment, a warning will be issued when trying to render a dash array in a browser which hasn't implemented it yet
+      * toImage() now accepts x and y params so that you can define the cache rectangle position
+   * Bug Fixes
+      * toImage() now works correctly with the stage and layers
+      * animation frame object time, timeDiff, and lastTime properties are now updated correctly when multiple animations are running at the same time.
+      * nodes are now correctly removed in cases where node.remove() is called from a mousedown or click handler on self, and the node is draggable
+
+## v4.1.2 Nov 28
    * Enhancements
       * changed createImageBuffer() to createImageHitRegion() for consistency
    * Bug Fixes
