@@ -3,6 +3,7 @@
       * new stroke object, which contains color, width, dashArray, and line cap properties
       * toDataUrl needs to take pixel ratio into account
       * Introduce new property which will enable splines, such as curviness: 3.5
+
 ## 4.3.1 Late Jan 2013
    * Pending
       * include pixel ratio scale with transformation construction
