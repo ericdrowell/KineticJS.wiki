@@ -1,6 +1,7 @@
 ## 4.3.0 Mid Jan 2013
    * Pending
       * new stroke object, which contains color, width, dashArray, and line cap properties
+      * consider reversing offset attr notation (at times it seems backwards)
       * toDataUrl needs to take pixel ratio into account
       * Introduce new property which will enable splines, such as curviness: 3.5
 
