@@ -6,8 +6,6 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
 * shear transform attr
 * event object continues to bubble past the canvas when cancelBubble = true
-* new Ring shape
-* new Spline shape
 * rect rounded corners can accept an array.  images should also be able to use rounded corners
 * mousewheel click and scroll support   
 * investigate adding stage management methods to the Kinetic namespace
@@ -27,13 +25,12 @@ Here's my todo list of things that I plan on eventually supporting, in no partic
 * optimize json and don't add defaulted attrs to it
 * have a way to cancel events before they happen, like canceling dragmove or dragend
 * .add(node1, node2, node3, node4)
-* give ability to apply alpha to stroke and fill separately.
+* give ability to apply opacity to stroke and fill separately.
 * loop transitions
 * rewind transitions
 * MSGesture and MSPointer events for IE10
 * if you transition a node, and then move the node into another layer, the transition object node needs to be updated
 * true multi touch
-* (device pixel ratio) http://www.kineticjs.com/forum/viewtopic.php?f=4&t=510
 * full screen mode
 * color transitions
 * nodejs support
