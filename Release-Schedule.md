@@ -4,6 +4,7 @@
       * consider reversing offset attr notation (at times it seems backwards)
       * toDataUrl needs to take pixel ratio into account
       * Introduce new property which will enable splines, such as curviness: 3.5
+      * add getContent() alias to getDOM();  deprecate getDOM()
 
 ## 4.3.1 Early Feb 2013
    * Pending
