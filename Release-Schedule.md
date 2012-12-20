@@ -7,7 +7,7 @@
       * add getContent() alias to getDOM();  deprecate getDOM()
       * moveTo() needs to reassign animation nodes
       * animation node should be layer or nothing.  Don't allow any node type.
-      * pixel ratio affects pattern size on mobile devices
+
 
 ## 4.3.1 Early Feb 2013
    * Pending
