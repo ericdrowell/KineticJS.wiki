@@ -5,6 +5,8 @@
       * toDataUrl needs to take pixel ratio into account
       * Introduce new property which will enable splines, such as curviness: 3.5
       * add getContent() alias to getDOM();  deprecate getDOM()
+      * moveTo() needs to reassign animation nodes
+      * animation node should be layer or nothing.  Don't allow any node type.
 
 ## 4.3.1 Early Feb 2013
    * Pending
