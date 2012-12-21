@@ -10,7 +10,7 @@
       * animation node should be layer or nothing.  Don't allow any node type.
 
 
-## 4.3.1 Early Feb 2013
+## 4.3.1 Mid Feb 2013
    * Pending
       * investigate true collision detection.  Lots of people need this
       * include pixel ratio scale with transformation construction
@@ -28,7 +28,7 @@
       * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
       * investigate Sprite image hit region using an image source with transparent pixels
 
-## 4.3.2 Early Mar 2013
+## 4.3.2 Mid Mar 2013
    * Pending
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
       * Anchor plugins
