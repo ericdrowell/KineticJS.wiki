@@ -29,3 +29,4 @@
 ## 4.3.2 Early Mar 2013
    * Pending
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
+      * Anchor plugins
