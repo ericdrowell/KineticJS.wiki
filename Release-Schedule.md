@@ -12,6 +12,7 @@
 
 ## 4.3.1 Early Feb 2013
    * Pending
+      * investigate true collision detection.  Lots of people need this
       * include pixel ratio scale with transformation construction
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * auto shape caching with autoCache attr
