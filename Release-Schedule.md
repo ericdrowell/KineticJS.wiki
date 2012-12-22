@@ -3,6 +3,7 @@
       * investigate drag and drop performance again.  There's got to be a way to make it snappier.  perhaps speed up the frame rate at the beginning of a drag and drop, and then switch to the request anim frame
       * new stroke object, which contains color, width, dashArray, and line cap properties
       * consider reversing offset attr notation (at times it seems backwards)
+      * investigate pixel ratio performance
       * toDataUrl needs to take pixel ratio into account
       * Introduce new property which will enable splines, such as curviness: 3.5
       * add getContent() alias to getDOM();  deprecate getDOM()
