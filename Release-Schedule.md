@@ -3,18 +3,19 @@
       * toDataUrl needs to take pixel ratio into account
    * Pending
       * new stroke object, which contains color, width, dashArray, and line cap properties
-      * investigate drag and drop performance again.  There's got to be a way to make it snappier.  perhaps speed up the frame rate at the beginning of a drag and drop, and then switch to the request anim frame
+      * new font object which contains font family, size, and style properties
+      * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
+      * move cornerRadius attr to rect shape
       * consider reversing offset attr notation (at times it seems backwards)
-      * investigate pixel ratio performance
-      
       * Introduce new property which will enable splines, such as curviness: 3.5
+      
+## 4.3.1 Mid Feb 2013
+   * Pending
+      * investigate drag and drop performance again.  There's got to be a way to make it snappier.  perhaps speed up the frame rate at the beginning of a drag and drop, and then switch to the request anim frame
+      * investigate pixel ratio performance
       * add getContent() alias to getDOM();  deprecate getDOM()
       * moveTo() needs to reassign animation nodes
       * animation node should be layer or nothing.  Don't allow any node type.
-
-
-## 4.3.1 Mid Feb 2013
-   * Pending
       * investigate true collision detection.  Lots of people need this
       * include pixel ratio scale with transformation construction
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
