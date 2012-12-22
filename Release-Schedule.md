@@ -1,4 +1,5 @@
 ## 4.3.0 Mid Jan 2013
+   Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.
    * Bug Fixes
       * toDataUrl needs to take pixel ratio into account
    * Pending
