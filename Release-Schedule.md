@@ -7,7 +7,7 @@
       * new font object which contains font family, size, and style properties
       * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
       * move cornerRadius attr to rect shape
-      * consider reversing offset attr notation (at times it seems backwards)
+      * reverse offset attr notation (at times it seems backwards)
       * Introduce new property which will enable splines, such as curviness: 3.5
       
 ## 4.3.1 Mid Feb 2013
