@@ -1,12 +1,13 @@
 ## 4.3.0 Mid Jan 2013
    Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.
+   * Enhancements
+      * cornerRadius attr moved to rect shape
    * Bug Fixes
       * toDataUrl needs to take pixel ratio into account
    * Pending
-      * new stroke object, which contains color, width, dashArray, and line cap properties
-      * new font object which contains font family, size, and style properties
+      * stroke attr object flattened
+      * fill attr object flattened
       * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
-      * move cornerRadius attr to rect shape
       * reverse offset attr notation (at times it seems backwards)
       * Introduce new property which will enable splines, such as curviness: 3.5
       
