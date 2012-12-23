@@ -3,7 +3,7 @@
    * Enhancements
       * cornerRadius attr moved to rect shape
    * Bug Fixes
-      * toDataUrl needs to take pixel ratio into account
+      * toDataUrl now correctly counters pixel ratio scaling
    * Pending
       * stroke attr object flattened
       * fill attr object flattened
