@@ -6,6 +6,7 @@
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
       * drag and drop automatically moves shape to a dedicated drag and drop layer
+      * animation node should be layer or nothing.  Don't allow any node type.
       * stroke attr object flattened
       * fill attr object flattened
       * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
@@ -18,7 +19,6 @@
       * investigate pixel ratio performance
       * add getContent() alias to getDOM();  deprecate getDOM()
       * moveTo() needs to reassign animation nodes
-      * animation node should be layer or nothing.  Don't allow any node type.
       * investigate true collision detection.  Lots of people need this
       * include pixel ratio scale with transformation construction
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
