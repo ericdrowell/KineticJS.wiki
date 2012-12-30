@@ -5,6 +5,7 @@
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
+      * decouple drag and drop logic from Stage
       * drag and drop automatically moves shape to a dedicated drag and drop layer
       * animation node should be layer or nothing.  Don't allow any node type.
       * stroke attr object flattened
