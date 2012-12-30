@@ -5,6 +5,7 @@
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
+      * drag and drop automatically moves shape to a dedicated drag and drop layer
       * stroke attr object flattened
       * fill attr object flattened
       * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
