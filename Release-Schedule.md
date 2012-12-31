@@ -1,7 +1,6 @@
 ## 4.3.0 Mid Jan 2013
    Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.
    * New Features
-      * new eachAncestor() Node method which makes it easy to iterate through ancestor nodes
    * Enhancements
       * drag and drop operations now automatically dynamically create a temporary top layer, and place nodes there for groups and shapes to greatly improve drag and drop performance.  When the drag and drop operation is completed, the layer is removed and the node is placed back into its container
       * cornerRadius attr moved to rect shape
@@ -9,7 +8,6 @@
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
-      * leverate new eachAncestor method in Node
       * decouple drag and drop logic from Stage
       * stroke attr object flattened
       * fill attr object flattened
