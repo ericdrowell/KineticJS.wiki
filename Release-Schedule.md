@@ -2,6 +2,7 @@
    Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.
    * Enhancements
       * cornerRadius attr moved to rect shape
+      * when dragging and dropping, if the mouse goes outside of the stage, and then returns, the the drag and drop operation is no longer cancelled
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
