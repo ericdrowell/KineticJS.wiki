@@ -1,11 +1,14 @@
 ## 4.3.0 Mid Jan 2013
    Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.
+   * New Features
+      * new eachAncestor() Node method which makes it easy to iterate through ancestor nodes
    * Enhancements
       * cornerRadius attr moved to rect shape
       * when dragging and dropping, if the mouse goes outside of the stage, and then returns, the the drag and drop operation is no longer cancelled
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
+      * leverate new eachAncestor method in Node
       * decouple drag and drop logic from Stage
       * drag and drop automatically moves shape to a dedicated drag and drop layer
       * animation node should be layer or nothing.  Don't allow any node type.
