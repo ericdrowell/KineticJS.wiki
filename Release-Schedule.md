@@ -5,13 +5,12 @@
       * drag and drop operations now automatically dynamically create a temporary top layer, and place nodes there for groups and shapes to greatly improve drag and drop performance.  When the drag and drop operation is completed, the layer is removed and the node is placed back into its container
       * cornerRadius attr moved to rect shape
       * when dragging and dropping, if the mouse goes outside of the stage, and then returns, the the drag and drop operation is no longer cancelled
+      * shadow object attr has been flattened into shadowColor, shadowBlur, shadowOffset, and shadowOpacity attrs
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
-      
-      * stroke attr object flattened
       * fill attr object flattened
-      * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
+      * text fill, stroke, and shadow properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
       * reverse offset attr notation (at times it seems backwards)
       * Introduce new property which will enable splines, such as curviness: 3.5
       
