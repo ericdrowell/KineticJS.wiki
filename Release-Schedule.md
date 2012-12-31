@@ -3,6 +3,7 @@
    * New Features
       * new eachAncestor() Node method which makes it easy to iterate through ancestor nodes
    * Enhancements
+      * drag and drop operations now automatically dynamically create a temporary top layer, and place nodes there for groups and shapes to greatly improve drag and drop performance.  When the drag and drop operation is completed, the layer is removed and the node is placed back into its container
       * cornerRadius attr moved to rect shape
       * when dragging and dropping, if the mouse goes outside of the stage, and then returns, the the drag and drop operation is no longer cancelled
    * Bug Fixes
@@ -10,7 +11,6 @@
    * Pending
       * leverate new eachAncestor method in Node
       * decouple drag and drop logic from Stage
-      * drag and drop automatically moves shape to a dedicated drag and drop layer
       * animation node should be layer or nothing.  Don't allow any node type.
       * stroke attr object flattened
       * fill attr object flattened
