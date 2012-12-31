@@ -11,7 +11,6 @@
    * Pending
       * leverate new eachAncestor method in Node
       * decouple drag and drop logic from Stage
-      * animation node should be layer or nothing.  Don't allow any node type.
       * stroke attr object flattened
       * fill attr object flattened
       * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
