@@ -8,7 +8,7 @@
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
-      * decouple drag and drop logic from Stage
+      
       * stroke attr object flattened
       * fill attr object flattened
       * text fill and stroke properties now apply to the text, not a box behind the text.  If devs want a box behind the text, they will need to use a group that combines text and rect
@@ -17,7 +17,7 @@
       
 ## 4.3.1 Mid Feb 2013
    * Pending
-      * investigate drag and drop performance again.  There's got to be a way to make it snappier.  perhaps speed up the frame rate at the beginning of a drag and drop, and then switch to the request anim frame
+      * decouple drag and drop logic from Stage
       * investigate pixel ratio performance
       * add getContent() alias to getDOM();  deprecate getDOM()
       * moveTo() needs to reassign animation nodes
