@@ -13,6 +13,7 @@
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
+      * text size is now in pixels, not points
       * fill attr object flattened
       * reverse offset attr notation (at times it seems backwards)
       
