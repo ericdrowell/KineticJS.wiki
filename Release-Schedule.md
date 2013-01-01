@@ -1,6 +1,7 @@
 ## 4.3.0 Mid Jan 2013
    Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.
    * New Features
+      * new spline Line attr which enables splines
    * Enhancements
       * big changes to Kinetic.Text shape.  Rectangle component has been removed to simplify the API.  textFill is now fill, textStroke is now stroke, textStrokeWidth is now strokeWidth, and textShadow is now shadow.  If you want to have a rectangle behind the text, you need to group the text with a Kinetic.Rect shape.
       * drag and drop operations now automatically dynamically create a temporary top layer, and place nodes there for groups and shapes to greatly improve drag and drop performance.  When the drag and drop operation is completed, the layer is removed and the node is placed back into its container
@@ -12,7 +13,6 @@
    * Pending
       * fill attr object flattened
       * reverse offset attr notation (at times it seems backwards)
-      * Introduce new property which will enable splines, such as curviness: 3.5
       
 ## 4.3.1 Mid Feb 2013
    * Pending
