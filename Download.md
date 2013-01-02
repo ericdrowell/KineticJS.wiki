@@ -1,3 +1,3 @@
-All of the versions below are hosted on the Amazon CloudFront CDN, which means that you can hotlink to the URLs and enjoy very fast response times.  You can create custom builds with the [Custom Build Configurator](http://kineticjs.com/configurator.php).  Since there are thousands of possible build combinations, custom build combinations are not hosted on the CDN.
+All of the versions below are hosted on the Amazon CloudFront CDN, which means that you can hotlink to the URLs and enjoy very fast response times.  You can create custom builds with the [Custom Build Configurator](http://kineticjs.com/configurator.php).  Since there are thousands of possible build combinations, custom build combinations are not available on the CDN.
 
 * v4.2.0 [Source](http://d3lp1msu2r81bx.cloudfront.net/kjs/js/lib/v4.2.0/kinetic-v4.2.0.js) / [Minified](http://d3lp1msu2r81bx.cloudfront.net/kjs/js/lib/v4.2.0/kinetic-v4.2.0.min.js)
