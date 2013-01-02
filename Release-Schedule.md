@@ -10,10 +10,9 @@
       * when dragging and dropping, if the mouse goes outside of the stage, and then returns, the the drag and drop operation is no longer cancelled
       * shadow object attr has been flattened into shadowColor, shadowBlur, shadowOffset, and shadowOpacity attrs
       * It's now possible for shapes to extend other shapes
+      * flattened fill attr object.
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
-   * Pending
-      * fill attr object flattened
 
 ## 4.3.1 Mid Feb 2013
    * Pending
