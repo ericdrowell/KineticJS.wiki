@@ -4,7 +4,7 @@
       * new Spline shape
       * new Blob shape
    * Enhancements
-      * big changes to Kinetic.Text shape.  Rectangle component has been removed to simplify the API.  textFill is now fill, textStroke is now stroke, textStrokeWidth is now strokeWidth, and textShadow is now shadow.  If you want to have a rectangle behind the text, you need to group the text with a Kinetic.Rect shape.
+      * big changes to Kinetic.Text shape.  Rectangle component has been removed to simplify the API.  textFill is now fill, textStroke is now stroke, textStrokeWidth is now strokeWidth, and textShadow is now shadow.  If you want to have a rectangle behind the text, you need to group the text with a Kinetic.Rect shape.  Text fontSize units are now in pixels (used to be in points).  The lineHeight attr is now defaulted to 1 (used to be defaulted to 1.2).
       * drag and drop operations now automatically dynamically create a temporary top layer, and place nodes there for groups and shapes to greatly improve drag and drop performance.  When the drag and drop operation is completed, the layer is removed and the node is placed back into its container
       * cornerRadius attr moved to rect shape
       * when dragging and dropping, if the mouse goes outside of the stage, and then returns, the the drag and drop operation is no longer cancelled
@@ -13,10 +13,8 @@
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
    * Pending
-      * text size is now in pixels, not points
       * fill attr object flattened
-      * reverse offset attr notation (at times it seems backwards)
-      
+
 ## 4.3.1 Mid Feb 2013
    * Pending
       * decouple drag and drop logic from Stage
