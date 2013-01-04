@@ -1,4 +1,4 @@
-Thanks to these all star sponsors, KineticJS gets the funding it needs to keep moving forward.  KineticJS simply couldn't exist with out them.  If you've gotten a lot out of KineticJS, and would like to know more about the innovative companies and organizations standing behind the project, please take a moment and check them out.
+Thanks to these all star sponsors, KineticJS gets the funding it needs to keep moving forward.  KineticJS simply couldn't exist with out them.  If you've gotten a lot out of KineticJS, and would like to know more about the innovative companies and organizations standing behind the project, please take a moment to check them out.
 
 ![InstaDeal Poker](http://kineticjs.com/img/sponsors/instadeal.png)
 
