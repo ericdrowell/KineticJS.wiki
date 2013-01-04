@@ -13,6 +13,8 @@
       * flattened fill attr object.
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
+   * Pending
+      * remove excessive line dash warnings
 
 ## 4.3.1 Mid Feb 2013
    * Pending
