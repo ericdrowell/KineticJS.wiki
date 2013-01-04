@@ -34,3 +34,6 @@ a
 
 
 a
+
+
+### <a id="InstaDeal2" href="http://kineticjs.com/img/sponsors/instadeal.png">InstaDeal Poker</a>
