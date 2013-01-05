@@ -11,10 +11,9 @@
       * shadow object attr has been flattened into shadowColor, shadowBlur, shadowOffset, and shadowOpacity attrs
       * It's now possible for shapes to extend other shapes
       * flattened fill attr object.
+      * removed excessive lineDash warnings
    * Bug Fixes
       * toDataUrl now correctly counters pixel ratio scaling
-   * Pending
-      * remove excessive line dash warnings
 
 ## 4.3.1 Mid Feb 2013
    * Pending
