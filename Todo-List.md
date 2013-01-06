@@ -1,5 +1,6 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* new Arc shape
 * create special setters for attrs containing type conversions like point, size, and rotation attrs
 * Text vertical align
 * investigate using classes to create rotation, position, scale, and offset properties, so that you can do stuff like shape.getFill().rotateDeg(45);
