@@ -12,10 +12,10 @@
       * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
-      * investigate remove() and make sure all references are removed      
+      * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
+      * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
       * create memory test page and make sure that node removal reduces memory footprint
       * enhance AMD support by wrapping entire Kinetic namespace in define()
-      * new Arc shape
       * replace all double quotes with single quotes for consistency
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
