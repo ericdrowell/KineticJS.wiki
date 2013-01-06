@@ -1,20 +1,3 @@
-## 4.3.0 Jan 06 2013
-   Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.  Significant API changes have been made with Kinetic.Text attrs, shadow attrs, and fill attrs.
-   * New Features
-      * new Spline shape
-      * new Blob shape
-   * Enhancements
-      * big changes to Kinetic.Text shape.  Rectangle component has been removed to simplify the API.  textFill is now fill, textStroke is now stroke, textStrokeWidth is now strokeWidth, and textShadow is now shadow.  If you want to have a rectangle behind the text, you need to group the text with a Kinetic.Rect shape.  Text fontSize units are now in pixels (used to be in points).  The lineHeight attr is now defaulted to 1 (used to be defaulted to 1.2).
-      * drag and drop operations now automatically dynamically create a temporary top layer, and place nodes there for groups and shapes to greatly improve drag and drop performance.  When the drag and drop operation is completed, the layer is removed and the node is placed back into its container
-      * cornerRadius attr moved to rect shape
-      * when dragging and dropping, if the mouse goes outside of the stage, and then returns, the the drag and drop operation is no longer cancelled
-      * shadow object attr has been flattened into shadowColor, shadowBlur, shadowOffset, and shadowOpacity attrs
-      * It's now possible for shapes to extend other shapes
-      * flattened fill attr object.
-      * removed excessive lineDash warnings
-   * Bug Fixes
-      * toDataUrl now correctly counters pixel ratio scaling
-
 ## 4.3.1 Mid Feb 2013
    * Pending
       * js error when setting draggable to false on dragend event
