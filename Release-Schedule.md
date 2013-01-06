@@ -1,4 +1,4 @@
-## 4.3.0 Mid Jan 2013
+## 4.3.0 Jan 06 2013
    Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.  Significant API changes have been made with Kinetic.Text attrs, shadow attrs, and fill attrs.
    * New Features
       * new Spline shape
