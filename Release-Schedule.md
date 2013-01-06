@@ -17,6 +17,7 @@
 
 ## 4.3.1 Mid Feb 2013
    * Pending
+      * need node.beforeDraw() and afterDraw() that maps to current layer.
       * decouple drag and drop logic from Stage
       * investigate pixel ratio performance
       * add getContent() alias to getDOM();  deprecate getDOM()
