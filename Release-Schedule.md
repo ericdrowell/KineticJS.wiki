@@ -10,7 +10,7 @@
 
 ## 4.3.2 Early Mar 2013
    * Pending
-      
+      * drag events should bubble
       * need node.beforeDraw() and afterDraw() that maps to current layer.
       * decouple drag and drop logic from Stage
       * investigate pixel ratio performance
