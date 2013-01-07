@@ -1,6 +1,9 @@
 ## 4.3.1 Early Feb 2013
+   * Bug fixes
+      * drag and drop no longer flickers on mobile devices
+   * Enhancements
+      * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
    * Pending
-      * drag and drop flickers on mobile devices.  performance is still pretty bad on mobile as well
       * there's got to be a way to improve animation performance on mobile - it's pretty terrible
       * transitionTo config object should hook into special data type setters
       * js error when setting draggable to false on dragend event
