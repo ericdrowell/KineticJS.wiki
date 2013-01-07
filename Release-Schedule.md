@@ -1,12 +1,12 @@
-## 4.3.1 Late Jan 2013
+## 4.3.1 Early Feb 2013
    * Pending
-      * performing operations on node after dragend causes js errors
+      * transitionTo config object should hook into special data type setters
       * js error when setting draggable to false on dragend event
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
       * create memory test page and make sure that node removal reduces memory footprint
 
-## 4.3.2 Mid Feb 2013
+## 4.3.2 Early Mar 2013
    * Pending
       
       * need node.beforeDraw() and afterDraw() that maps to current layer.
@@ -26,7 +26,7 @@
       * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
       * investigate Sprite image hit region using an image source with transparent pixels
 
-## 4.3.3 Mid Mar 2013
+## 4.3.3 Early May 2013
    * Pending
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
       * Anchor plugins
