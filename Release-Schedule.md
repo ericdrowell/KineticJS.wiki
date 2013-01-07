@@ -1,5 +1,7 @@
 ## 4.3.1 Early Feb 2013
    * Pending
+      * drag and drop flickers on mobile devices.  performance is still pretty bad on mobile as well
+      * there's got to be a way to improve animation performance on mobile - it's pretty terrible
       * transitionTo config object should hook into special data type setters
       * js error when setting draggable to false on dragend event
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
