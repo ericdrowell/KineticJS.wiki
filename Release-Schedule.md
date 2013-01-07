@@ -1,11 +1,10 @@
-## 4.3.1 Early Feb 2013
+## 4.3.1 Late Jan 2013
    * Bug fixes
       * drag and drop no longer flickers on mobile devices
    * Enhancements
       * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
    * Pending
       * there's got to be a way to improve animation performance on mobile - it's pretty terrible
-      * transitionTo config object should hook into special data type setters
       * js error when setting draggable to false on dragend event
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
@@ -13,6 +12,7 @@
 
 ## 4.3.2 Early Mar 2013
    * Pending
+      * transitionTo config object should hook into special data type setters
       * drag events should bubble
       * need node.beforeDraw() and afterDraw() that maps to current layer.
       * decouple drag and drop logic from Stage
