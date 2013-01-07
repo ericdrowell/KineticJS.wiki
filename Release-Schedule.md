@@ -5,6 +5,7 @@
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
       * create memory test page and make sure that node removal reduces memory footprint
+
 ## 4.3.2 Mid Feb 2013
    * Pending
       
