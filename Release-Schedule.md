@@ -1,4 +1,4 @@
-## 4.3.1 Late Jan 2012
+## 4.3.1 Late Jan 2013
    * Pending
       * performing operations on node after dragend causes js errors
       * js error when setting draggable to false on dragend event
