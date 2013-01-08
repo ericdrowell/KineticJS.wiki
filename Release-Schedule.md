@@ -7,10 +7,12 @@
    * Pending
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
+      * make sure stage.remove() is working correctly
       
 
 ## 4.3.2 Early Mar 2013
    * Pending
+      
       * shear transform, credit Daniel Kur
       * create memory test page and make sure that node removal reduces memory footprint
       * remove beforeDraw method
