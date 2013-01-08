@@ -8,10 +8,12 @@
       * js error when setting draggable to false on dragend event
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
-      * create memory test page and make sure that node removal reduces memory footprint
+      
 
 ## 4.3.2 Early Mar 2013
    * Pending
+      * create memory test page and make sure that node removal reduces memory footprint
+      * remove beforeDraw method
       * transitionTo config object should hook into special data type setters
       * drag events should bubble
       * need node.beforeDraw() and afterDraw() that maps to current layer.
