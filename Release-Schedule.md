@@ -4,7 +4,6 @@
    * Enhancements
       * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
    * Pending
-      * there's got to be a way to improve animation performance on mobile - it's pretty terrible
       * js error when setting draggable to false on dragend event
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
