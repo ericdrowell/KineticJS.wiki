@@ -11,6 +11,7 @@
 
 ## 4.3.2 Early Mar 2013
    * Pending
+      * shear transform, credit Daniel Kur
       * create memory test page and make sure that node removal reduces memory footprint
       * remove beforeDraw method
       * transitionTo config object should hook into special data type setters
