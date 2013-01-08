@@ -5,6 +5,7 @@
    * Enhancements
       * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
    * Pending
+      * change getDOM() to getContent()
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
       * make sure stage.remove() is working correctly
@@ -21,7 +22,6 @@
       * need node.beforeDraw() and afterDraw() that maps to current layer.
       * decouple drag and drop logic from Stage
       * investigate pixel ratio performance
-      * add getContent() alias to getDOM();  deprecate getDOM()
       * moveTo() needs to reassign animation nodes
       * investigate true collision detection.  Lots of people need this
       * include pixel ratio scale with transformation construction
