@@ -1,4 +1,4 @@
-## 4.3.1 Late Jan 2013
+## 4.3.1 Mid Jan 2013
    * Bug fixes
       * drag and drop no longer flickers on mobile devices
       * setting draggable=false on dragend no longer throws a JS error
