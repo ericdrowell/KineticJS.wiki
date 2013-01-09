@@ -4,7 +4,7 @@
       * setting draggable=false on dragend no longer throws a JS error
    * Enhancements
       * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
-      * points attr now supports an array of arrays e.g. [[0,1],[2,3]] (thanks Arthaey Angosii!)
+      * points attr now supports an array of arrays (thanks Arthaey Angosii!)
    * Pending
       * change getDOM() to getContent()
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
