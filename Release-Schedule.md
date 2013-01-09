@@ -40,6 +40,7 @@
 
 ## 4.3.3 Late Mar 2013
    * Pending
+      * Pie chart plugin
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
       * Anchor plugins
       * investigate custom fonts
