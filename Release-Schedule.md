@@ -1,13 +1,13 @@
 ## 4.3.1 Mid Jan 2013
+   * New features
+      * added new dragOnTop attr to enable or disable moving the node to a temp top layer when dragging
    * Bug fixes
-
+      * drag and drop no longer flickers on mobile devices
       * setting draggable=false on dragend no longer throws a JS error
    * Enhancements
       * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
       * points attr now supports an array of arrays (thanks Arthaey Angosii!)
    * Pending
-      * add option to disable drag and drop auto moving to top layer
-      * drag and drop no longer flickers on mobile devices
       * change getDOM() to getContent()
       * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
       * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
