@@ -1,5 +1,7 @@
 Here's my todo list of things that I plan on eventually supporting, in no particular order.  The items consist of ideas that I've had over time, bug reports, and enhancement requests.
 
+* accelerated canvas support https://github.com/ericdrowell/KineticJS/issues/225
+* keep size in proportion attr, e.g. keepProportions
 * Kinetic.Plugins.Tooltip
 * new Arc shape
 * create special setters for attrs containing type conversions like point, size, and rotation attrs
