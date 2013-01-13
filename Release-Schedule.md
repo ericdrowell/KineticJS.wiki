@@ -17,6 +17,7 @@
 
 ## 4.3.2 Late Feb 2013
    * Pending
+      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * text vertical align (have to get this in because a lot of people need it)
       * shear transform, credit Daniel Kur
       * create memory test page and make sure that node removal reduces memory footprint
