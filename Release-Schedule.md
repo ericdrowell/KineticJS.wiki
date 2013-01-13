@@ -1,20 +1,18 @@
 ## 4.3.1 Mid Jan 2013
    * New features
       * added new dragOnTop attr to enable or disable moving the node to a temp top layer when dragging
+      * new Node destroy() method which removes and destroys node
+      * changed getDOM() to getContent()
    * Bug fixes
       * drag and drop no longer flickers on mobile devices
       * setting draggable=false on dragend no longer throws a JS error
+      * stage.remove() now correctly removes content div element
    * Enhancements
       * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
       * points attr now supports an array of arrays (thanks Arthaey Angosii!)
-   * Pending
-      * new Node destroy() method which removes and destroys a node. Also does a better a job of removing references to the node
       * remove() method now only detaches a node from the stage, it no longer destroys it.  This means that you can also re add a node via the add() method after you've removed it
+   * Pending
       * Kinetic.Animation() second parameter must be a stage, layer, or undefined.  It can no longer be a group or shape
-      * change getDOM() to getContent()
-      * remove layer bug https://github.com/ericdrowell/KineticJS/issues/29#issuecomment-11932081
-      * investigate remove() and make sure all references are removed.  This method may require a redesign because it's having a lot of problems. 
-      * make sure stage.remove() is working correctly
       
 
 ## 4.3.2 Late Feb 2013
