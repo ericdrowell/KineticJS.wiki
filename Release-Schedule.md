@@ -3,6 +3,7 @@
       * added new dragOnTop attr to enable or disable moving the node to a temp top layer when dragging
       * new Node destroy() method which removes and destroys node
       * changed getDOM() to getContent()
+      * new stage.getDragLayer() method returns the dedicated drag and drop layer
    * Bug fixes
       * drag and drop no longer flickers on mobile devices
       * setting draggable=false on dragend no longer throws a JS error
@@ -13,7 +14,7 @@
       * remove() method now only detaches a node from the stage, it no longer destroys it.  This means that you can also re add a node via the add() method after you've removed it
    * Pending
       * Kinetic.Animation() second parameter must be a stage, layer, or undefined.  It can no longer be a group or shape
-      * new stage.getDragLayer() method returns the dedicated drag and drop layer
+      
 
 ## 4.3.2 Late Feb 2013
    * Pending
