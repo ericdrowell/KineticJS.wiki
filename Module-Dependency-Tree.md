@@ -1,12 +1,12 @@
-   Animation <-- + <-- Transition
-                 |
-            + <--+ <-- DragAndDrop
-            |                                 
-    Node <--+ <-- Container <--+ <-- Stage 
-            |                  |
-            + <-- Shape        + <-- Layer
-                               |
-                               + <-- Group
+    Animation <-- + <-- Transition
+                  |
+             + <--+ <-- DragAndDrop
+             |                                 
+     Node <--+ <-- Container <--+ <-- Stage 
+             |                  |
+             + <-- Shape        + <-- Layer
+                                |
+                                + <-- Group
 
 ### Verbose version
 * Shape depends on Node
