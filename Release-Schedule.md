@@ -9,6 +9,7 @@
       * drag and drop no longer flickers on mobile devices
       * setting draggable=false on dragend no longer throws a JS error
       * stage.remove() now correctly removes content div element
+      * dragging and dropping nodes inside transformed groups now works correctly
    * Enhancements
       * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
       * points attr now supports an array of arrays (thanks Arthaey Angosii!)
