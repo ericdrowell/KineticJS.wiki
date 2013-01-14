@@ -11,7 +11,6 @@
       * stage.remove() now correctly removes content div element
       * dragging and dropping nodes inside transformed groups now works correctly
    * Enhancements
-      * removed 60fps fixed framerate logic for drag and drop.  Drag and drop now utilizes a dynamic frame rate
       * points attr now supports an array of arrays (thanks Arthaey Angosii!)
       * remove() method now only detaches a node from the stage, it no longer destroys it.  This means that you can also re add a node via the add() method after you've removed it
 
