@@ -1,8 +1,8 @@
-                          Animation <-- + <-- Transition
-                                        |
-            + <-------------------------+ <-- +
-            |                                 |
-    Node <--+ <-- Container <--+ <-- Stage <--+ <-- DragAndDrop
+   Animation <-- + <-- Transition
+                 |
+            + <--+ <-- DragAndDrop
+            |                                 
+    Node <--+ <-- Container <--+ <-- Stage 
             |                  |
             + <-- Shape        + <-- Layer
                                |
@@ -12,10 +12,8 @@
 * Shape depends on Node
 * Group depends on Container which depends on Node
 * Layer depends on Container which depends on Node
-* DragAndDrop depends on Stage which depends on Container which depends on Node
-* DragAndDrop also directly depends on Node
-* DragAndDrop also depends on Animation
-* Transition depends on Aniamtion
+* DragAndDrop depends on Animation and Node
+* Transition depends on Animation
 * All shapes, including Rect, Circle, Text, etc., depend on Shape which depends on Node
 
 
