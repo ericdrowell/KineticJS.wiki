@@ -4,6 +4,7 @@
       * new Node destroy() method which removes and destroys node
       * changed getDOM() to getContent()
       * new stage.getDragLayer() method returns the dedicated drag and drop layer
+      * new Animation isRunning() method returns true if the animation is running and false otherwise.
    * Bug fixes
       * drag and drop no longer flickers on mobile devices
       * setting draggable=false on dragend no longer throws a JS error
