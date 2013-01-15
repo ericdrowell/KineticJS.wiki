@@ -2,7 +2,6 @@
    * New features
       * added new dragOnTop attr to enable or disable moving the node to a temp top layer when dragging
       * new Node destroy() method which removes and destroys node
-      * changed getDOM() to getContent()
       * new stage.getDragLayer() method returns the dedicated drag and drop layer
       * new Animation isRunning() method returns true if the animation is running and false otherwise.
    * Bug fixes
@@ -13,6 +12,7 @@
    * Enhancements
       * points attr now supports an array of arrays (thanks Arthaey Angosii!)
       * remove() method now only detaches a node from the stage, it no longer destroys it.  This means that you can also re add a node via the add() method after you've removed it
+      * changed getDOM() to getContent()
 
 ## 4.3.0 Jan 06 2013
    Note: This release addresses all of the API changes that I've been wanting to make for awhile.  Therefore, it's very likely that you'll need to make changes to your existing application when upgrading.  Significant API changes have been made with Kinetic.Text attrs, shadow attrs, and fill attrs.
