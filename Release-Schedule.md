@@ -5,7 +5,7 @@
       * text vertical align (have to get this in because a lot of people need it)
       * shear transform, credit Daniel Kur
       * create memory test page and make sure that node removal reduces memory footprint
-      * remove beforeDraw method
+      * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles
       * transitionTo config object should hook into special data type setters
       * drag events should bubble
       * need node.beforeDraw() and afterDraw() that maps to current layer.
