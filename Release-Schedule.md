@@ -1,19 +1,3 @@
-## 4.3.1 Mid Jan 2013
-   * New features
-      * added new dragOnTop attr to enable or disable moving the node to a temp top layer when dragging
-      * new Node destroy() method which removes and destroys node
-      * changed getDOM() to getContent()
-      * new stage.getDragLayer() method returns the dedicated drag and drop layer
-      * new Animation isRunning() method returns true if the animation is running and false otherwise.
-   * Bug fixes
-      * drag and drop no longer flickers on mobile devices
-      * setting draggable=false on dragend no longer throws a JS error
-      * stage.remove() now correctly removes content div element
-      * dragging and dropping nodes inside transformed groups now works correctly
-   * Enhancements
-      * points attr now supports an array of arrays (thanks Arthaey Angosii!)
-      * remove() method now only detaches a node from the stage, it no longer destroys it.  This means that you can also re add a node via the add() method after you've removed it
-
 ## 4.3.2 Late Feb 2013
    * Pending
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
