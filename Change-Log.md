@@ -1,4 +1,4 @@
-## 4.3.1 Mid Jan 2013 (Current)
+## 4.3.1 Jan 13 2013 (Current)
    * New features
       * added new dragOnTop attr to enable or disable moving the node to a temp top layer when dragging
       * new Node destroy() method which removes and destroys node
