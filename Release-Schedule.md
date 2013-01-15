@@ -2,27 +2,15 @@
    * Pending
       * TextPath shadows don't work
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
-      * text vertical align (have to get this in because a lot of people need it)
       * shear transform, credit Daniel Kur
-      * create memory test page and make sure that node removal reduces memory footprint
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles
       * transitionTo config object should hook into special data type setters
       * drag events should bubble
-      * need node.beforeDraw() and afterDraw() that maps to current layer.
-      * decouple drag and drop logic from Stage
-      * investigate pixel ratio performance
-      * moveTo() needs to reassign animation nodes
-      * investigate true collision detection.  Lots of people need this
-      * include pixel ratio scale with transformation construction
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
-      * auto shape caching with autoCache attr
-      * new SpriteSheet Plugin
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
-      * enhance AMD support by wrapping entire Kinetic namespace in define()
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
-      * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
-      * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
       * investigate Sprite image hit region using an image source with transparent pixels
+  
 
 ## 4.3.3 Late Mar 2013
    * Pending
@@ -30,3 +18,17 @@
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
       * Anchor plugins
       * investigate custom fonts
+      * text vertical align (have to get this in because a lot of people need it)
+      * create memory test page and make sure that node removal reduces memory footprint
+      * need node.beforeDraw() and afterDraw() that maps to current layer.
+      * decouple drag and drop logic from Stage
+      * investigate pixel ratio performance
+      * moveTo() needs to reassign animation nodes
+      * investigate true collision detection.  Lots of people need this
+      * include pixel ratio scale with transformation construction
+      * auto shape caching with autoCache attr
+      * new SpriteSheet Plugin
+      * enhance AMD support by wrapping entire Kinetic namespace in define()
+      * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
+      * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
+    
