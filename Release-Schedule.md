@@ -1,9 +1,10 @@
 ## 4.3.2 Late Feb 2013
    * Pending
+      * remove layer drawFunc
       * TextPath shadows don't work
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * shear transform, credit Daniel Kur
-      * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles
+      * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
       * transitionTo config object should hook into special data type setters
       * drag events should bubble
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
@@ -20,7 +21,6 @@
       * investigate custom fonts
       * text vertical align (have to get this in because a lot of people need it)
       * create memory test page and make sure that node removal reduces memory footprint
-      * need node.beforeDraw() and afterDraw() that maps to current layer.
       * decouple drag and drop logic from Stage
       * investigate pixel ratio performance
       * moveTo() needs to reassign animation nodes
