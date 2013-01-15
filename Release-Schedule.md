@@ -1,6 +1,5 @@
 ## 4.3.2 Late Feb 2013
    * Pending
-      * remove layer drawFunc
       * TextPath shadows don't work
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * shear transform, credit Daniel Kur
