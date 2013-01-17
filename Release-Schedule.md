@@ -12,6 +12,7 @@
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
+      * off() with no param should remove all listeners
 
 ## 4.3.3 Late Mar 2013
    * Pending
