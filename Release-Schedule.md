@@ -11,7 +11,7 @@
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * investigate Sprite image hit region using an image source with transparent pixels
-  
+      * text vertical align (have to get this in because a lot of people need it)
 
 ## 4.3.3 Late Mar 2013
    * Pending
@@ -20,7 +20,6 @@
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
       * Anchor plugins
       * investigate custom fonts
-      * text vertical align (have to get this in because a lot of people need it)
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
       * investigate pixel ratio performance
