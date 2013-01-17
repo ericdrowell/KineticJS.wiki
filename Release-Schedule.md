@@ -6,7 +6,7 @@
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * shear transform, credit Daniel Kur
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
-      * transitionTo config object should hook into special data type setters
+      * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * drag events should bubble
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
