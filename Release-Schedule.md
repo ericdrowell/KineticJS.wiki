@@ -1,5 +1,6 @@
 ## 4.3.2 Late Feb 2013
    * Pending
+      * destroy() needs to also remove event handlers, ids, names, etc.
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
       * TextPath shadows don't work
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
