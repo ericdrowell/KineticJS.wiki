@@ -1,5 +1,6 @@
 ## 4.3.2 Late Feb 2013
    * Pending
+      * accidentally passing context into fill() https://github.com/ericdrowell/KineticJS/issues/244
       * problem with gradient double shadow https://github.com/ericdrowell/KineticJS/issues/232
       * new once() method
       * destroy() needs to also remove event handlers, ids, names, etc.
