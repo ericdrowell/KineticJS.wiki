@@ -1,6 +1,6 @@
 ## 4.3.2 Late Feb 2013
    * Pending
-      * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  See drag and drop with resize lab
+      * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
       * accidentally passing context into fill() https://github.com/ericdrowell/KineticJS/issues/244
       * problem with gradient double shadow https://github.com/ericdrowell/KineticJS/issues/232
       * new once() method
