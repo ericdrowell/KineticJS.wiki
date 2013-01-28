@@ -1,4 +1,4 @@
-## 4.3.2 Late Feb 2013
+## 4.3.2 Mid Feb 2013
    * Pending
       * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
       * add mozDash and webkitLineDash support
@@ -14,8 +14,9 @@
       * drag events should bubble
       * off() with no param should remove all listeners
 
-## 4.3.3 Late Mar 2013
+## 4.3.3 Mid Mar 2013
    * Pending
+      * investigate true collision detection.  Lots of people need this
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
@@ -23,7 +24,6 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
       * investigate custom fonts
-      * investigate @font-face
 
 ## 4.3.4 Late Apr 2013
    * Pending
@@ -36,7 +36,6 @@
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
       * moveTo() needs to reassign animation nodes
-      * investigate true collision detection.  Lots of people need this
       * include pixel ratio scale with transformation construction
       * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
