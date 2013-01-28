@@ -40,7 +40,7 @@
       * enhance AMD support by wrapping entire Kinetic namespace in define()
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
       * off() should not remove special kinetic listeners like mousedown.kinetic and widthChange.kinetic
-    
+      * investigate @font-face
 ## Eventually
   * Pending
     * accelerated canvas support https://github.com/ericdrowell/KineticJS/issues/225
