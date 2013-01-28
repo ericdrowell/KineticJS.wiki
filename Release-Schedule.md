@@ -15,6 +15,7 @@
       * off() with no param should remove all listeners
 
 ## 4.3.3 Late Mar 2013
+   * Pending
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
