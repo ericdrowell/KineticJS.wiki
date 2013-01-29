@@ -1,0 +1,1 @@
+Add examples to documentation. Like every other documentation page in existence. Php.net, jquery.com and python.org are great examples.
