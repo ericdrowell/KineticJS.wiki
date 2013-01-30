@@ -1,12 +1,13 @@
 ## 4.3.2 Mid Feb 2013
    * Pending
+      * drag and drop + animation bug https://github.com/ericdrowell/KineticJS/issues/259
       * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
-      * add mozDash and webkitLineDash support
       * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
+      * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
+      * add mozDash and webkitLineDash support
       * accidentally passing context into fill() https://github.com/ericdrowell/KineticJS/issues/244
       * problem with gradient double shadow https://github.com/ericdrowell/KineticJS/issues/232
       * destroy() needs to also remove event handlers, ids, names, etc.
-      * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
       * TextPath shadows don't work
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * shear transform, credit Daniel Kur
