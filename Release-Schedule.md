@@ -1,5 +1,6 @@
 ## 4.3.2 Mid Feb 2013
    * Pending
+      * should be able to remove stroke by setting stroke to '' or null.  Make sure clearing shadowColor has the same effect
       * drag and drop + animation bug https://github.com/ericdrowell/KineticJS/issues/259
       * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
       * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
