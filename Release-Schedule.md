@@ -48,6 +48,7 @@
       * investigate pixel ratio performance
       * color transitions
       * nodejs support
+
 ## Eventually
    * Pending
       * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
