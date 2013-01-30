@@ -46,7 +46,8 @@
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
       * remove all cases of kineticjs specific listeners if possible.  otherwise I need to tweak the off() method such that kineticjs specific listeners aren't removed
       * investigate pixel ratio performance
-
+      * color transitions
+      * nodejs support
 ## Eventually
    * Pending
       * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
@@ -84,5 +85,3 @@
       * if you transition a node, and then move the node into another layer, the transition object node needs to be updated
       * true multi touch
       * full screen mode
-      * color transitions
-      * nodejs support
