@@ -3,6 +3,7 @@
       * should be able to remove stroke by setting stroke to '' or null.  Make sure clearing shadowColor has the same effect
       * drag and drop + animation bug https://github.com/ericdrowell/KineticJS/issues/259
       * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
+      * moveTo() needs to reassign animation nodes
       * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
       * add mozDash and webkitLineDash support
@@ -37,7 +38,6 @@
       * Anchor plugins
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
-      * moveTo() needs to reassign animation nodes
       * include pixel ratio scale with transformation construction
       * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
