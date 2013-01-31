@@ -4,7 +4,7 @@
    * Bug Fixes
       * shadows are now correctly applied to shapes with pattern or gradient fills.
    * Pending
-
+      * make sure enabler / disablers work with text and textpath
       * drag and drop + animation bug https://github.com/ericdrowell/KineticJS/issues/259
       * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
       * moveTo() needs to reassign animation nodes
