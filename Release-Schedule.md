@@ -20,7 +20,7 @@
       * drag events should bubble
       * off() with no param should remove all listeners
 
-## 4.3.3 Mid Mar 2013
+## 4.3.3 Early Mar 2013
    * Pending
       * investigate true collision detection.  Lots of people need this
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
@@ -31,7 +31,7 @@
       * text vertical align (have to get this in because a lot of people need it)
       * investigate custom fonts
 
-## 4.3.4 Late Apr 2013
+## 4.3.4 Early Apr 2013
    * Pending
       * TextBox plugin
       * Kinetic.Plugins.Tooltip
