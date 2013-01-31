@@ -16,10 +16,7 @@
       * destroy() needs to also remove event handlers, ids, names, etc.
       * TextPath shadows don't work
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
-      * shear transform, credit Daniel Kur
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
-      * drag events should bubble
-      * off() with no param should remove all listeners
 
 ## 4.3.3 Early Mar 2013
    * Pending
@@ -31,6 +28,9 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
       * investigate custom fonts
+      * shear transform, credit Daniel Kur
+      * drag events should bubble
+      * off() with no param should remove all listeners
 
 ## 4.3.4 Early Apr 2013
    * Pending
