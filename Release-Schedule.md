@@ -1,4 +1,4 @@
-## 4.3.2 Mid Feb 2013
+## 4.3.2 Early Feb 2013
    * New Features
       * New enabler and disabler functions for shape attributes that can be toggled on and off, such as fill, stroke, shadow, and dashArray.  The new respective attributes are fillEnabled, strokeEnabled, shadowEnabled, and dashArrayEnabled.  The new enabler and disabler methods are enableFill(), disableFill(), enableStroke(), disableStroke(), enableShadow(), disableShadow(), enableDashArray(), disableDashArray()
    * Bug Fixes
