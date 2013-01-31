@@ -15,8 +15,6 @@
       * accidentally passing context into fill() https://github.com/ericdrowell/KineticJS/issues/244
       * destroy() needs to also remove event handlers, ids, names, etc.
       * TextPath shadows don't work
-      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
-      * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
 ## 4.3.3 Early Mar 2013
    * Pending
@@ -31,6 +29,8 @@
       * shear transform, credit Daniel Kur
       * drag events should bubble
       * off() with no param should remove all listeners
+      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
+      * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
 ## 4.3.4 Early Apr 2013
    * Pending
