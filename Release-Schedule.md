@@ -89,3 +89,4 @@
       * if you transition a node, and then move the node into another layer, the transition object node needs to be updated
       * true multi touch
       * full screen mode
+      * touchHold event
