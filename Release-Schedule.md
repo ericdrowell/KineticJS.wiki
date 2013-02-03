@@ -17,6 +17,7 @@
 
 ## 4.3.3 Early Mar 2013
    * Pending
+      * stage.hide() doesn't work.  already setup unit test
       * investigate true collision detection.  Lots of people need this
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
