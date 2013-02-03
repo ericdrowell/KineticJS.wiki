@@ -1,6 +1,6 @@
 ## 4.3.2 Early Feb 2013
    * New Features
-      * New enabler and disabler functions for shape attributes that can be toggled on and off, such as fill, stroke, shadow, and dashArray.  The new respective attributes are fillEnabled, strokeEnabled, shadowEnabled, and dashArrayEnabled.  The new enabler and disabler methods are enableFill(), disableFill(), enableStroke(), disableStroke(), enableShadow(), disableShadow(), enableDashArray(), disableDashArray()
+      * New enabler and disabler functions for shape attributes that can be used toggle properties on and off, such as fill, stroke, shadow, and dashArray.  The new respective attributes are fillEnabled, strokeEnabled, shadowEnabled, and dashArrayEnabled.  The new enabler and disabler methods are enableFill(), disableFill(), enableStroke(), disableStroke(), enableShadow(), disableShadow(), enableDashArray(), disableDashArray()
    * Bug Fixes
       * shadows are now correctly applied to shapes with pattern or gradient fills.
       * TextPath shadows now work correctly
