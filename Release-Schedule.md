@@ -3,18 +3,18 @@
       * New enabler and disabler functions for shape attributes that can be toggled on and off, such as fill, stroke, shadow, and dashArray.  The new respective attributes are fillEnabled, strokeEnabled, shadowEnabled, and dashArrayEnabled.  The new enabler and disabler methods are enableFill(), disableFill(), enableStroke(), disableStroke(), enableShadow(), disableShadow(), enableDashArray(), disableDashArray()
    * Bug Fixes
       * shadows are now correctly applied to shapes with pattern or gradient fills.
+      * TextPath shadows now work correctly
    * Pending
-      * make sure enabler / disablers work with text and textpath
       * go ahead and add special click listener to document that completes drag and drop
       * drag and drop + animation bug https://github.com/ericdrowell/KineticJS/issues/259
       * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
       * moveTo() needs to reassign animation nodes
       * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
+      
       * add mozDash and webkitLineDash support
-      * accidentally passing context into fill() https://github.com/ericdrowell/KineticJS/issues/244
       * destroy() needs to also remove event handlers, ids, names, etc.
-      * TextPath shadows don't work
+
 
 ## 4.3.3 Early Mar 2013
    * Pending
