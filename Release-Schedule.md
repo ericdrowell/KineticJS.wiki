@@ -11,7 +11,6 @@
       * moveTo() needs to reassign animation nodes
       * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
-      
       * add mozDash and webkitLineDash support
       * destroy() needs to also remove event handlers, ids, names, etc.
 
