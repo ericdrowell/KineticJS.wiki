@@ -16,6 +16,7 @@
 
 ## 4.3.3 Early Mar 2013
    * Pending
+      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * JS error when dragging from one stage into another stage
       * moveTo() needs to reassign animation nodes
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
