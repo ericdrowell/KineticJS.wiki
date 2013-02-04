@@ -1,11 +1,9 @@
-                                 + <-- Transition <---+------------------+ <-- Stage
-                                 |                    |                  |
-             + <-- Animation <-- + <-- DragAndDrop <--+ <-- Shape        + <-- Layer
-             |                   |                    |                  | 
-     Node <--+ <-----------------+--------------------+ <-- Container <--+ <-- Group
-                                                            
-                                                                         
-                                                                         
+
+     Node <--+ <-----------------+--------------------+ <-- Container <--+ <-- Stage
+             |                   |                    |                  |                                                     
+             + <-- Animation <-- + <-- DragAndDrop <--+ <-- Shape        + <-- Layer   
+                                 |                    |                  |                       
+                                 + <-- Transition <---+------------------+ <-- Group
 
 
 
