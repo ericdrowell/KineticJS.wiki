@@ -1,22 +1,22 @@
 ## 4.3.2 Early Feb 2013
    * New Features
       * New enabler and disabler functions for shape attributes that can be used toggle properties on and off, such as fill, stroke, shadow, and dashArray.  The new respective attributes are fillEnabled, strokeEnabled, shadowEnabled, and dashArrayEnabled.  The new enabler and disabler methods are enableFill(), disableFill(), enableStroke(), disableStroke(), enableShadow(), disableShadow(), enableDashArray(), disableDashArray()
+   * Enhancements
+      * When both a node and one of its ancestors are draggable, the node will now have priority over the ancestor.  For example, when both the stage and a shape are draggable, and you drag and drop the shape, just the shape will move.  When you drag and drop the stage, the whole stage will move.
    * Bug Fixes
       * shadows are now correctly applied to shapes with pattern or gradient fills.
       * TextPath shadows now work correctly
    * Pending
       * go ahead and add special click listener to document that completes drag and drop
-      * drag and drop + animation bug https://github.com/ericdrowell/KineticJS/issues/259
       * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
-      * moveTo() needs to reassign animation nodes
       * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
       * add mozDash and webkitLineDash support
       * destroy() needs to also remove event handlers, ids, names, etc.
 
-
 ## 4.3.3 Early Mar 2013
    * Pending
+      * moveTo() needs to reassign animation nodes
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * stage.hide() doesn't work.  already setup unit test
       * investigate true collision detection.  Lots of people need this
