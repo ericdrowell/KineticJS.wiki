@@ -15,6 +15,7 @@
 
 ## 4.3.3 Early Mar 2013
    * Pending
+      * id hash value should be an array, not a single value. This has several benefits, and fixes dynamic drag layer issue with layer ids.
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * JS error when dragging from one stage into another stage
       * moveTo() needs to reassign animation nodes
