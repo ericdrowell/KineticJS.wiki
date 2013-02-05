@@ -12,10 +12,11 @@
       * drag and drop dragend event is now fired after drag and drop animation is stopped
    * Pending
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
-      * destroy() needs to also remove event handlers, ids, names, etc.
+
 
 ## 4.3.3 Early Mar 2013
    * Pending
+      * destroy() needs to also remove event handlers, ids, names, etc.
       * id hash value should be an array, not a single value. This has several benefits, and fixes dynamic drag layer issue with layer ids.
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * JS error when dragging from one stage into another stage
