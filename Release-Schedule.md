@@ -9,6 +9,7 @@
    * Bug Fixes
       * shadows are now correctly applied to shapes with pattern or gradient fills.
       * TextPath shadows now work correctly
+      * drag and drop dragend event is now fired after drag and drop animation is stopped
    * Pending
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
       * destroy() needs to also remove event handlers, ids, names, etc.
