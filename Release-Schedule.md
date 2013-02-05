@@ -4,6 +4,7 @@
    * Enhancements
       * When both a node and one of its ancestors are draggable, the node will now have priority over the ancestor.  For example, when both the stage and a shape are draggable, and you drag and drop the shape, just the shape will move.  When you drag and drop the stage, the whole stage will move.
       * drag and drop completes when a mouseup or touchend event is detected anywhere on the page.  This means that when dragging a node, a user can mouseout of the stage, mouse back in, and the drag and drop will continue.  If a user mouses up outside of the stage, the drag and drop will end.
+      * dynamic drag layer now does deep copy for Groups and Layers when reconstructing Node tree
    * Bug Fixes
       * shadows are now correctly applied to shapes with pattern or gradient fills.
       * TextPath shadows now work correctly
