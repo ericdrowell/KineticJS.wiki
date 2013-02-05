@@ -10,8 +10,9 @@
       * shadows are now correctly applied to shapes with pattern or gradient fills.
       * TextPath shadows now work correctly
       * drag and drop dragend event is now fired after drag and drop animation is stopped
+      * mouseup and click events now work correctly after dragging and dropping
    * Pending
-      * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
+      * setting a fill type should clear out the other fill types https://github.com/ericdrowell/KineticJS/issues/242#issuecomment-13137819
 
 
 ## 4.3.3 Early Mar 2013
