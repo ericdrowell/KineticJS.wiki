@@ -5,12 +5,12 @@
       * When both a node and one of its ancestors are draggable, the node will now have priority over the ancestor.  For example, when both the stage and a shape are draggable, and you drag and drop the shape, just the shape will move.  When you drag and drop the stage, the whole stage will move.
       * drag and drop completes when a mouseup or touchend event is detected anywhere on the page.  This means that when dragging a node, a user can mouseout of the stage, mouse back in, and the drag and drop will continue.  If a user mouses up outside of the stage, the drag and drop will end.
       * dynamic drag layer now does deep copy for Groups and Layers when reconstructing Node tree
+      * added line dash support for Firefox and Safari (Thanks nokturnal!)
    * Bug Fixes
       * shadows are now correctly applied to shapes with pattern or gradient fills.
       * TextPath shadows now work correctly
    * Pending
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
-      * add mozDash and webkitLineDash support
       * destroy() needs to also remove event handlers, ids, names, etc.
 
 ## 4.3.3 Early Mar 2013
