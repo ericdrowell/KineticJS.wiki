@@ -9,7 +9,6 @@
       * shadows are now correctly applied to shapes with pattern or gradient fills.
       * TextPath shadows now work correctly
    * Pending
-      * drag and drop does not do a true clone of groups and layers https://github.com/ericdrowell/KineticJS/issues/257
       * appears to be a problem with .get() when trying to select children of the parent of a node that is being dragged and dropped, with dragOnTop = true.  https://github.com/ericdrowell/KineticJS/issues/241
       * drag and drop event weirdness https://github.com/ericdrowell/KineticJS/issues/192#issuecomment-11636922
       * add mozDash and webkitLineDash support
