@@ -13,7 +13,7 @@
       * mouseup and click events now work correctly after dragging and dropping
    * Pending
       * setting a fill type should clear out the other fill types https://github.com/ericdrowell/KineticJS/issues/242#issuecomment-13137819
-
+      * mouseleave isn't working https://github.com/ericdrowell/KineticJS/issues/262
 
 ## 4.3.3 Early Mar 2013
    * Pending
