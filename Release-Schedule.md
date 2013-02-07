@@ -1,6 +1,6 @@
 ## 4.3.3 Mid Feb 2013
    * Pending
-      * text events are no longer working due to a bug introduced with refactoring
+      * text events are no longer working due to a bug introduced with refactoring https://github.com/ericdrowell/KineticJS/issues/267
 
 ## 4.3.4 Early Mar 2013
    * Pending
