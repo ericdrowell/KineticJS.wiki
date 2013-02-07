@@ -7,7 +7,6 @@
       * moveTo() needs to reassign animation nodes
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * stage.hide() doesn't work.  already setup unit test
-      * investigate true collision detection.  Lots of people need this
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
@@ -15,7 +14,6 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
       * investigate custom fonts
-      * shear transform, credit Daniel Kur
       * drag events should bubble
       * off() with no param should remove all listeners
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
@@ -23,6 +21,8 @@
 
 ## 4.3.4 Early Apr 2013
    * Pending
+      * shear transform, credit Daniel Kur
+      * investigate true collision detection.  Lots of people need this
       * TextBox plugin
       * Kinetic.Plugins.Tooltip
       * move TextPath to a plugin
