@@ -1,19 +1,3 @@
-## 4.3.2 Early Feb 2013
-   * New Features
-      * New enabler and disabler functions for shape attributes that can be used toggle properties on and off, such as fill, stroke, shadow, and dashArray.  The new respective attributes are fillEnabled, strokeEnabled, shadowEnabled, and dashArrayEnabled.  The new enabler and disabler methods are enableFill(), disableFill(), enableStroke(), disableStroke(), enableShadow(), disableShadow(), enableDashArray(), disableDashArray()
-      * new fillPriority attribute which makes it easy to switch between different fill types.  Can be color, pattern, linear-gradient, or radial-gradient
-   * Enhancements
-      * When both a node and one of its ancestors are draggable, the node will now have priority over the ancestor.  For example, when both the stage and a shape are draggable, and you drag and drop the shape, just the shape will move.  When you drag and drop the stage, the whole stage will move.
-      * drag and drop completes when a mouseup or touchend event is detected anywhere on the page.  This means that when dragging a node, a user can mouseout of the stage, mouse back in, and the drag and drop will continue.  If a user mouses up outside of the stage, the drag and drop will end.
-      * dynamic drag layer now does deep copy for Groups and Layers when reconstructing Node tree
-      * added line dash support for Firefox and Safari (Thanks nokturnal!)
-   * Bug Fixes
-      * shadows are now correctly applied to shapes with pattern or gradient fills.
-      * TextPath shadows now work correctly
-      * drag and drop dragend event is now fired after drag and drop animation is stopped
-      * mouseup and click events now work correctly after dragging and dropping
-
-
 ## 4.3.3 Early Mar 2013
    * Pending
       * destroy() needs to also remove event handlers, ids, names, etc.
