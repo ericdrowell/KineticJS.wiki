@@ -23,6 +23,7 @@
 
 ## 4.3.4 Early Apr 2013
    * Pending
+      * new public extend method which makes it easier to extend Nodes
       * shear transform, credit Daniel Kur
       * investigate true collision detection.  Lots of people need this
       * TextBox plugin
