@@ -1,5 +1,6 @@
 ## 4.3.3 Early Mar 2013
    * Pending
+      * deprecate simulate() method.  All events should now bubble except attr change events
       * destroy() needs to also remove event handlers, ids, names, etc.
       * id hash value should be an array, not a single value. This has several benefits, and fixes dynamic drag layer issue with layer ids.
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
