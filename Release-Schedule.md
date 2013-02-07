@@ -1,4 +1,8 @@
-## 4.3.3 Early Mar 2013
+## 4.3.3 Mid Feb 2013
+   * Pending
+      * text events are no longer working due to a bug introduced with refactoring
+
+## 4.3.4 Early Mar 2013
    * Pending
       * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
       * deprecate simulate() method.  All events should now bubble except attr change events
@@ -21,7 +25,7 @@
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
-## 4.3.4 Early Apr 2013
+## 4.3.5 Early Apr 2013
    * Pending
       * new public extend method which makes it easier to extend Nodes
       * shear transform, credit Daniel Kur
