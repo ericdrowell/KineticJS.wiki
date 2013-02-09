@@ -6,7 +6,7 @@
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
 
-## 4.3.4 Early Mar 2013
+## 4.3.4 Late Mar 2013
    * Pending
       * deprecate simulate() method.  All events should now bubble except attr change events
       * destroy() needs to also remove event handlers, ids, names, etc.
@@ -26,7 +26,7 @@
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
-## 4.3.5 Early Apr 2013
+## 4.3.5 Late Apr 2013
    * Pending
       * new public extend method which makes it easier to extend Nodes
       * shear transform, credit Daniel Kur
