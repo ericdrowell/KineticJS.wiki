@@ -1,20 +1,21 @@
 ## 4.3.3 Mid Feb 2013
    * Pending
       * text events are no longer working due to a bug introduced with refactoring https://github.com/ericdrowell/KineticJS/issues/267
+      * text path drag and drop
+      * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
+      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
+      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
 
 ## 4.3.4 Early Mar 2013
    * Pending
-      * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
       * deprecate simulate() method.  All events should now bubble except attr change events
       * destroy() needs to also remove event handlers, ids, names, etc.
       * id hash value should be an array, not a single value. This has several benefits, and fixes dynamic drag layer issue with layer ids.
-      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * JS error when dragging from one stage into another stage
       * moveTo() needs to reassign animation nodes
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * stage.hide() doesn't work.  already setup unit test
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
-      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * investigate Sprite image hit region using an image source with transparent pixels
