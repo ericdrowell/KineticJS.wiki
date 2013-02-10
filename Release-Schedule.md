@@ -4,11 +4,11 @@
       * text path drag and drop
       * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
       * major performance issue with nested transformed groups https://github.com/ericdrowell/KineticJS/issues/271
-      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
-      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
 
 ## 4.3.4 Late Mar 2013
    * Pending
+      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
+      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * deprecate simulate() method.  All events should now bubble except attr change events
       * destroy() needs to also remove event handlers, ids, names, etc.
       * id hash value should be an array, not a single value. This has several benefits, and fixes dynamic drag layer issue with layer ids.
