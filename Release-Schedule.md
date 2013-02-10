@@ -1,8 +1,9 @@
-## 4.3.3 Mid Feb 2013
+## 4.3.3 Late Feb 2013
    * Pending
       * text events are no longer working due to a bug introduced with refactoring https://github.com/ericdrowell/KineticJS/issues/267
       * text path drag and drop
       * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
+      * major performance issue with nested transformed groups https://github.com/ericdrowell/KineticJS/issues/271
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
 
