@@ -3,6 +3,7 @@
       * text events are no longer working due to a bug introduced with refactoring https://github.com/ericdrowell/KineticJS/issues/267
       * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
       * major performance issue with nested transformed groups https://github.com/ericdrowell/KineticJS/issues/271
+      * dragOnTop docs http://kineticjs.com/docs/symbols/Kinetic.Node.php#setDragOnTop
 
 ## 4.3.4 Late Mar 2013
    * Pending
