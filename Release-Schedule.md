@@ -1,12 +1,12 @@
 ## 4.3.3 Late Feb 2013
    * Pending
       * text events are no longer working due to a bug introduced with refactoring https://github.com/ericdrowell/KineticJS/issues/267
-      * text path drag and drop
       * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
       * major performance issue with nested transformed groups https://github.com/ericdrowell/KineticJS/issues/271
 
 ## 4.3.4 Late Mar 2013
    * Pending
+      * text path drag and drop
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * deprecate simulate() method.  All events should now bubble except attr change events
