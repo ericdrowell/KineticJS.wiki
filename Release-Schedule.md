@@ -28,6 +28,7 @@
 
 ## 4.3.5 Late Apr 2013
    * Pending
+      * investigate optimizations for mobile, such as an option to not generate hit canvases
       * new public extend method which makes it easier to extend Nodes
       * shear transform, credit Daniel Kur
       * investigate true collision detection.  Lots of people need this
