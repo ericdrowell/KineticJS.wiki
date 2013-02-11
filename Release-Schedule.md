@@ -7,6 +7,7 @@
 
 ## 4.3.4 Late Mar 2013
    * Pending
+      * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * text path drag and drop
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
