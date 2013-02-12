@@ -1,7 +1,8 @@
 ## 4.3.3 Late Feb 2013
+   * Bug fixes
+      * Kinetic.Text events are now working correctly again
    * Pending
-      * Bug fixes
-         * Kinetic.Text events are now working correctly again
+      * major performance issues with pixel ratio
       * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
       * dragOnTop docs http://kineticjs.com/docs/symbols/Kinetic.Node.php#setDragOnTop
 
