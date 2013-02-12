@@ -8,6 +8,7 @@
 
 ## 4.3.4 Late Mar 2013
    * Pending
+      * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * text path drag and drop
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
