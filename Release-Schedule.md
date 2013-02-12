@@ -1,6 +1,7 @@
 ## 4.3.3 Late Feb 2013
    * Pending
-      * text events are no longer working due to a bug introduced with refactoring https://github.com/ericdrowell/KineticJS/issues/267
+      * Bug fixes
+         * Kinetic.Text events are now working correctly again
       * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
       * dragOnTop docs http://kineticjs.com/docs/symbols/Kinetic.Node.php#setDragOnTop
 
