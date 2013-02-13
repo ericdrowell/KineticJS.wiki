@@ -1,5 +1,6 @@
 ## 4.3.4 Mid Mar 2013
    * Pending
+      * container clipping function
       * improve documentation.  perhaps starting adding inline example code
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
@@ -50,7 +51,6 @@
 
 ## Eventually
    * Pending
-      * attach custom clipping function to a node via setClippingFunction() which clips portions of the node
       * new once() method
       * accelerated canvas support https://github.com/ericdrowell/KineticJS/issues/225
       * keep size in proportion attr, e.g. keepProportions
