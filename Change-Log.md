@@ -1,4 +1,10 @@
-## 4.3.2 Feb 06 2013 (Current)
+## 4.3.3 Feb 12 2013 (Current)
+   * Bug fixes
+      * Kinetic.Text events are now working correctly
+      * Fixed scaling issue when drawing directly onto a layer canvas on mobile devices with a pixelRatio > 1
+      * Wedge clockwise property is now correctly defaulted to false.
+
+## 4.3.2 Feb 06 2013
    * New Features
       * New enabler and disabler functions for shape attributes that can be used toggle properties on and off, such as fill, stroke, shadow, and dashArray.  The new respective attributes are fillEnabled, strokeEnabled, shadowEnabled, and dashArrayEnabled.  The new enabler and disabler methods are enableFill(), disableFill(), enableStroke(), disableStroke(), enableShadow(), disableShadow(), enableDashArray(), disableDashArray()
       * new fillPriority attribute which makes it easy to switch between different fill types.  Can be color, pattern, linear-gradient, or radial-gradient
