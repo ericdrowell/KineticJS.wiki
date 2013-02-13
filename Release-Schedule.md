@@ -10,7 +10,6 @@
       * JS error when dragging from one stage into another stage
       * moveTo() needs to reassign animation nodes
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
-      * text vertical align (have to get this in because a lot of people need it)
       * drag events should bubble
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
@@ -26,6 +25,7 @@
       * text path drag and drop
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * investigate Sprite image hit region using an image source with transparent pixels
+      * text vertical align (have to get this in because a lot of people need it)
 
 ## 4.3.6 Mid May 2013
    * Pending
