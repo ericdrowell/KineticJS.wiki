@@ -6,6 +6,7 @@
 
 ## 4.3.4 Late Mar 2013
    * Pending
+      * make sure mobile toImage() doesn't produce an image thats 2x to big
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * text path drag and drop
