@@ -1,6 +1,7 @@
 ## 4.3.4 Mid Mar 2013
    * Pending
       * container clipping function
+      * mobile drag and drop still flickers sometimes
       * improve documentation.  perhaps starting adding inline example code
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
