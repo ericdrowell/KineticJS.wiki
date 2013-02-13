@@ -1,6 +1,6 @@
 ## 4.3.3 Late Feb 2013
    * Bug fixes
-      * Kinetic.Text events are now working correctly again
+      * Kinetic.Text events are now working correctly
       * Fixed scaling issue when drawing directly onto a layer canvas on mobile devices with a pixelRatio > 1
       * Wedge clockwise property is now correctly defaulted to false.
 
