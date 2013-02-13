@@ -2,9 +2,7 @@
    * Bug fixes
       * Kinetic.Text events are now working correctly again
       * Fixed scaling issue when drawing directly onto a layer canvas on mobile devices with a pixelRatio > 1
-   * Pending
-      * Wedge docs typo https://github.com/ericdrowell/KineticJS/issues/238#issuecomment-13247298
-      * dragOnTop docs http://kineticjs.com/docs/symbols/Kinetic.Node.php#setDragOnTop
+      * Wedge clockwise property is now correctly defaulted to false.
 
 ## 4.3.4 Late Mar 2013
    * Pending
