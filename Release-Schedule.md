@@ -1,11 +1,10 @@
-## 4.3.4 Late Mar 2013
+## 4.3.4 Mid Mar 2013
    * Pending
-      * make sure mobile toImage() doesn't produce an image thats 2x to big
+      * improve documentation.  perhaps starting adding inline example code
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * text path drag and drop
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
-      * need to cache text metrics if possible, IE9 renders text very slowly https://github.com/ericdrowell/KineticJS/issues/168
       * deprecate simulate() method.  All events should now bubble except attr change events
       * destroy() needs to also remove event handlers, ids, names, etc.
       * id hash value should be an array, not a single value. This has several benefits, and fixes dynamic drag layer issue with layer ids.
@@ -14,7 +13,6 @@
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * stage.hide() doesn't work.  already setup unit test
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
-      * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
@@ -26,6 +24,7 @@
 
 ## 4.3.5 Late Apr 2013
    * Pending
+      * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * investigate optimizations for mobile, such as an option to not generate hit canvases
       * new public extend method which makes it easier to extend Nodes
       * shear transform, credit Daniel Kur
