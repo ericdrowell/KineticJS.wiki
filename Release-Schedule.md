@@ -27,7 +27,7 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
 
-## 4.3.6 Mid May 2013
+## 4.3.6 Sometime in May 2013
    * Pending
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * investigate optimizations for mobile, such as an option to not generate hit canvases
