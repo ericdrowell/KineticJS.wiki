@@ -30,6 +30,7 @@
 
 ## 4.3.6 Sometime in May 2013
    * Pending
+      * Animation constructor should also allow an array of layers in case multiple layers need to be updated
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * investigate optimizations for mobile, such as an option to not generate hit canvases
