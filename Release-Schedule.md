@@ -16,6 +16,7 @@
 
 ## 4.3.5 Mid Apr 2013
    * Pending
+      * more chainable methods like on and off
       * destroy() needs to also remove event handlers, ids, names, etc.
       * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * off() with no param should remove all listeners
