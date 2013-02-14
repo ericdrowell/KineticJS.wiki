@@ -1,5 +1,6 @@
 ## 4.3.4 Mid Mar 2013
    * Pending
+      * new Arc shape
       * container clipping function
       * mobile drag and drop still flickers sometimes
       * improve documentation.  perhaps starting adding inline example code
@@ -58,7 +59,6 @@
       * new once() method
       * accelerated canvas support https://github.com/ericdrowell/KineticJS/issues/225
       * keep size in proportion attr, e.g. keepProportions
-      * new Arc shape
       * create special setters for attrs containing type conversions like point, size, and rotation attrs
       * Text vertical align
       * investigate using the module pattern with cached methods to improve instantiation performance
