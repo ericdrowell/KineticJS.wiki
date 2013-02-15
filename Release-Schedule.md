@@ -3,6 +3,7 @@
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
+      * filters should be able to take in a single, multiple values, or a config object
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke
