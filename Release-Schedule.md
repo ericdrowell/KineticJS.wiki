@@ -1,5 +1,6 @@
 ## 4.3.4 Mid Mar 2013
    * Pending
+      * stroke patterns.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke
       * new Arc shape
       * container clipping function
       * mobile drag and drop still flickers sometimes
