@@ -1,9 +1,9 @@
 ## 4.3.4 Mid Mar 2013
    * New features
-      * new Blur filter.  (Thanks Pavel Akhmetchanov!!)
+      * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
+      * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
-      * hard code style resets in the canvas elements https://github.com/ericdrowell/KineticJS/issues/120
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke
       * new Arc shape
