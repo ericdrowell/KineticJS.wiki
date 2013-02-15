@@ -1,6 +1,6 @@
 ## 4.3.4 Mid Mar 2013
    * Pending
-      * mousedown on one shape, and mouseup on another shape, fires click event
+      * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke
       * new Arc shape
       * container clipping function
