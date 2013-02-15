@@ -1,5 +1,6 @@
 ## 4.3.4 Mid Mar 2013
    * Pending
+      * hard code style resets in the canvas elements https://github.com/ericdrowell/KineticJS/issues/120
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke
       * new Arc shape
