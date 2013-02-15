@@ -1,6 +1,6 @@
 ## 4.3.4 Mid Mar 2013
    * New features
-      * new Gauss gaussian blur filter.  (Thanks Pavel Akhmetchanov!!)
+      * new Blur filter.  (Thanks Pavel Akhmetchanov!!)
    * Pending
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
       * hard code style resets in the canvas elements https://github.com/ericdrowell/KineticJS/issues/120
