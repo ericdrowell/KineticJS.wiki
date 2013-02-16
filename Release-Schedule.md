@@ -4,6 +4,7 @@
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
+      * layer context property, can be 2d, webgl, etc.
       * filters should be able to take in a single, multiple values, or a config object
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104
