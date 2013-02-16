@@ -1,5 +1,6 @@
 ## 4.3.4 Mid Mar 2013
    * New features
+      * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
@@ -8,7 +9,6 @@
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke
       * new Arc shape
-      * container clipping function
       * mobile drag and drop still flickers sometimes
       * improve documentation.  perhaps starting adding inline example code
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
