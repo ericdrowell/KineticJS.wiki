@@ -4,6 +4,7 @@
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
+      * stage reset doesn't work anymore https://github.com/ericdrowell/KineticJS/issues/284
       * layer context property, can be 2d, webgl, etc.
       * filters should be able to take in a single, multiple values, or a config object
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
