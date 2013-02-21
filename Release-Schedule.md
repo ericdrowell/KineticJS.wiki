@@ -4,6 +4,7 @@
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
+      * strokeScale property
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
       * stage reset doesn't work anymore https://github.com/ericdrowell/KineticJS/issues/284
       * layer context property, can be 2d, webgl, etc.
