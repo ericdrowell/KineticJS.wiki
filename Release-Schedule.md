@@ -2,10 +2,9 @@
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
+      * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape is scaled, or as its ancestors scale
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
-      * strokeScale property
-      * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
       * stage reset doesn't work anymore https://github.com/ericdrowell/KineticJS/issues/284
       * layer context property, can be 2d, webgl, etc.
       * filters should be able to take in a single, multiple values, or a config object
