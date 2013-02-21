@@ -26,6 +26,7 @@
 
 ## 4.3.5 Mid Apr 2013
    * Pending
+      * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
       * right and middle click should not trigger drag and drop
       * more chainable methods like on and off
