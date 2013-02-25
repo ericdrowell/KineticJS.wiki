@@ -5,6 +5,7 @@
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
+      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * TextRect shape
       * stage reset doesn't work anymore https://github.com/ericdrowell/KineticJS/issues/284
       * layer context property, can be 2d, webgl, etc.
