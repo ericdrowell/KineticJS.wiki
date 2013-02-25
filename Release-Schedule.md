@@ -7,6 +7,7 @@
    * Pending
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * TextRect shape
+      * dragend fired after click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * stage reset doesn't work anymore https://github.com/ericdrowell/KineticJS/issues/284
       * layer context property, can be 2d, webgl, etc.
       * filters should be able to take in a single, multiple values, or a config object
