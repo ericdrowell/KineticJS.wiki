@@ -108,3 +108,4 @@
       * true multi touch
       * full screen mode
       * touchHold event
+      * hook into transition animation object so that you can fire events after a certain period of time has passed
