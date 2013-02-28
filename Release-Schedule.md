@@ -5,6 +5,8 @@
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
+      * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
+      * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
       * firing event which has no binding throws an exception https://github.com/ericdrowell/KineticJS/issues/293
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * TextRect shape
