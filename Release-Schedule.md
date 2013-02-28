@@ -15,23 +15,23 @@
       * layer context property, can be 2d, webgl, etc.
       * filters should be able to take in a single, multiple values, or a config object
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
-      * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104
-      * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke
-      * new Arc shape
+      * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
       * mobile drag and drop still flickers sometimes
-      * improve documentation.  perhaps starting adding inline example code
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
-      * deprecate simulate() method.  All events should now bubble except attr change events
-      * JS error when dragging from one stage into another stage
-      * moveTo() needs to reassign animation nodes
+      * deprecate simulate() method.  All events should now bubble except attr change events    
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * drag events should bubble
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
 ## 4.3.5 Mid Apr 2013
    * Pending
+      * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
+      * moveTo() needs to reassign animation nodes
+      * JS error when dragging from one stage into another stage
+      * improve documentation.  perhaps starting adding inline example code
+      * new Arc shape
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
       * right and middle click should not trigger drag and drop
@@ -61,9 +61,8 @@
       * Kinetic.Plugins.Tooltip
       * move TextPath to a plugin
       * option to disable text wrap
-      * Pie chart plugin
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
-      * Anchor plugins
+      * Anchor plugin
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
       * include pixel ratio scale with transformation construction
