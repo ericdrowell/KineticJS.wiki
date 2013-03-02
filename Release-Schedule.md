@@ -27,6 +27,7 @@
 
 ## 4.3.5 Mid Apr 2013
    * Pending
+      * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * moveTo() needs to reassign animation nodes
       * JS error when dragging from one stage into another stage
