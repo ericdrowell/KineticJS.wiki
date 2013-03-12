@@ -78,6 +78,7 @@
 
 ## Eventually
    * Pending
+      * getChildren should have some filtering smarts https://github.com/ericdrowell/KineticJS/issues/313
       * events, and drag and drop no longer works when container element is scaled with CSS3
       * new once() method
       * accelerated canvas support https://github.com/ericdrowell/KineticJS/issues/225
