@@ -5,6 +5,9 @@
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
    * Pending
+      * Tooltip plugin
+      * move TextPath to a plugin
+      * public extend() method so people can create plugins
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
       * firing event which has no binding throws an exception https://github.com/ericdrowell/KineticJS/issues/293
@@ -55,12 +58,8 @@
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * investigate optimizations for mobile, such as an option to not generate hit canvases
-      * new public extend method which makes it easier to extend Nodes
       * shear transform, credit Daniel Kur
       * investigate true collision detection.  Lots of people need this
-      * TextBox plugin
-      * Kinetic.Plugins.Tooltip
-      * move TextPath to a plugin
       * option to disable text wrap
       * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
       * Anchor plugin
