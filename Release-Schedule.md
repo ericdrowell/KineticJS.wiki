@@ -4,7 +4,7 @@
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
-      * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. new Kinetic.Plugins.TextBox     
+      * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. Kinetic.Plugins.TextPath    
    * Pending
       * no longer need the "new" keyword when creating a Stage, Layers, Groups, or Shapes.  KineticJS has moved from a prototypal class pattern to a closure/cached methods pattern to greatly improve object instantiation performance
       * Change Gauss to Blur (doesn't need to be in change log)
