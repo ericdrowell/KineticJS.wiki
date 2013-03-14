@@ -6,6 +6,8 @@
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
       * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. new Kinetic.Plugins.TextBox     
    * Pending
+      * no longer need the "new" keyword when creating a Stage, Layers, Groups, or Shapes.  KineticJS has moved from prototypal class pattern to a closure/cached methods pattern to greatly improve object instantiation performance
+      * Change Gauss to Blur (doesn't need to be in change log)
       * Tooltip plugin
       * public extend() method so people can create plugins
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
