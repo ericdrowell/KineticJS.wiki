@@ -2,11 +2,13 @@
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
-      * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale
+      * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale  
+   * Enhancements
+      * improved overall Node instantiation time by about 66%, which means that your KineticJS apps will start up much faster
+      * removed stage.reset() to avoid confusion.  If you'd like to start over with a new stage, just use stage.destroy() and then new Kinetic.Stage() again. 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
-      * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. Kinetic.Plugins.TextPath    
+      * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. Kinetic.Plugins.TextPath  
    * Pending
-      * no longer need the "new" keyword when creating a Stage, Layers, Groups, or Shapes.  KineticJS has moved from a prototypal class pattern to a closure/cached methods pattern to greatly improve object instantiation performance
       * Change Gauss to Blur (doesn't need to be in change log)
       * Tooltip plugin
       * public extend() method so people can create plugins
@@ -16,7 +18,6 @@
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * TextRect shape
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
-      * stage reset doesn't work anymore https://github.com/ericdrowell/KineticJS/issues/284
       * layer context property, can be 2d, webgl, etc.
       * filters should be able to take in a single, multiple values, or a config object
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
