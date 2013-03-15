@@ -3,8 +3,10 @@
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale  
+      * new getAttr() method which enables you to get an attr by a dynamic key, rather then using the static getter method.  i.e. getX() vs. getAttr('x');
    * Enhancements
       * improved overall Node instantiation time by about 66%, which means that your KineticJS apps will start up much faster
+      * improved transition performance
       * removed stage.reset() to avoid confusion.  If you'd like to start over with a new stage, just use stage.destroy() and then new Kinetic.Stage() again. 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
       * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. Kinetic.Plugins.TextPath  
