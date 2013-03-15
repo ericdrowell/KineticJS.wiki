@@ -1,4 +1,4 @@
-## 5.0.0 Mid Mar 2013
+## 4.3.4 Mid Mar 2013
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
@@ -30,7 +30,7 @@
       * drag events should bubble
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
-## 5.0.1 Mid Apr 2013
+## 4.3.5 Mid Apr 2013
    * Pending
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
@@ -54,7 +54,7 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
 
-## 5.0.2 Sometime in May 2013
+## 4.3.6 Sometime in May 2013
    * Pending
       * Animation constructor should also allow an array of layers in case multiple layers need to be updated
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
