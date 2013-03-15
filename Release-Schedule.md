@@ -12,29 +12,29 @@
       * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. Kinetic.Plugins.TextPath  
    * Pending
       * Change Gauss to Blur (doesn't need to be in change log)
-      * Tooltip plugin
-      * public extend() method so people can create plugins
-      * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
-      * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
-      * firing event which has no binding throws an exception https://github.com/ericdrowell/KineticJS/issues/293
-      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
-      * TextRect shape
+      * Tooltip plugin shape
+      * TextRect plugin shape
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
-      * layer context property, can be 2d, webgl, etc.
-      * filters should be able to take in a single, multiple values, or a config object
-      * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
+      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
       * mobile drag and drop still flickers sometimes
-      * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
-      * toImage() returns full screen image on mobile devices (problem with pixel ratio)
-      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
-      * deprecate simulate() method.  All events should now bubble except attr change events    
-      * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
+      * deprecate simulate() method.  All events should now bubble except attr change events 
       * drag events should bubble
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
 ## 4.3.5 Mid Apr 2013
    * Pending
+      * public extend() method
+      * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
+      * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
+      * firing event which has no binding throws an exception https://github.com/ericdrowell/KineticJS/issues/293
+      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
+      * layer context property, can be 2d, webgl, etc.
+      * filters should be able to take in a single, multiple values, or a config object
+      * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
+      * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
+      * toImage() returns full screen image on mobile devices (problem with pixel ratio)
+      * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * moveTo() needs to reassign animation nodes
