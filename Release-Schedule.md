@@ -1,6 +1,7 @@
 ## 4.3.4 Mid Mar 2013
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
+      * new Label plugin which can be used to create text with backgrounds, simple tooltips, or pointer tooltips.
       * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale  
       * new getAttr() method which enables you to get an attr by a dynamic key, rather then using the static getter method.  i.e. getX() vs. getAttr('x');
@@ -12,8 +13,6 @@
       * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. Kinetic.Plugins.TextPath  
    * Pending
       * Change Gauss to Blur (doesn't need to be in change log)
-      * Tooltip plugin shape
-      * TextRect plugin shape
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
