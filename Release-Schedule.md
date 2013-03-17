@@ -23,7 +23,6 @@
 
 ## 4.3.5 Mid Apr 2013
    * Pending
-      * dragstart should use event object generated from mousedown (or should it?) https://github.com/ericdrowell/KineticJS/issues/317
       * public extend() method
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
