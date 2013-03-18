@@ -1,4 +1,4 @@
-## 4.3.4 Mid Mar 2013
+## 4.4.0 Mid Mar 2013
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Label plugin which can be used to create text with backgrounds, simple tooltips, or pointer tooltips.
@@ -10,7 +10,7 @@
       * improved transition performance
       * removed stage.reset() to avoid confusion.  If you'd like to start over with a new stage, just use stage.destroy() and then new Kinetic.Stage() again. 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
-      * moved TextPath, RegularPolygon, and Star shape to the Plugins namespace.  i.e. Kinetic.Plugins.TextPath  
+      * moved Path, TextPath, RegularPolygon, and Star shapes to the Plugins namespace.  i.e. Kinetic.Path -> Kinetic.Plugins.Path  
    * Pending
       * Change Gauss to Blur (doesn't need to be in change log)
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
@@ -21,7 +21,7 @@
       * drag events should bubble
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
-## 4.3.5 Mid Apr 2013
+## 4.4.1 Mid Apr 2013
    * Pending
       * public extend() method
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
@@ -56,7 +56,7 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
 
-## 4.3.6 Sometime in May 2013
+## 4.4.2 Sometime in May 2013
    * Pending
       * Animation constructor should also allow an array of layers in case multiple layers need to be updated
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
