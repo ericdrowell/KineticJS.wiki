@@ -12,6 +12,7 @@
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
       * moved Path, TextPath, RegularPolygon, and Star shapes to the Plugins namespace.  i.e. Kinetic.Path -> Kinetic.Plugins.Path  
    * Pending
+      * add angleDeg to wedge constructor docs
       * Change Gauss to Blur (doesn't need to be in change log)
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
