@@ -24,6 +24,7 @@
 
 ## 4.4.1 Mid Apr 2013
    * Pending
+      * new Glow filter
       * temp drag layer copies id and name which causes problems https://github.com/ericdrowell/KineticJS/issues/323
       * public extend() method
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
