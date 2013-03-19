@@ -11,9 +11,9 @@
       * removed stage.reset() to avoid confusion.  If you'd like to start over with a new stage, just use stage.destroy() and then new Kinetic.Stage() again. 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
       * moved Path, TextPath, RegularPolygon, and Star shapes to the Plugins namespace.  i.e. Kinetic.Path -> Kinetic.Plugins.Path  
+      * TextPath fontSize is now in pixels like Text
    * Pending
       * add angleDeg to wedge constructor docs
-      * Change Gauss to Blur (doesn't need to be in change log)
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
