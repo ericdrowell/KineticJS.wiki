@@ -2,7 +2,8 @@
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Label plugin which can be used to create text with backgrounds, simple tooltips, or pointer tooltips.
-      * new Blur filter.  (Thanks Pavel Akhmetchanov!!) 
+      * new Blur filter.  (Thanks Pavel Akhmetchanov!) 
+      * new Text wrap attribute which can be set to none, word, or char (Thanks Louis Jolibois!)
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale  
       * new getAttr() method which enables you to get an attr by a dynamic key, rather then using the static getter method.  i.e. getX() vs. getAttr('x');
    * Enhancements
@@ -12,6 +13,9 @@
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
       * moved Path, TextPath, RegularPolygon, and Star shapes to the Plugins namespace.  i.e. Kinetic.Path -> Kinetic.Plugins.Path  
       * TextPath fontSize is now in pixels like Text
+      * Improved Text rendering performance (Thanks Louis Jolibois!)
+   * Bug fixes
+      * Fixed Text wrapping issues (Thanks Louis Jolibois!)
    * Pending
       * add angleDeg to wedge constructor docs
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
