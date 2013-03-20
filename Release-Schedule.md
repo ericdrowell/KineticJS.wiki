@@ -52,7 +52,6 @@
       * right and middle click should not trigger drag and drop
       * more chainable methods like on and off
       * destroy() needs to also remove event handlers, ids, names, etc.
-      * reinvestigate text letter wrapping with box width shrinks.  it seems to overflow outside of the bounds sometimes
       * off() with no param should remove all listeners
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * investigate custom fonts
