@@ -35,7 +35,7 @@
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
       * firing event which has no binding throws an exception https://github.com/ericdrowell/KineticJS/issues/293
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
-      * layer context property, can be 2d, webgl, etc.
+      * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
       * filters should be able to take in a single, multiple values, or a config object
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
