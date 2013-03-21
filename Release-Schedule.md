@@ -17,7 +17,6 @@
    * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
    * Pending
-      * add angleDeg to wedge constructor docs
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
