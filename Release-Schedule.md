@@ -27,6 +27,7 @@
 
 ## 4.4.1 Mid Apr 2013
    * Pending
+      * create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
       * new Glow filter
       * temp drag layer copies id and name which causes problems https://github.com/ericdrowell/KineticJS/issues/323
       * public extend() method
