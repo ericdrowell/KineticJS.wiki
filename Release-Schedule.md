@@ -46,7 +46,7 @@
       * moveTo() needs to reassign animation nodes
       * JS error when dragging from one stage into another stage
       * improve documentation.  perhaps starting adding inline example code
-      * new Arc shape
+      * new Arc and Ring shape
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
       * right and middle click should not trigger drag and drop
