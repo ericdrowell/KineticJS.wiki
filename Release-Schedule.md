@@ -9,6 +9,7 @@
    * Enhancements
       * improved overall Node instantiation time by about 66%, which means that your KineticJS apps will start up much faster
       * improved transition performance
+      * now any node can use the draw() method, not just the stage and layers.  If draw() is used with groups and shapes, the layer is cleared, and just that node is drawn.
       * removed stage.reset() to avoid confusion.  If you'd like to start over with a new stage, just use stage.destroy() and then new Kinetic.Stage() again. 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
       * moved Path, TextPath, RegularPolygon, and Star shapes to the Plugins namespace.  i.e. Kinetic.Path -> Kinetic.Plugins.Path  
@@ -19,6 +20,7 @@
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
       * firing event which has no binding no longer throws an exception 
       * beforeEvent event names are now correctly constructed
+      * id selectors now work correctly during dynamic layer drag and drop https://github.com/ericdrowell/KineticJS/issues/323
    * Pending
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
@@ -31,7 +33,6 @@
    * Pending
       * create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
       * new Glow filter
-      * temp drag layer copies id and name which causes problems https://github.com/ericdrowell/KineticJS/issues/323
       * public extend() method
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
