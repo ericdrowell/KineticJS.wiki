@@ -17,7 +17,7 @@
       * removed simulate() method.  added new paramter to fire() which enables you to control whether or not the event bubbles
    * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
-      * the script no longer fails if you fire a custom event that has not yet been attached.
+      * firing event which has no binding no longer throws an exception 
    * Pending
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
@@ -34,7 +34,6 @@
       * public extend() method
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
-      * firing event which has no binding throws an exception https://github.com/ericdrowell/KineticJS/issues/293
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
       * filters should be able to take in a single, multiple values, or a config object
