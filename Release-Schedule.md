@@ -14,14 +14,15 @@
       * moved Path, TextPath, RegularPolygon, and Star shapes to the Plugins namespace.  i.e. Kinetic.Path -> Kinetic.Plugins.Path  
       * TextPath fontSize is now in pixels like Text
       * Improved Text rendering performance (Thanks Louis Jolibois!)
+      * removed simulate() method.  added new paramter to fire() which enables you to control whether or not the event bubbles
    * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
+      * the script no longer fails if you fire a custom event that has not yet been attached.
    * Pending
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
       * mobile drag and drop still flickers sometimes
-      * deprecate simulate() method.  All events should now bubble except attr change events 
       * drag events should bubble
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
