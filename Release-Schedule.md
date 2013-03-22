@@ -27,7 +27,6 @@
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
       * mobile drag and drop still flickers sometimes
-      * drag events should bubble
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
 ## 4.4.1 Mid Apr 2013
