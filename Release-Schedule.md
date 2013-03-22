@@ -18,6 +18,7 @@
    * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
       * firing event which has no binding no longer throws an exception 
+      * beforeEvent event names are now correctly constructed
    * Pending
       * dragend fired before click https://github.com/ericdrowell/KineticJS/issues/274#issuecomment-14029926
       * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
