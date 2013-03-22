@@ -1,4 +1,4 @@
-## 4.4.0 Mid Mar 2013
+## 4.4.0 Late Mar 2013
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Label plugin which can be used to create text with backgrounds, simple tooltips, or pointer tooltips.
@@ -29,7 +29,7 @@
       * mobile drag and drop still flickers sometimes
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
-## 4.4.1 Mid Apr 2013
+## 4.4.1 Late Apr 2013
    * Pending
       * create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
       * new Glow filter
@@ -64,7 +64,7 @@
       * investigate Sprite image hit region using an image source with transparent pixels
       * text vertical align (have to get this in because a lot of people need it)
 
-## 4.4.2 Sometime in May 2013
+## 4.4.2 Sometime in June 2013
    * Pending
       * Animation constructor should also allow an array of layers in case multiple layers need to be updated
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
