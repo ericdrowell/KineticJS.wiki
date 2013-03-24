@@ -16,6 +16,7 @@
       * TextPath fontSize is now in pixels like Text
       * Improved Text rendering performance (Thanks Louis Jolibois!)
       * removed simulate() method.  added new paramter to fire() which enables you to control whether or not the event bubbles
+      * setUserPosition() and getUserPosition() changed to setPointerPosition() and getPointerPosition()
    * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
       * firing event which has no binding no longer throws an exception 
