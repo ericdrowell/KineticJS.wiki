@@ -17,9 +17,11 @@
       * Improved Text rendering performance (Thanks Louis Jolibois!)
       * removed simulate() method.  added new paramter to fire() which enables you to control whether or not the event bubbles
       * setUserPosition() and getUserPosition() changed to setPointerPosition() and getPointerPosition()
-   * Bug fixes
+      * dynamic drag and drop layer functionality has been removed.  The performance benefit (very small) did not outweight the complexity that was being introduced into the code base to support it.  Too many edge cases.  High performance drag and drop can still be achieved by intelligently structuring your layers. 
+  * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
       * firing event which has no binding no longer throws an exception 
+      * drag and drop on mobile no longer flickers (dynamic drag layer was removed)
       * beforeEvent event names are now correctly constructed
       * id selectors now work correctly during dynamic layer drag and drop https://github.com/ericdrowell/KineticJS/issues/323
       * drag events now correctly bubble
@@ -27,7 +29,6 @@
       * transition callbacks are now executed after all sub-tweens have completed
    * Pending
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
-      * mobile drag and drop still flickers sometimes
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
 ## 4.4.1 Late Apr 2013
