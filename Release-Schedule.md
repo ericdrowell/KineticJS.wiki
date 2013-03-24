@@ -11,6 +11,7 @@
    * Enhancements
       * improved overall Node instantiation time by about 66%, which means that your KineticJS apps will start up much faster
       * improved transition performance
+      * when using event delegation, the target event property changed from "shape" to "node" for consistency because now any node type can fire events.  i.e. var shape = evt.node
       * now any node can use the draw() method, not just the stage and layers.  If draw() is used with groups and shapes, the layer is cleared, and just that node is drawn.
       * removed stage.reset() to avoid confusion.  If you'd like to start over with a new stage, just use stage.destroy() and then new Kinetic.Stage() again. 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
