@@ -27,8 +27,8 @@
       * drag events now correctly bubble
       * dragend events now fire after mouseup/touchend events
       * transition callbacks are now executed after all sub-tweens have completed
+      * mousedown on one shape, and mouseup on another shape, now correctly does not fire a click event on the second shape
    * Pending
-      * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
 
 ## 4.4.1 Late Apr 2013
