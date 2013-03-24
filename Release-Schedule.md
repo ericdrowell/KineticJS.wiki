@@ -6,6 +6,8 @@
       * new Text wrap attribute which can be set to none, word, or char (Thanks Louis Jolibois!)
       * new strokeScaleEnabled property which enables you to configure whether or not a stroke style scales as a shape scales, or as its ancestors scale  
       * new getAttr() method which enables you to get an attr by a dynamic key, rather then using the static getter method.  i.e. getX() vs. getAttr('x');
+      * new getNodeType() method which returns the node type, such as "Stage", "Layer", "Group", or "Shape".
+      * new getShapeType() method which returns the shape type if the node is a shape, such as "Rect", "Circle", "Text", etc.
    * Enhancements
       * improved overall Node instantiation time by about 66%, which means that your KineticJS apps will start up much faster
       * improved transition performance
