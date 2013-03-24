@@ -109,7 +109,6 @@
       * add() should work like moveTo() if the node has already been added to stage
       * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
       * investigate TextPath extending Text
-      * change evt.shape to evt.targetShape
       * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
       * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag.  perhaps just call shape.fire('dragStart');												
       * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
