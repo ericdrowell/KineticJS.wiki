@@ -26,7 +26,6 @@
       * dragend events now fire after mouseup/touchend events
       * transition callbacks are now executed after all sub-tweens have completed
    * Pending
-      * https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
       * mobile drag and drop still flickers sometimes
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
