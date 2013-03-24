@@ -23,7 +23,7 @@
       * firing event which has no binding no longer throws an exception 
       * drag and drop on mobile no longer flickers (dynamic drag layer was removed)
       * beforeEvent event names are now correctly constructed
-      * id selectors now work correctly during dynamic layer drag and drop https://github.com/ericdrowell/KineticJS/issues/323
+      * id selectors now work correctly during drag and drop
       * drag events now correctly bubble
       * dragend events now fire after mouseup/touchend events
       * transition callbacks are now executed after all sub-tweens have completed
