@@ -30,8 +30,7 @@
       * dragend events now fire after mouseup/touchend events
       * transition callbacks are now executed after all sub-tweens have completed
       * mousedown on one shape, and mouseup on another shape, now correctly does not fire a click event on the second shape
-   * Pending
-      * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
+      * removed beforeDraw and afterDraw methods.  you can now listen for draw events via .on('draw') or .on('beforeDraw').  Draw events now bubble.
 
 ## 4.4.1 Late Apr 2013
    * Pending
