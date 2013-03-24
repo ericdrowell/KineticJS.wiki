@@ -18,7 +18,7 @@
       * removed simulate() method.  added new paramter to fire() which enables you to control whether or not the event bubbles
       * setUserPosition() and getUserPosition() changed to setPointerPosition() and getPointerPosition()
       * dynamic drag and drop layer functionality has been removed.  The performance benefit (very small) did not outweight the complexity that was being introduced into the code base to support it.  Too many edge cases.  High performance drag and drop can still be achieved by intelligently structuring your layers. 
-  * Bug fixes
+   * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
       * firing event which has no binding no longer throws an exception 
       * drag and drop on mobile no longer flickers (dynamic drag layer was removed)
