@@ -24,8 +24,9 @@
       * id selectors now work correctly during dynamic layer drag and drop https://github.com/ericdrowell/KineticJS/issues/323
       * drag events now correctly bubble
       * dragend events now fire after mouseup/touchend events
+      * transition callbacks are now executed after all sub-tweens have completed
    * Pending
-      * transition callback is executed before all Tweens are finished https://github.com/ericdrowell/KineticJS/issues/261
+      * https://github.com/ericdrowell/KineticJS/issues/261
       * mousedown on one shape, and mouseup on another shape, fires click event https://github.com/ericdrowell/KineticJS/issues/104  
       * mobile drag and drop still flickers sometimes
       * remove beforeDraw and afterDraw method.  fire a draw event instead that bubbles and captures
