@@ -17,7 +17,7 @@
       * now any node can use the draw() method, not just the stage and layers.  If draw() is used with groups and shapes, the layer is cleared, and just that node is drawn.
       * removed stage.reset() to avoid confusion.  If you'd like to start over with a new stage, just use stage.destroy() and then new Kinetic.Stage() again. 
       * all canvas elements now have predefined padding, margin, border, and background style overrides.
-      * moved Path, TextPath, RegularPolygon, and Star shapes to the Plugins namespace.  i.e. Kinetic.Path -> Kinetic.Plugins.Path  
+      * Path, TextPath, RegularPolygon, and Star shapes are now classified as plugins.  They will still exist in the Kinetic namespace though.
       * TextPath fontSize is now in pixels like Text
       * Improved Text rendering performance (Thanks Louis Jolibois!)
       * removed simulate() method.  added new paramter to fire() which enables you to control whether or not the event bubbles
