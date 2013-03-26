@@ -1,6 +1,7 @@
 ## 4.4.1 Late Apr 2013
    * Pending
-      * create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
+      * getAngleDeg in Wedge needs to use RotationGetter
+      * investigate create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
       * new Glow filter
       * public extend() method
       * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
