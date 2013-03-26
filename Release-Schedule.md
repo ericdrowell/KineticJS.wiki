@@ -1,10 +1,6 @@
 ## 4.4.1 Late Apr 2013
    * Pending
       * getAngleDeg in Wedge needs to use RotationGetter
-      * investigate create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
-      * new Glow filter
-      * public extend() method
-      * animation second param should only take a layer, an array of layers, or nothing.  It should not accept the stage as a parameter.
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
@@ -13,10 +9,16 @@
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
-      * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
-      * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * moveTo() needs to reassign animation nodes
-      * JS error when dragging from one stage into another stage
+      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
+      * investigate custom fonts
+      * stage.hide() doesn't work.  already setup unit test
+      * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
+      * text vertical align (have to get this in because a lot of people need it)
+
+## 4.4.1 Late May 2013
+   * Pending
+      * public extend() method
       * improve documentation.  perhaps starting adding inline example code
       * new Arc and Ring shape
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
@@ -25,30 +27,26 @@
       * more chainable methods like on and off
       * destroy() needs to also remove event handlers, ids, names, etc.
       * off() with no param should remove all listeners
-      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
-      * investigate custom fonts
-      * stage.hide() doesn't work.  already setup unit test
-      * id hash value should be an array, not a single value. This has several benefits, and fixes dynamic drag layer issue with layer ids.
-      * text path drag and drop
-      * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * investigate Sprite image hit region using an image source with transparent pixels
-      * text vertical align (have to get this in because a lot of people need it)
+      * Animation constructor should also allow an array of layers in case multiple layers need to be updated
+      * shear transform, credit Daniel Kur
+      * investigate true collision detection.  Lots of people need this
+      * accelerated canvas support / CocoonJS https://github.com/ericdrowell/KineticJS/issues/225
 
 ## 4.4.2 Sometime in June 2013
    * Pending
-      * Animation constructor should also allow an array of layers in case multiple layers need to be updated
+      * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
+      * investigate create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
+      * new Glow filter
+      * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
+      * text path drag and drop
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * investigate optimizations for mobile, such as an option to not generate hit canvases
-      * shear transform, credit Daniel Kur
-      * investigate true collision detection.  Lots of people need this
-      * option to disable text wrap
-      * asyncDraw attr which enables developers to declare if all drawings should hook into the async drawing engine or not
       * Anchor plugin
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
       * include pixel ratio scale with transformation construction
-      * auto shape caching with autoCache attr
       * new SpriteSheet Plugin
       * enhance AMD support by wrapping entire Kinetic namespace in define()
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
@@ -59,33 +57,23 @@
 
 ## Eventually
    * Pending
+      * JS error when dragging from one stage into another stage
       * getChildren should have some filtering smarts https://github.com/ericdrowell/KineticJS/issues/313
       * events, and drag and drop no longer works when container element is scaled with CSS3
       * new once() method
-      * accelerated canvas support / CocoonJS https://github.com/ericdrowell/KineticJS/issues/225
-      * keep size in proportion attr, e.g. keepProportions
-      * create special setters for attrs containing type conversions like point, size, and rotation attrs
-      * Text vertical align
-      * investigate using the module pattern with cached methods to improve instantiation performance
       * event object continues to bubble past the canvas when cancelBubble = true
       * rect rounded corners can accept an array.  images should also be able to use rounded corners
       * mousewheel click and scroll support   
       * investigate adding stage management methods to the Kinetic namespace
       * add() should work like moveTo() if the node has already been added to stage
       * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
-      * investigate TextPath extending Text
       * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 
       * startDrag method to initiate drag and drop without mousing down first.  would also need stopDrag.  perhaps just call shape.fire('dragStart');												
       * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
-      * transitionTo rotationDeg doesn't work
-      * set clipping area to layer for drawing performance with Layer property clip
-      * transitionTo should convert data types (i.e. radius, scale, etc)
-      * use getBlah() instead of attrs.blah internally in the code.  someone requested it because they overwrote a getter method which isn't getting applied internally.
       * consider passing node to transition callback function, or be able to use this
       * enable simultaneous transitions.  For example, you might want to transition the position with a linear transition, and it's scale with an ease-in-out transition
-      * optimize json and don't add defaulted attrs to it
       * have a way to cancel events before they happen, like canceling dragmove or dragend
-      * .add(node1, node2, node3, node4)
+      * .add([node1, node2, node3, node4])
       * give ability to apply opacity to stroke and fill separately.
       * loop transitions
       * rewind transitions
@@ -94,4 +82,3 @@
       * true multi touch
       * full screen mode
       * touchHold event
-      * hook into transition animation object so that you can fire events after a certain period of time has passed
