@@ -67,8 +67,8 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 * dragstart
 * dragmove
 * dragend
+* draw
 * beforeDraw
-* afterDraw
 
 ## Guiding Principles
 
