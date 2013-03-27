@@ -1,5 +1,6 @@
 ## 4.4.1 Late Apr 2013
    * Pending
+      * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
       * getAngleDeg in Wedge needs to use RotationGetter
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
