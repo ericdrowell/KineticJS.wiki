@@ -1,4 +1,8 @@
-## 4.4.1 Late Apr 2013
+## 4.4.1 Early Apr 2013
+   * Pending
+      * Fix text wrapping
+
+## 4.4.2 Late Apr 2013
    * Pending
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
       * getAngleDeg in Wedge needs to use RotationGetter
@@ -17,7 +21,7 @@
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * text vertical align (have to get this in because a lot of people need it)
 
-## 4.4.1 Late May 2013
+## 4.4.3 Late May 2013
    * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
@@ -34,7 +38,7 @@
       * investigate true collision detection.  Lots of people need this
       * accelerated canvas support / CocoonJS https://github.com/ericdrowell/KineticJS/issues/225
 
-## 4.4.2 Sometime in June 2013
+## 4.4.4 Sometime in June 2013
    * Pending
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * investigate create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
