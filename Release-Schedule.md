@@ -2,6 +2,7 @@
    * Pending
       * Fix text wrapping
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
+      * script fails if you create a custom build without DD https://github.com/ericdrowell/KineticJS/issues/348
 
 ## 4.4.2 Late Apr 2013
    * Pending
