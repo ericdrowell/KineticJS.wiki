@@ -4,6 +4,7 @@
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
       * script fails if you create a custom build without DD https://github.com/ericdrowell/KineticJS/issues/348
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes
+      * improve setDraggable and draggable config property documentation.  be clear about the difference between stage and non stage drag and drop
 
 ## 4.4.2 Late Apr 2013
    * Pending
