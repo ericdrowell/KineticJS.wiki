@@ -8,6 +8,8 @@
 
 ## 4.4.2 Late Apr 2013
    * Pending
+      * Text gradients and patterns
+      * Anchor plugin
       * getAngleDeg in Wedge needs to use RotationGetter
       * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
@@ -51,7 +53,6 @@
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * investigate optimizations for mobile, such as an option to not generate hit canvases
-      * Anchor plugin
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
       * include pixel ratio scale with transformation construction
