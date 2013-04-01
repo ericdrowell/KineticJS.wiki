@@ -9,6 +9,7 @@
 
 ## 4.4.2 Late Apr 2013
    * Pending
+      * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * Text gradients and patterns
       * Anchor plugin
       * getAngleDeg in Wedge needs to use RotationGetter
