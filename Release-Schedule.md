@@ -5,7 +5,7 @@
    * Pending
       * Fix text wrapping.  Also make sure that padding is correctly being handled.
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
-      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes
+      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * improve setDraggable and draggable config property documentation.  be clear about the difference between stage and non stage drag and drop
       * drawHit doesn't appear to clear the hit graph layer.  Also re-update this tutorial: http://www.html5canvastutorials.com/kineticjs/html5-canvas-pixel-detection-with-kineticjs/ I'm temporarily using draw instead of drawHit.  and this one... http://www.html5canvastutorials.com/kineticjs/html5-canvas-listen-or-dont-listen-to-events-with-kineticjs/.  related git ticket: https://github.com/ericdrowell/KineticJS/issues/353#issuecomment-15673563
       * points default breaks things because arrays are modified by reference https://github.com/ericdrowell/KineticJS/issues/363
