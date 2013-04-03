@@ -12,6 +12,7 @@
 
 ## 4.4.2 Late Apr 2013
    * Pending
+      * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * make sure click and dblclick can work together http://www.html5canvastutorials.com/kineticjs/html5-canvas-path-mouseover/#comment-848392785
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * Text gradients and patterns
