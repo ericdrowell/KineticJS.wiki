@@ -24,6 +24,7 @@
       * setUserPosition() and getUserPosition() changed to setPointerPosition() and getPointerPosition()
       * dynamic drag and drop layer functionality has been removed.  The performance benefit (very small) did not outweight the complexity that was being introduced into the code base to support it.  Too many edge cases.  High performance drag and drop can still be achieved by intelligently structuring your layers. 
       * removed Collection apply() method to avoid confusion.  For now, just use each()
+      * removed beforeDraw and afterDraw methods.  you can now listen for draw events via .on('draw') or .on('beforeDraw').  Draw events now bubble.
    * Bug fixes
       * Fixed Text wrapping issues (Thanks Louis Jolibois!)
       * firing event which has no binding no longer throws an exception 
@@ -34,7 +35,6 @@
       * dragend events now fire after mouseup/touchend events
       * transition callbacks are now executed after all sub-tweens have completed
       * mousedown on one shape, and mouseup on another shape, now correctly does not fire a click event on the second shape
-      * removed beforeDraw and afterDraw methods.  you can now listen for draw events via .on('draw') or .on('beforeDraw').  Draw events now bubble.
 
 ## 4.3.3 Feb 12 2013
    * Bug fixes
