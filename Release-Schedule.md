@@ -5,9 +5,8 @@
       * Sprite shapes now correctly take the default index value of 0 if the index is not defined
       * custom builds that have not included the DragAndDrop module now work correctly
       * Stage clear() now works correctly (Thanks alexahn!)
-      * Fixed text wrapping (Thanks Louis Jolibois!)
+      * Last word of multi line text now correctly wraps, and text wrapping now correctly takes into account padding (Thanks Louis Jolibois!)
    * Pending
-      * Fix text wrapping.  Also make sure that padding is correctly being handled.
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * improve setDraggable and draggable config property documentation.  be clear about the difference between stage and non stage drag and drop
