@@ -1,8 +1,12 @@
 ## 4.4.1 Early Apr 2013
+   * New Features
+      * new Mask filter (Thanks nicomlas!)
    * Bug Fixes
       * Sprite shapes now correctly take the default index value of 0 if the index is not defined
       * custom builds that have not included the DragAndDrop module now work correctly
       * Stage clear() now works correctly (Thanks alexahn!)
+      * Fixed text wrapping (Thanks Louis Jolibois!)
+   
    * Pending
       * Fix text wrapping.  Also make sure that padding is correctly being handled.
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
