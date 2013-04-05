@@ -11,6 +11,7 @@
    * Pending
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
+      * document the Label methods
 
 ## 4.4.2 Late Apr 2013
    * Pending
