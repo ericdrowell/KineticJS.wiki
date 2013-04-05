@@ -6,11 +6,11 @@
       * custom builds that have not included the DragAndDrop module now work correctly
       * Stage clear() now works correctly (Thanks alexahn!)
       * Last word of multi line text now correctly wraps, and text wrapping now correctly takes into account padding (Thanks Louis Jolibois!)
+      * Line, Spline, Blob, and Polygon points default now works correctly
    * Pending
       * mobile panning no longer works https://github.com/ericdrowell/KineticJS/issues/335 (need functional test for this!!!)
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * drawHit doesn't appear to clear the hit graph layer.  Also re-update this tutorial: http://www.html5canvastutorials.com/kineticjs/html5-canvas-pixel-detection-with-kineticjs/ I'm temporarily using draw instead of drawHit.  and this one... http://www.html5canvastutorials.com/kineticjs/html5-canvas-listen-or-dont-listen-to-events-with-kineticjs/.  related git ticket: https://github.com/ericdrowell/KineticJS/issues/353#issuecomment-15673563
-      * points default breaks things because arrays are modified by reference https://github.com/ericdrowell/KineticJS/issues/363
 
 ## 4.4.2 Late Apr 2013
    * Pending
