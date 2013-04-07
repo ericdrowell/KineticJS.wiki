@@ -15,6 +15,7 @@
 
 ## 4.4.2 Late Apr 2013
    * Pending
+      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
       * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
