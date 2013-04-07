@@ -1,16 +1,4 @@
-## 4.4.1 Early Apr 2013
-   * New Features
-      * new Mask filter (Thanks nicomlas!)
-   * Bug Fixes
-      * Sprite shapes now correctly take the default index value of 0 if the index is not defined
-      * custom builds that have not included the DragAndDrop module now work correctly
-      * Stage clear() now works correctly (Thanks alexahn!)
-      * Last word of multi line text now correctly wraps, and text wrapping now correctly takes into account padding (Thanks Louis Jolibois!)
-      * Line, Spline, Blob, and Polygon points default now works correctly
-      * hit graph is now redrawn correctly when calling drawHit()
-      * drag and drop logic now works correctly when both the stage and a shape are draggable
-
-## 4.4.2 Late Apr 2013
+## 4.4.2 Early May 2013
    * Pending
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
