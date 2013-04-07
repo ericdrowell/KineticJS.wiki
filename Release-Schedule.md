@@ -9,9 +9,6 @@
       * Line, Spline, Blob, and Polygon points default now works correctly
       * hit graph is now redrawn correctly when calling drawHit()
       * drag and drop logic now works correctly when both the stage and a shape are draggable
-   * Pending
-      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
-
 
 ## 4.4.2 Late Apr 2013
    * Pending
@@ -38,7 +35,7 @@
       * stage.hide() doesn't work.  already setup unit test
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * text vertical align (have to get this in because a lot of people need it)
-
+      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
 ## 4.4.3 Late May 2013
    * Pending
       * public extend() method
