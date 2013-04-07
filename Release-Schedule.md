@@ -8,7 +8,7 @@
       * Last word of multi line text now correctly wraps, and text wrapping now correctly takes into account padding (Thanks Louis Jolibois!)
       * Line, Spline, Blob, and Polygon points default now works correctly
       * hit graph is now redrawn correctly when calling drawHit()
-      * drag and drop logic now works correctly with both the stage and a shape are draggable
+      * drag and drop logic now works correctly when both the stage and a shape are draggable
    * Pending
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
 
