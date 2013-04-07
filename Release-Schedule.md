@@ -24,7 +24,8 @@
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * text vertical align (have to get this in because a lot of people need it)
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
-## 4.4.3 Late May 2013
+
+## 4.4.3 Early June 2013
    * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
@@ -41,7 +42,7 @@
       * investigate true collision detection.  Lots of people need this
       * accelerated canvas support / CocoonJS https://github.com/ericdrowell/KineticJS/issues/225
 
-## 4.4.4 Sometime in June 2013
+## 4.4.4 Sometime in July 2013
    * Pending
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * investigate create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
