@@ -1,4 +1,16 @@
-## 4.4.0 Mar 26 2013 (Current)
+## 4.4.1 Apr 7 2013 (Current)
+   * New Features
+      * new Mask filter (Thanks nicomlas!)
+   * Bug Fixes
+      * Sprite shapes now correctly take the default index value of 0 if the index is not defined
+      * custom builds that have not included the DragAndDrop module now work correctly
+      * Stage clear() now works correctly (Thanks alexahn!)
+      * Last word of multi line text now correctly wraps, and text wrapping now correctly takes into account padding (Thanks Louis Jolibois!)
+      * Line, Spline, Blob, and Polygon points default now works correctly
+      * hit graph is now redrawn correctly when calling drawHit()
+      * drag and drop logic now works correctly when both the stage and a shape are draggable
+
+## 4.4.0 Mar 26 2013
    * New features
       * container clipping regions which can be applied to layers and groups.  Everything drawn on a container with a clipping region fits inside the region.  Clipping regions can also be transformed since they are tied to the container transform
       * new Label plugin which can be used to create text with backgrounds, simple tooltips, or pointer tooltips.
