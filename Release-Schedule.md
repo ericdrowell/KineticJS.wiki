@@ -6,6 +6,7 @@
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * Anchor plugin
+      * new SpriteSheet Plugin
       * getAngleDeg in Wedge needs to use RotationGetter
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
@@ -16,6 +17,8 @@
       * stage.hide() doesn't work.  already setup unit test
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * nodejs support
+      * new Glow filter
+
 
 ## 4.4.3 Early June 2013
    * Pending
@@ -54,7 +57,7 @@
       * investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * investigate create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
-      * new Glow filter
+      
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * text path drag and drop
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
@@ -63,7 +66,6 @@
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
       * include pixel ratio scale with transformation construction
-      * new SpriteSheet Plugin
       * enhance AMD support by wrapping entire Kinetic namespace in define()
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
       * remove all cases of kineticjs specific listeners if possible.  otherwise I need to tweak the off() method such that kineticjs specific listeners aren't removed
