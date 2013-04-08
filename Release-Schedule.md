@@ -1,26 +1,28 @@
-## 4.4.2 Early May 2013
+## 4.4.2 Mid Apr 2013
    * Bug Fixes
       * added support for iOS 5.1 by removing Function.prototype.bind() dependency
       * Destroying a node during drag and drop now works correctly
    * Pending
+      * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
-      * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
-      * Anchor plugin
-      * new SpriteSheet Plugin
       * getAngleDeg in Wedge needs to use RotationGetter
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
+
+## 4.4.3 Mid May 2013
+   * Pending
+      * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
+      * Anchor plugin
+      * new SpriteSheet Plugin
       * filters should be able to take in a single, multiple values, or a config object
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * investigate custom fonts
-      * stage.hide() doesn't work.  already setup unit test
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * nodejs support
       * new Glow filter
 
-
-## 4.4.3 Early June 2013
+## 4.4.4 Mid June 2013
    * Pending
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
@@ -35,7 +37,7 @@
       * text vertical align (have to get this in because a lot of people need it)
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
 
-## 4.4.4 Sometime in July 2013
+## 4.4.5 Sometime in July 2013
    * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
