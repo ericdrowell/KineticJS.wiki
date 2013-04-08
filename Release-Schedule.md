@@ -1,34 +1,37 @@
 ## 4.4.2 Early May 2013
    * Bug Fixes
       * added support for iOS 5.1 by removing Function.prototype.bind() dependency
+      * Destroying a node during drag and drop now works correctly
    * Pending
-      * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
-      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
-      * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
-      * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
-      * make sure click and dblclick can work together http://www.html5canvastutorials.com/kineticjs/html5-canvas-path-mouseover/#comment-848392785
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
-      * Text gradients and patterns
       * Anchor plugin
       * getAngleDeg in Wedge needs to use RotationGetter
-      * JS error when destroying node while/after drag and drop https://github.com/ericdrowell/KineticJS/issues/296
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
       * filters should be able to take in a single, multiple values, or a config object
-      * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
-      * toImage() returns full screen image on mobile devices (problem with pixel ratio)
-      * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
-      * moveTo() needs to reassign animation nodes
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * investigate custom fonts
       * stage.hide() doesn't work.  already setup unit test
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
+      * nodejs support
+
+## 4.4.3 Early June 2013
+      * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
+      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
+      * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
+      * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
+      * make sure click and dblclick can work together http://www.html5canvastutorials.com/kineticjs/html5-canvas-path-mouseover/#comment-848392785 
+      * Text gradients and patterns
+      * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
+      * toImage() returns full screen image on mobile devices (problem with pixel ratio)
+      * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
+      * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
 
-## 4.4.3 Early June 2013
+## 4.4.4 Sometime in July 2013
    * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
@@ -45,7 +48,7 @@
       * investigate true collision detection.  Lots of people need this
       * accelerated canvas support / CocoonJS https://github.com/ericdrowell/KineticJS/issues/225
 
-## 4.4.4 Sometime in July 2013
+## Eventually
    * Pending
       * investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
@@ -65,10 +68,6 @@
       * remove all cases of kineticjs specific listeners if possible.  otherwise I need to tweak the off() method such that kineticjs specific listeners aren't removed
       * investigate pixel ratio performance
       * color transitions
-      * nodejs support
-
-## Eventually
-   * Pending
       * JS error when dragging from one stage into another stage
       * getChildren should have some filtering smarts https://github.com/ericdrowell/KineticJS/issues/313
       * events, and drag and drop no longer works when container element is scaled with CSS3
