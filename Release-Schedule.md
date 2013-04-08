@@ -21,9 +21,6 @@
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * nodejs support
       * new Glow filter
-
-## 4.4.4 Mid June 2013
-   * Pending
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
@@ -37,7 +34,7 @@
       * text vertical align (have to get this in because a lot of people need it)
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
 
-## 4.4.5 Sometime in July 2013
+## 4.4.4 Mid June 2013
    * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
