@@ -1,6 +1,6 @@
 ## 4.4.2 Early May 2013
    * Bug Fixes
-      * added support for iOS 5.1 (removed Function.prototype.bind() dependency)
+      * added support for iOS 5.1 by removing Function.prototype.bind() dependency
    * Pending
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
