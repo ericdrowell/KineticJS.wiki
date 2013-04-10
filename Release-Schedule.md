@@ -2,7 +2,10 @@
    * Bug Fixes
       * added support for iOS 5.1 by removing Function.prototype.bind() dependency
       * Destroying a node during drag and drop now works correctly
+   * Performance Gains
+      * improved node instantiation performance by improving the color key generation algorithm
    * Pending
+      * greatly improved the intersects() method performance
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * getAngleDeg in Wedge needs to use RotationGetter
