@@ -14,6 +14,7 @@
 
 ## 4.4.3 Mid May 2013
    * Pending
+      * create new type of draw method that auto hooks into an animation engine for the purpose of queuing draw events.  something like layer.drawBatch()
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * Anchor plugin
       * new SpriteSheet Plugin
