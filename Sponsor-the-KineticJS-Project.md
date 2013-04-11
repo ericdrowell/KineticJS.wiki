@@ -2,7 +2,7 @@ Is your company interested in partnering with an open source project that's push
 
 For $300 per month, you'll get:
 
-* Your company logo and link above the fold on the KineticJS home page (100,000+ unique page views per month)
+* Your company logo and link above the fold on the KineticJS home page (135,000+ unique page views per month)
 * Your company name and link on the footer of every www.html5canvastutorials.com page (750,000+ unique page views per month)
 * Your company logo and info at the beginning of KineticJS presentations (when applicable)
 * Mentions on Twitter
