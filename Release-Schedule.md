@@ -5,7 +5,6 @@
    * Performance Gains
       * improved node instantiation performance by improving the color key generation algorithm
    * Pending
-      * greatly improved the intersects() method performance
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * getAngleDeg in Wedge needs to use RotationGetter
