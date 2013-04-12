@@ -11,6 +11,7 @@
 
 ## 4.4.3 Mid May 2013
    * Pending
+      * investigate animation engine performance
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * getAngleDeg in Wedge needs to use RotationGetter
