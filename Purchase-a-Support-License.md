@@ -1,13 +1,13 @@
 Is your company looking to get the most out of KineticJS?  Do you have priority bug fixes or enhancements that need to be addressed as soon as possible? Purchasing a support license is a great way to get help directly from the source, while also ensuring that your enhancement request and bug reports are addressed before everyone else. 
 
-## Basic Support
+## Basic Support $$
 
 For $500 per developer per month, you'll be able to:
 
 * email me directly with questions and get a response within 48 hours (straight forward questions will usually be answered within 24 hours)
 * file priority enhancement requests and bug fixes that will usually make it to the following release (1-2 weeks)
 
-### Terms and Conditions
+### Terms and Conditions $$$$
 * All queries will be made via email to the address that I provide.  Due to an incredibly busy schedule, I'm not available for phone calls.
 * Full payment must be received before services are rendered.  The license expires one month after payment is received.
 * If I do not reply within three days, I'll return the full fee for that month.
