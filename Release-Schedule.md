@@ -2,18 +2,19 @@
    * Bug Fixes
       * added support for iOS 5.1 by removing Function.prototype.bind() dependency
       * Destroying a node during drag and drop now works correctly
+   * New features
+      * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
    * Performance Gains
       * improved node instantiation performance by improving the color key generation algorithm
-   * Enhancements layers now have access to the getIntersections() method
+   * Enhancements 
+      * layers now have access to the getIntersections() method
+
+## 4.4.3 Mid May 2013
    * Pending
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * getAngleDeg in Wedge needs to use RotationGetter
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
-      * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
-
-## 4.4.3 Mid May 2013
-   * Pending
       * create new type of draw method that auto hooks into an animation engine for the purpose of queuing draw events.  something like layer.drawBatch()
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * Anchor plugin
