@@ -4,6 +4,7 @@
       * Destroying a node during drag and drop now works correctly
    * Performance Gains
       * improved node instantiation performance by improving the color key generation algorithm
+   * Enhancements layers now have access to the getIntersections() method
    * Pending
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
