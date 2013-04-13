@@ -7,8 +7,6 @@
       * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
    * Performance Gains
       * improved node instantiation performance by improving the color key generation algorithm
-   * Enhancements 
-      * layers now have access to the getIntersections() method
 
 ## 4.4.3 Mid May 2013
    * Pending
