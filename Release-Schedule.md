@@ -1,4 +1,6 @@
 ## 4.4.3 Mid May 2013
+   * Enhancements
+      * transition callback is now executed within the context of the node, meaning that you can access the node that is being transitioned with the "this" keyword
    * Pending
       * problem with pixel ratio https://github.com/ericdrowell/KineticJS/pull/303#issuecomment-16329565
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
