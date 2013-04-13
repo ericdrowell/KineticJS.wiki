@@ -1,13 +1,3 @@
-## 4.4.2 Mid Apr 2013
-   * Bug Fixes
-      * added support for iOS 5.1 by removing Function.prototype.bind() dependency
-      * Destroying a node during drag and drop now works correctly
-      * Shape color key is now unregistered on destroy(), not remove()
-   * New features
-      * layer context property, can be 2d, webgl, etc. https://github.com/ericdrowell/KineticJS/pull/282
-   * Performance Gains
-      * improved node instantiation performance by improving the color key generation algorithm
-
 ## 4.4.3 Mid May 2013
    * Pending
       * investigate animation engine performance
