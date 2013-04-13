@@ -2,6 +2,9 @@
    * Pending
       * problem with pixel ratio https://github.com/ericdrowell/KineticJS/pull/303#issuecomment-16329565
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
+      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
+      * include pixel ratio scale with transformation construction
+      * investigate pixel ratio performance
       * investigate animation engine performance
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
@@ -31,7 +34,6 @@
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
-      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
 
 ## 4.4.5 Sometime in July
    * Pending
@@ -63,11 +65,9 @@
       * investigate optimizations for mobile, such as an option to not generate hit canvases
       * create memory test page and make sure that node removal reduces memory footprint
       * decouple drag and drop logic from Stage
-      * include pixel ratio scale with transformation construction
       * enhance AMD support by wrapping entire Kinetic namespace in define()
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
       * remove all cases of kineticjs specific listeners if possible.  otherwise I need to tweak the off() method such that kineticjs specific listeners aren't removed
-      * investigate pixel ratio performance
       * color transitions
       * JS error when dragging from one stage into another stage
       * getChildren should have some filtering smarts https://github.com/ericdrowell/KineticJS/issues/313
