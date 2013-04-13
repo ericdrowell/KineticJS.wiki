@@ -1,5 +1,7 @@
 ## 4.4.3 Mid May 2013
    * Pending
+      * problem with pixel ratio https://github.com/ericdrowell/KineticJS/pull/303#issuecomment-16329565
+      * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * investigate animation engine performance
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
@@ -26,7 +28,6 @@
       * make sure click and dblclick can work together http://www.html5canvastutorials.com/kineticjs/html5-canvas-path-mouseover/#comment-848392785 
       * Text gradients and patterns
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
-      * toImage() returns full screen image on mobile devices (problem with pixel ratio)
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
