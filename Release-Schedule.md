@@ -1,8 +1,9 @@
 ## 4.4.3 Apr 14 2013
    * Enhancements
       * transition callback is now executed within the context of the node, meaning that you can access the node that is being transitioned with the "this" keyword
-   * Pending
+   * Bug fixes
       * createImageHitRegion now works correctly again
+   * Pending 
       * toDataURL now works correctly on mobile devices when not specifying a width and height
 
 ## 4.4.4 Mid May 2013
