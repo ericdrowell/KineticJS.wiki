@@ -1,10 +1,3 @@
-## 4.4.3 Apr 14 2013
-   * Enhancements
-      * transition callback is now executed within the context of the node, meaning that you can access the node that is being transitioned with the "this" keyword
-   * Bug fixes
-      * createImageHitRegion() now works correctly again
-      * toDataURL() and toImage() now works correctly on devices when the pixel ratio != 1
-
 ## 4.4.4 Mid May 2013
    * Pending
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
