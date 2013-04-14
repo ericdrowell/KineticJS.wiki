@@ -1,6 +1,11 @@
-## 4.4.3 Mid May 2013
+## 4.4.3 Apr 14 2013
    * Enhancements
       * transition callback is now executed within the context of the node, meaning that you can access the node that is being transitioned with the "this" keyword
+   * Pending
+      * createImageHitRegion now works correctly again
+      * toDataURL now works correctly on mobile devices when not specifying a width and height
+
+## 4.4.4 Mid May 2013
    * Pending
       * problem with pixel ratio https://github.com/ericdrowell/KineticJS/pull/303#issuecomment-16329565
       * toImage() returns full screen image on mobile devices (problem with pixel ratio)
@@ -26,7 +31,7 @@
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
 
-## 4.4.4 Mid June 2013
+## 4.4.5 Mid June 2013
    * Pending
       * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
       * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
@@ -37,7 +42,7 @@
       * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
 
-## 4.4.5 Sometime in July
+## 4.4.6 Sometime in July
    * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
