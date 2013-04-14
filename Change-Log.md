@@ -1,4 +1,11 @@
-## 4.4.2 Apr 13 2013 (Current)
+## 4.4.3 Apr 14 2013 (Current)
+   * Enhancements
+      * transition callback is now executed within the context of the node, meaning that you can access the node that is being transitioned with the "this" keyword
+   * Bug fixes
+      * createImageHitRegion() now works correctly again
+      * toDataURL() and toImage() now works correctly on devices when the pixel ratio != 1
+
+## 4.4.2 Apr 13 2013
    * Bug Fixes
       * added support for iOS 5.1 by removing Function.prototype.bind() dependency
       * Destroying a node during drag and drop now works correctly
