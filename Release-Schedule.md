@@ -1,5 +1,6 @@
 ## 4.4.4 Mid May 2013
    * Pending
+      * reinvestigate draw performance.  How can we make it even faster?
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * investigate pixel ratio performance
       * investigate animation engine performance
