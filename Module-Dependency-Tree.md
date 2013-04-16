@@ -5,11 +5,9 @@
                                  + <-- Transition <---+                  + <-- Group
 
 
-     Canvas <--+ <-- GenericCanvas
-               |
-               + <-- Canvas2D <-- + <-- SceneCanvas
-                                  |
-                                  + <-- HitCanvas
+     Canvas <-- + <-- Canvas2D <-- + <-- SceneCanvas
+                                   |
+                                   + <-- HitCanvas
 
 
 
