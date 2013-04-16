@@ -2,7 +2,7 @@
    * Pending
       * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
       * need a destroyAll()
-      * create setScaleX, setOffsetX, for all properties with an x and y.
+      * create setScaleX, setOffsetX, for all properties with an x and y.  setScale() would call setScaleX and setScaleY
       * add Text wrap getter, setter, and documentation
       * reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
