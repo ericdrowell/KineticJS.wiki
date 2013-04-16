@@ -1,5 +1,7 @@
 ## 4.4.4 Mid May 2013
    * Pending
+      * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
+      * need a destroyAll()
       * create setScaleX, setOffsetX, for all properties with an x and y.
       * add Text wrap getter, setter, and documentation
       * reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
