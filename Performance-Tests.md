@@ -3,4 +3,4 @@
 * [KineticJS, Native, Paper.js, EaselJS, Fabric.js Initialization](http://jsperf.com/canvas-lib-init)
 
 ##Experiments
-* [Experimental render](http://jsperf.com/kineticjs-experimental-render)
+* [Render without transformations](http://jsperf.com/kineticjs-experimental-render)
