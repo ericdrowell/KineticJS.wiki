@@ -25,6 +25,7 @@
       * new Glow filter
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
+      * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
 
 ## 4.4.5 Mid June 2013
    * Pending
