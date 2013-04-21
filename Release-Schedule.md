@@ -1,5 +1,6 @@
 ## 4.4.4 Mid May 2013
    * Pending
+      * getChildren() should return a KineticJS collection so you can use each().  e.g. animation stress test lab
       * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
       * need a destroyAll()
       * create setScaleX, setOffsetX, for all properties with an x and y.  setScale() would call setScaleX and setScaleY
