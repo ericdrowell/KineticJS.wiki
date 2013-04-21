@@ -13,7 +13,7 @@
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * getAngleDeg in Wedge needs to use RotationGetter
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
-      * create new type of draw method that auto hooks into an animation engine for the purpose of queuing draw events.  something like layer.drawBatch()
+      * create new type of draw method that auto hooks into an animation engine for the purpose of queuing draw events.  something like layer.batchDraw()
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * Anchor plugin
       * new SpriteSheet Plugin
@@ -22,14 +22,14 @@
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
       * investigate custom fonts
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
-      * nodejs support
-      * new Glow filter
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
 
 ## 4.4.5 Mid June 2013
    * Pending
+      * nodejs support
+      * new Glow filter
       * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
       * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
       * make sure click and dblclick can work together http://www.html5canvastutorials.com/kineticjs/html5-canvas-path-mouseover/#comment-848392785 
