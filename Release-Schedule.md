@@ -1,5 +1,6 @@
 ## 4.4.4 Mid May 2013
    * Enhancements 
+      * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * Increased rendering performance by about 17% by adding matrix transform caching
    * Pending
       * rect rounded corners can accept an array.  images should also be able to use rounded corners
