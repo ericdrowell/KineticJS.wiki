@@ -1,4 +1,6 @@
 ## 4.4.4 Mid May 2013
+   * Enhancements
+      * Increased rendering performance by about 17% by adding matrix transform caching
    * Pending
       * stage instantiation should clear container DOM
       * getChildren() should return a KineticJS collection so you can use each().  e.g. animation stress test lab
