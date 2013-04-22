@@ -1,7 +1,9 @@
 ## 4.4.4 Mid May 2013
-   * Enhancements
+   * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
    * Pending
+      * rect rounded corners can accept an array.  images should also be able to use rounded corners
+      * Label corner radius
       * toJSON and load doesn't work with Label.  Need a way to instantiate custom nodes.  Perhaps every class needs a className attribute. https://github.com/ericdrowell/KineticJS/issues/406
       * stage instantiation should clear container DOM
       * getChildren() should return a KineticJS collection so you can use each().  e.g. animation stress test lab
@@ -82,7 +84,6 @@
       * events, and drag and drop no longer works when container element is scaled with CSS3
       * new once() method
       * event object continues to bubble past the canvas when cancelBubble = true
-      * rect rounded corners can accept an array.  images should also be able to use rounded corners
       * mousewheel click and scroll support   
       * investigate adding stage management methods to the Kinetic namespace
       * add() should work like moveTo() if the node has already been added to stage
