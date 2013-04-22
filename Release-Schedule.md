@@ -2,7 +2,7 @@
    * Enhancements
       * Increased rendering performance by about 17% by adding matrix transform caching
    * Pending
-      * toJSON and load doesn't work with Label.  Need a way to instantiate custom nodes.  Perhaps every class needs a className attribute.
+      * toJSON and load doesn't work with Label.  Need a way to instantiate custom nodes.  Perhaps every class needs a className attribute. https://github.com/ericdrowell/KineticJS/issues/406
       * stage instantiation should clear container DOM
       * getChildren() should return a KineticJS collection so you can use each().  e.g. animation stress test lab
       * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
