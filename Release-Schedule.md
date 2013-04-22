@@ -19,8 +19,6 @@
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * create new type of draw method that auto hooks into an animation engine for the purpose of queuing draw events.  something like layer.batchDraw()
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
-      * Anchor plugin
-      * new SpriteSheet Plugin
       * filters should be able to take in a single, multiple values, or a config object
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
@@ -32,6 +30,8 @@
 
 ## 4.4.5 Mid June 2013
    * Pending
+      * Anchor plugin
+      * new SpriteSheet Plugin
       * nodejs support
       * new Glow filter
       * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
