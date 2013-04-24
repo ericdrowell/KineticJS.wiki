@@ -2,6 +2,7 @@
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
    * Pending
+      * label offsets don't work
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
