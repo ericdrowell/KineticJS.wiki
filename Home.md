@@ -47,7 +47,7 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 * Selector support e.g. _stage.get('#foo')_ and _layer.get('.bar');_
 * Desktop and mobile events
 * AMD support
-* Pixel ratio optimizations for sharp text and image rendering
+* Pixel ratio optimizations for sharp text and images
 * Custom hit regions
 
 ## Events
