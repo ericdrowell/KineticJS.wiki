@@ -32,7 +32,7 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 
 * Object Oriented API
 * Node nesting and event bubbling
-* High performance event detection via color mapping hash
+* High performance event detection via color map hashing
 * Layering support
 * Node caching to improve draw performance
 * Nodes can be converted into data URLs, image data, or image objects
