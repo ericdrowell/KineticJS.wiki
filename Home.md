@@ -48,6 +48,7 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 * Desktop and mobile events
 * AMD support
 * Pixel ratio optimizations for sharp text and image rendering
+* Custom hit regions
 
 ## Events
 * mousedown
