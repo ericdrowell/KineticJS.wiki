@@ -2,6 +2,8 @@
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
    * Pending
+      * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
+      * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
       * label offsets don't work
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
