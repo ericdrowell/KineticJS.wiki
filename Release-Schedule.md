@@ -1,6 +1,7 @@
 ## 4.4.4 Mid May 2013
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
+      * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
    * Pending
       * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
