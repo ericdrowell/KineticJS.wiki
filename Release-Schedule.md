@@ -10,18 +10,13 @@
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
-      * rect rounded corners can accept an array.  images should also be able to use rounded corners
-      * Label corner radius
       * toJSON and load doesn't work with Label.  Need a way to instantiate custom nodes.  Perhaps every class needs a className attribute. https://github.com/ericdrowell/KineticJS/issues/406
       * stage instantiation should clear container DOM
       * getChildren() should return a KineticJS collection so you can use each().  e.g. animation stress test lab
       * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
       * need a destroyAll()
       * add Text wrap getter, setter, and documentation
-      * reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
-      * investigate pixel ratio performance
-      * investigate animation engine performance
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * getAngleDeg in Wedge needs to use RotationGetter
@@ -30,15 +25,20 @@
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * filters should be able to take in a single, multiple values, or a config object
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
-      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
-      * investigate custom fonts
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
-      * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
-      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
 
 ## 4.4.5 Mid June 2013
    * Pending
+      * investigate custom fonts
+      * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
+      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
+      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
+      * investigate animation engine performance
+      * investigate pixel ratio performance
+      * reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
+      * rect rounded corners can accept an array.  images should also be able to use rounded corners
+      * Label corner radius
       * Anchor plugin
       * new SpriteSheet Plugin
       * nodejs support
