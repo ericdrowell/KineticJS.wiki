@@ -2,6 +2,7 @@
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
+      * You can now run multiple independent transitions on a single node
    * Pending
       * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
@@ -97,7 +98,6 @@
       * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 												
       * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
       * consider passing node to transition callback function, or be able to use this
-      * enable simultaneous transitions.  For example, you might want to transition the position with a linear transition, and it's scale with an ease-in-out transition
       * have a way to cancel events before they happen, like canceling dragmove or dragend
       * .add([node1, node2, node3, node4])
       * give ability to apply opacity to stroke and fill separately.
