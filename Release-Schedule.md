@@ -1,6 +1,8 @@
 ## 4.4.4 Mid May 2013
    * API changes
       * the transitionTo() method now only transitions properties which can be set to numeric values.  It no longer supports point object literals because it's no longer needed.  i.e., to transition a scale, you could use scale: 2, scaleX: 2, or scaleY: 2
+   * New features
+      * You can now transition colors, including fill, stroke, and shadowColor
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
@@ -87,7 +89,6 @@
       * enhance AMD support by wrapping entire Kinetic namespace in define()
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
       * remove all cases of kineticjs specific listeners if possible.  otherwise I need to tweak the off() method such that kineticjs specific listeners aren't removed
-      * color transitions
       * JS error when dragging from one stage into another stage
       * getChildren should have some filtering smarts https://github.com/ericdrowell/KineticJS/issues/313
       * events, and drag and drop no longer works when container element is scaled with CSS3
