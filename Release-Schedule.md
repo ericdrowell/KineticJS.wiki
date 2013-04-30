@@ -3,7 +3,6 @@
       * the transitionTo() method now only transitions properties which can be set to numeric values.  It no longer supports point object literals because it's no longer needed.  i.e., to transition a scale, you could use scale: 2, scaleX: 2, or scaleY: 2
    * New features
       * You can now transition colors, including fill, stroke, and shadowColor
-      * new setFillRGB(), setFillR(), setFillG(), setFillB(), getFillRGB(), getFillR(), getFillG(), and getFillB() methods.  Equivalent methods for stroke and shadowColor.
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
