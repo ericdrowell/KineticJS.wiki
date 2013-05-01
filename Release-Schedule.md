@@ -1,4 +1,4 @@
-## 4.4.4 Late May 2013
+## 4.5.0 Late May 2013
    * API changes
       * the transitionTo() method now only transitions properties which can be set to numeric values.  It no longer supports point object literals because it's no longer needed.  i.e., to transition a scale, you could use scale: 2, scaleX: 2, or scaleY: 2
       * Filters no longer require a callback.  They are now synchronous.  They also no longer require a config object literal.  Numeric values are now passed into the Filter functions directly.
@@ -33,7 +33,7 @@
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
 
-## 4.4.5 Late June 2013
+## 4.5.1 Late June 2013
    * Pending
       * investigate custom fonts
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
@@ -57,7 +57,7 @@
       * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
 
-## 4.4.6 Sometime in July
+## 4.5.2 Sometime in August
    * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
