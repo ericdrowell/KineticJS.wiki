@@ -10,6 +10,7 @@
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
       * You can now run multiple independent transitions on a single node
    * Pending
+      * new skew transform
       * point getter/setters don't need an object literal for the default.  just pass an integer, and pass it into the x and y components
       * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
