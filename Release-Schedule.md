@@ -3,6 +3,7 @@
       * the transitionTo() method now only transitions properties which can be set to numeric values.  It no longer supports point object literals because it's no longer needed.  i.e., to transition a scale, you could use scale: 2, scaleX: 2, or scaleY: 2
       * Filters no longer require a callback.  They are now synchronous.  They also no longer require a config object literal.  Numeric values are now passed into the Filter functions directly.
    * New features
+      * New Skew transform (thanks Daniel Kur and Dave Whipps!)
       * You can now manipulate individual color components of fill, stroke, and shadowColor, i.e. setFillRGB(), setFillR(), setFillG(), and setFillB(), along with corresponding getter methods.  This also makes it possible to transition colors, and individual color components
       * new image.clearFilter() method which clears the currently applied filter and returns the image back to its original state
    * Enhancements 
@@ -10,7 +11,6 @@
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
       * You can now run multiple independent transitions on a single node
    * Pending
-      * new skew transform
       * point getter/setters don't need an object literal for the default.  just pass an integer, and pass it into the x and y components
       * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
