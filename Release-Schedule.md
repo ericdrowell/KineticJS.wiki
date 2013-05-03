@@ -10,6 +10,8 @@
       * Increased rendering performance by about 17% by adding matrix transform caching
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
       * You can now run multiple independent transitions on a single node
+   * Bug Fixes
+      * point getters and setters, such as getScale(), and getOffset(), now return unique default attrs and aren't affected by other node defaults.
    * Pending
       * fill in missing docs for getter setters
       * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
