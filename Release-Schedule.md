@@ -36,6 +36,7 @@
 
 ## 4.5.1 Late June 2013
    * Pending
+      * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * investigate custom fonts
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
