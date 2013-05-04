@@ -1,4 +1,4 @@
-## 4.5.0 Late May 2013
+## 4.5.0 Early May 2013
    * API changes
       * the transitionTo() method now only transitions properties which can be set to numeric values.  It no longer supports point object literals because it's no longer needed.  i.e., to transition a scale, you could use scale: 2, scaleX: 2, or scaleY: 2
       * Filters no longer require a callback.  They are now synchronous.  They also no longer require a config object literal.  Numeric values are now passed into the Filter functions directly.
@@ -15,6 +15,9 @@
    * Pending
       * fill in missing docs for getter setters
       * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
+
+## 4.5.1 Early June 2013
+   * Pending
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
       * label offsets don't work
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
@@ -36,14 +39,14 @@
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need to handle the case where user adds a node to multiple container.  perhaps run remove() automatically if it already has a parent.  https://github.com/ericdrowell/KineticJS/issues/426
-
-## 4.5.1 Late June 2013
-   * Pending
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * investigate custom fonts
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
+
+## 4.5.2 Sometime in August
+   * Pending
       * investigate animation engine performance
       * investigate pixel ratio performance
       * reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
@@ -61,9 +64,6 @@
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
-
-## 4.5.2 Sometime in August
-   * Pending
       * public extend() method
       * improve documentation.  perhaps starting adding inline example code
       * new Arc and Ring shape
