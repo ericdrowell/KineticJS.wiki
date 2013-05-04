@@ -1,7 +1,8 @@
 ## 4.5.0 Early May 2013
    * API changes
       * the transitionTo() method now only transitions properties which can be set to numeric values.  It no longer supports point object literals because it's no longer needed.  i.e., to transition a scale, you could use scale: 2, scaleX: 2, or scaleY: 2
-      * Filters no longer require a callback.  They are now synchronous.  They also no longer require a config object literal.  Numeric values are now passed into the Filter functions directly.
+      * Filters no longer require a callback.  They are now synchronous.  
+      * Filters now access parameters via getters, such as getFilterBrightness().  This was done to enable filter transitions
    * New features
       * New Skew transform (thanks Daniel Kur and Dave Whipps!)
       * You can now manipulate individual color components of fill, stroke, and shadowColor, i.e. setFillRGB(), setFillR(), setFillG(), and setFillB(), along with corresponding getter methods.  This also makes it possible to transition colors, and individual color components
