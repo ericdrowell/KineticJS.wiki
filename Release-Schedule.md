@@ -1,12 +1,13 @@
 ## 4.5.0 Early May 2013
    * API changes
-      * the transitionTo() method now only transitions properties which can be set to numeric values.  It no longer supports point object literals because it's no longer needed.  i.e., to transition a scale, you could use scale: 2, scaleX: 2, or scaleY: 2
+      * The KineticJS Transition class has been deprecated in favor of the GreenSock Transitions (GSAP).  Please see the updated transition tutorials for the new API.  
       * Filters no longer require a callback.  They are now synchronous.  
       * Filters now access parameters via getters, such as getFilterBrightness().  This was done to enable filter transitions
    * New features
       * New Skew transform (thanks Daniel Kur and Dave Whipps!)
       * You can now manipulate individual color components of fill, stroke, and shadowColor, i.e. setFillRGB(), setFillR(), setFillG(), and setFillB(), along with corresponding getter methods.  This also makes it possible to transition colors, and individual color components
       * new image.clearFilter() method which clears the currently applied filter and returns the image back to its original state
+      * new batchDraw() method which batches redraws together.  Calling batchDraw() multiple times on the same node in between animation frames results in only one redraw per animation frame.
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
@@ -34,7 +35,6 @@
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
       * getAngleDeg in Wedge needs to use RotationGetter
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
-      * create new type of draw method that auto hooks into an animation engine for the purpose of queuing draw events.  something like layer.batchDraw()
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
