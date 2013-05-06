@@ -8,6 +8,7 @@
       * You can now manipulate individual color components of fill, stroke, and shadowColor, i.e. setFillRGB(), setFillR(), setFillG(), and setFillB(), along with corresponding getter methods.  This also makes it possible to transition colors, and individual color components
       * new image.clearFilter() method which clears the currently applied filter and returns the image back to its original state
       * new batchDraw() method which batches redraws together.  Calling batchDraw() multiple times on the same node in between animation frames results in only one redraw per animation frame.
+      * new stage getLayers() method which maps to getChildren()
    * Enhancements 
       * Increased rendering performance by about 17% by adding matrix transform caching
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
