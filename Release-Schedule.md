@@ -16,9 +16,6 @@
       * You can now run multiple independent transitions on a single node
    * Bug Fixes
       * point getters and setters, such as getScale(), and getOffset(), now return unique default attrs and aren't affected by other node defaults.
-   * Pending
-      * fill in missing docs for getter setters
-      * fix doc propertie https://github.com/ericdrowell/KineticJS/blob/master/src/plugins/Label.js#L107
 
 ## 4.5.1 Early June 2013
    * Pending
