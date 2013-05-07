@@ -22,6 +22,7 @@
 
 ## 4.5.1 Early June 2013
    * Pending
+      * need to handle the case where user adds a node to multiple container.  perhaps run remove() automatically if it already has a parent.  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
       * label offsets don't work
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
@@ -41,7 +42,6 @@
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
-      * need to handle the case where user adds a node to multiple container.  perhaps run remove() automatically if it already has a parent.  https://github.com/ericdrowell/KineticJS/issues/426
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * investigate custom fonts
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
