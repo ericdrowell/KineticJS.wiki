@@ -1,13 +1,14 @@
-     Node <--+ <-----------------+--------------------+ <-- Shape        + <-- Stage
-             |                   |                    |                  |                                                     
-             + <-- Animation <-- + <-- DragAndDrop <--+ <-- Container -- + <-- Layer   
-                                 |                    |                  |                       
-                                 + <-- Transition <---+                  + <-- Group
-
-
-     Canvas <--+ <-- Canvas2D <-- + <-- SceneCanvas
+     Node <-- + <-- Animation <-- DragAndDrop       
+              |                                                                                       
+              + <-- Container <-- + <-- Stage   
+              |                   |
+              + <-- Shape         + <-- Layer
                                   |
-                                  + <-- HitCanvas
+                                  + <-- Group                                                     
+                                                                     
+     Canvas <-- + <-- Canvas2D <-- + <-- SceneCanvas
+                                   |
+                                   + <-- HitCanvas
 
 
 
