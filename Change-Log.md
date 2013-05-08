@@ -1,4 +1,23 @@
-## 4.4.3 Apr 14 2013 (Current)
+## 4.5.0 May 8 2013 (Current)
+   * API changes
+      * The KineticJS Transition class has been deprecated in favor of the GreenSock Transitions (GSAP).  Please see the updated transition tutorials for the new API.  
+      * Filters no longer require a callback.  They are now synchronous.  
+      * Filters now access parameters via getters, such as getFilterBrightness().  This was done to enable filter transitions
+   * New features
+      * New Skew transform (thanks Daniel Kur and Dave Whipps!)
+      * You can now manipulate individual color components of fill, stroke, and shadowColor, i.e. setFillRGB(), setFillR(), setFillG(), and setFillB(), along with corresponding getter methods.  This also makes it possible to transition colors, and individual color components
+      * new image.clearFilter() method which clears the currently applied filter and returns the image back to its original state
+      * new batchDraw() method which batches redraws together.  Calling batchDraw() multiple times on the same node in between animation frames results in only one redraw per animation frame.
+      * new stage getLayers() method which maps to getChildren()
+   * Enhancements 
+      * Increased rendering performance by about 17% by adding matrix transform caching
+      * animations can now be tied to a single layer, or an array of layers
+      * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
+      * You can now run multiple independent transitions on a single node
+   * Bug Fixes
+      * point getters and setters, such as getScale(), and getOffset(), now return unique default attrs and aren't affected by other node defaults.
+
+## 4.4.3 Apr 14 2013
    * Enhancements
       * transition callback is now executed within the context of the node, meaning that you can access the node that is being transitioned with the "this" keyword
    * Bug fixes
