@@ -1,6 +1,6 @@
 ## 4.5.0 May 8 2013 (Current)
    * API changes
-      * The KineticJS Transition class has been deprecated in favor of the GreenSock Transitions (GSAP).  Please see the updated transition tutorials for the new API.  
+      * The KineticJS Transition class has been deprecated in favor of GreenSock Transitions (GSAP).  Please see the updated transition tutorials for the new API.  
       * Filters no longer require a callback.  They are now synchronous.  
       * Filters now access parameters via getters, such as getFilterBrightness().  This was done to enable filter transitions
    * New features
