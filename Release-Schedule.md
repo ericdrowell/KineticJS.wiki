@@ -1,5 +1,6 @@
 ## 4.5.1 Early June 2013
    * Pending
+      * RAF isn't supported in Safari 5.1
       * need to handle the case where user adds a node to multiple container.  perhaps run remove() automatically if it already has a parent.  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
       * label offsets don't work
