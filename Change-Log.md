@@ -9,8 +9,9 @@
       * new image.clearFilter() method which clears the currently applied filter and returns the image back to its original state
       * new batchDraw() method which batches redraws together.  Calling batchDraw() multiple times on the same node in between animation frames results in only one redraw per animation frame.
       * new stage getLayers() method which maps to getChildren()
-   * Enhancements 
+   * Performance Gains
       * Increased rendering performance by about 17% by adding matrix transform caching
+   * Enhancements 
       * animations can now be tied to a single layer, or an array of layers
       * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
       * You can now run multiple independent transitions on a single node
