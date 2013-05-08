@@ -1,22 +1,3 @@
-## 4.5.0 Early May 2013
-   * API changes
-      * The KineticJS Transition class has been deprecated in favor of the GreenSock Transitions (GSAP).  Please see the updated transition tutorials for the new API.  
-      * Filters no longer require a callback.  They are now synchronous.  
-      * Filters now access parameters via getters, such as getFilterBrightness().  This was done to enable filter transitions
-   * New features
-      * New Skew transform (thanks Daniel Kur and Dave Whipps!)
-      * You can now manipulate individual color components of fill, stroke, and shadowColor, i.e. setFillRGB(), setFillR(), setFillG(), and setFillB(), along with corresponding getter methods.  This also makes it possible to transition colors, and individual color components
-      * new image.clearFilter() method which clears the currently applied filter and returns the image back to its original state
-      * new batchDraw() method which batches redraws together.  Calling batchDraw() multiple times on the same node in between animation frames results in only one redraw per animation frame.
-      * new stage getLayers() method which maps to getChildren()
-   * Enhancements 
-      * Increased rendering performance by about 17% by adding matrix transform caching
-      * animations can now be tied to a single layer, or an array of layers
-      * All point attrs now have individual component getters and setters. i.e. in addition to setScale() and getScale(), you can now also use setScaleX(), setScaleY(), getScaleX(), and getScaleY()
-      * You can now run multiple independent transitions on a single node
-   * Bug Fixes
-      * point getters and setters, such as getScale(), and getOffset(), now return unique default attrs and aren't affected by other node defaults.
-
 ## 4.5.1 Early June 2013
    * Pending
       * need to handle the case where user adds a node to multiple container.  perhaps run remove() automatically if it already has a parent.  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
