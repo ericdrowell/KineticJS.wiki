@@ -1,6 +1,6 @@
 ## 4.5.1 Mid June 2013
    * Pending
-      * RAF isn't supported in Safari 5.1
+      * RAF isn't supported in Safari 5.1.  This should also resolve https://github.com/ericdrowell/KineticJS/issues/436#issuecomment-17673644
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
       * label offsets don't work
