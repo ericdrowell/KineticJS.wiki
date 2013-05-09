@@ -1,4 +1,4 @@
-## 4.5.1 Early June 2013
+## 4.5.1 Mid June 2013
    * Pending
       * RAF isn't supported in Safari 5.1
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
