@@ -1,7 +1,7 @@
 ## 4.5.1 Early June 2013
    * Pending
       * RAF isn't supported in Safari 5.1
-      * need to handle the case where user adds a node to multiple container.  perhaps run remove() automatically if it already has a parent.  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
+      * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
       * label offsets don't work
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
@@ -46,7 +46,6 @@
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
-      * public extend() method
       * improve documentation.  perhaps starting adding inline example code
       * new Arc and Ring shape
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
@@ -56,8 +55,6 @@
       * destroy() needs to also remove event handlers, ids, names, etc.
       * off() with no param should remove all listeners
       * investigate Sprite image hit region using an image source with transparent pixels
-      * Animation constructor should also allow an array of layers in case multiple layers need to be updated
-      * shear transform, credit Daniel Kur
       * investigate true collision detection.  Lots of people need this
       * accelerated canvas support / CocoonJS https://github.com/ericdrowell/KineticJS/issues/225
 
@@ -65,8 +62,6 @@
    * Pending
       * investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
-      * investigate create getter and setter hash.  Create mappers to generate getter and setter method names that map to the key/value pairs in the hash.  This should improve instantiation performance a little bit.
-      
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * text path drag and drop
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
@@ -83,19 +78,12 @@
       * new once() method
       * event object continues to bubble past the canvas when cancelBubble = true
       * mousewheel click and scroll support   
-      * investigate adding stage management methods to the Kinetic namespace
-      * add() should work like moveTo() if the node has already been added to stage
-      * Figure out a clean way to support groupings of nodes that can have other nodes in between them - may need to rethink z-index
-      * name property should accept multiple names delimited by a space.  e.g. name: 'foo bar test' 												
+      * investigate adding stage management methods to the Kinetic namespace											
       * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
-      * consider passing node to transition callback function, or be able to use this
       * have a way to cancel events before they happen, like canceling dragmove or dragend
       * .add([node1, node2, node3, node4])
       * give ability to apply opacity to stroke and fill separately.
-      * loop transitions
-      * rewind transitions
       * MSGesture and MSPointer events for IE10
-      * if you transition a node, and then move the node into another layer, the transition object node needs to be updated
       * true multi touch
       * full screen mode
       * touchHold event
