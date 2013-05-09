@@ -29,6 +29,7 @@
 
 ## 4.5.2 Sometime in August
    * Pending
+      * drag and drop + moveTo https://github.com/ericdrowell/KineticJS/issues/122
       * investigate animation engine performance
       * investigate pixel ratio performance
       * reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
