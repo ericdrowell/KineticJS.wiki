@@ -1,6 +1,8 @@
-## 4.5.1 Mid June 2013
+## 4.5.1 Apr 11 2013
    * Bug Fixes
       * Animations and Drag and drop now work correctly again in older versions of webkit that don't support requestAnimationFrame.  This primarily applies to users with Safari 5.1.x
+
+## 4.5.2 Mid June 2013
    * Pending
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
@@ -28,7 +30,7 @@
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
 
-## 4.5.2 Sometime in August
+## 4.5.3 Sometime in August
    * Pending
       * drag and drop + moveTo https://github.com/ericdrowell/KineticJS/issues/122
       * investigate animation engine performance
