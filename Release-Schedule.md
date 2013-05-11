@@ -1,6 +1,12 @@
 ## 4.5.1 Apr 11 2013
+   * API Changes
+      * new Tween class.  The old Transition class has been retired.
    * Bug Fixes
       * Animations and Drag and drop now work correctly again in older versions of webkit that don't support requestAnimationFrame.  This primarily applies to users with Safari 5.1.x
+   * New Features
+      * new Tween class
+   * Pending
+      * Animations don't start without layer https://github.com/ericdrowell/KineticJS/issues/442
 
 ## 4.5.2 Mid June 2013
    * Pending
