@@ -1,6 +1,6 @@
 ## 4.5.1 Apr 11 2013
    * API Changes
-      * new Tween class.  The old Transition class has been retired.  For advanced tweens, such as tweening things along curves, or constructing timelines, KineticJS officially recommends the GreenSock Animation Platform for those use cases.  It integrates seemlessly.
+      * new Tween class.  The old Transition class has been retired.  For advanced tweens, such as tweening things along curves, or constructing timelines, KineticJS recommends the GreenSock Animation Platform which integrates seemlessly.
    * Bug Fixes
       * Animations and Drag and drop now work correctly again in older versions of webkit that don't support requestAnimationFrame.  This primarily applies to users with Safari 5.1.x
       * Animations instantiated with no layer array now correctly executes the user defined function
