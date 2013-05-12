@@ -1,4 +1,4 @@
-## 4.5.1 Apr 11 2013 (Current)
+## 4.5.1 May 11 2013 (Current)
    * API Changes
       * new Tween class.  The old Transition class has been retired.  For advanced tweens, such as tweening things along curves, or constructing timelines, KineticJS recommends the GreenSock Animation Platform which integrates seemlessly.
    * Bug Fixes
