@@ -1,6 +1,7 @@
 ## 4.5.2 Mid June 2013
    * Pending
-      * setX is slow https://github.com/ericdrowell/KineticJS/issues/443
+      * need to handle attr changes better, it's very slow.  slows down total update+rendering time by about 25% //github.com/ericdrowell/KineticJS/issues/443
+      * cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
       * tween kill() method
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
