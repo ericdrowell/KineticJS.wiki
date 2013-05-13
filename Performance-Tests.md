@@ -1,3 +1,4 @@
+* [KineticJs v4.5.2-beta vs v4.5.2.1 (caching)](http://jsperf.com/kineticjs-cache-experiment-v4-5-2-beta)
 * [KineticJS vs EaselJS v2](http://jsperf.com/kineticjs-vs-easeljs-render-v2)
 * [KineticJS v4.5.2-beta vs EaselJS](http://jsperf.com/kineticjs-vs-easeljs-render)
 * [v4.5.1 vs v.4.5.2-beta Render](http://jsperf.com/kineticjs-4-5-1-vs-4-5-2-beta-render)
