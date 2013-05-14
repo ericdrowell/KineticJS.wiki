@@ -1,4 +1,8 @@
 ## 4.5.2 Mid June 2013
+   * Performance improvements
+      * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
+   * API changes
+      * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
    * Pending
       * need to handle attr changes better, it's very slow.  slows down total update+rendering time by about 25% //github.com/ericdrowell/KineticJS/issues/443
       * cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
