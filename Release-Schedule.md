@@ -32,6 +32,9 @@
 
 ## 4.5.3 Sometime in August
    * Pending
+      * getWidth() getHeight() for all shapes where possible
+      * auto shape caching?  requires a getWidth() and getHeight() to crop the image
+      * rather than use toImage(), I would rather have a synchronous cache(); method.  When a shape attr change occurs, we can bust the cache automatically.
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * investigate custom fonts
       * cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
