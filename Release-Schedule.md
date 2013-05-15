@@ -1,6 +1,8 @@
 ## 4.5.2 Mid June 2013
    * API changes
       * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
+   * New features
+      * new setAttr() method which can be used to set Kinetic attrs, or even custom attrs.  Custom attrs changes can also be subscribed to, just like Kinetic attrs.  i.e. shape.on('myAttrChange', ...);
    * Performance improvements
       * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
    * Pending
@@ -27,12 +29,11 @@
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
-      * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
-      * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
-
+     
 ## 4.5.3 Sometime in August
    * Pending
       * getWidth() getHeight() for all shapes where possible
+      * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * auto shape caching?  requires a getWidth() and getHeight() to crop the image
       * rather than use toImage(), I would rather have a synchronous cache(); method.  When a shape attr change occurs, we can bust the cache automatically.
       * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
