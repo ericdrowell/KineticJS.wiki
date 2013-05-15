@@ -6,7 +6,6 @@
    * Pending
       * stage transitions no longer work
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
-      * cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
       * tween kill() method
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
@@ -26,16 +25,16 @@
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
-      * transitionTo config object should hook into special data type setters.  e.g. should be able to transition points attr with an array
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
-      * investigate custom fonts
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
-      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
       * change setAttr to _setAttr.  new setAttr will call setter, which in turn uses _setAttr
 
 ## 4.5.3 Sometime in August
    * Pending
+      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
+      * investigate custom fonts
+      * cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
       * drag and drop + moveTo https://github.com/ericdrowell/KineticJS/issues/122
       * investigate animation engine performance
       * investigate pixel ratio performance
