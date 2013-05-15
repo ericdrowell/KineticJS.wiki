@@ -1,8 +1,8 @@
 ## 4.5.2 Mid June 2013
-   * Performance improvements
-      * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
    * API changes
       * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
+   * Performance improvements
+      * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
    * Pending
       * stage transitions no longer work
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
