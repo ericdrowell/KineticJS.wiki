@@ -23,7 +23,6 @@
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
-      * getAngleDeg in Wedge needs to use RotationGetter
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
