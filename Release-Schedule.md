@@ -6,6 +6,7 @@
    * Performance improvements
       * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
    * Pending
+      * all nodes should have a class name property, and getClassName() method
       * investigate Tween performance
       * drag and drop should not trigger click event https://github.com/ericdrowell/KineticJS/issues/357#issuecomment-18054290
       * stage transitions no longer work
