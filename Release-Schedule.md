@@ -6,6 +6,7 @@
    * Performance improvements
       * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
    * Pending
+      * drag and drop should not trigger click event
       * stage transitions no longer work
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * tween kill() method
