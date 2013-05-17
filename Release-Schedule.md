@@ -3,6 +3,8 @@
       * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
    * New features
       * new setAttr() method which can be used to set Kinetic attrs, or even custom attrs.  Custom attrs changes can also be subscribed to, just like Kinetic attrs.  i.e. shape.on('myAttrChange', ...);
+      * new getType() to get node type.  Will return Stage, Layer, Group, or Shape
+      * new getClassName() to get node class name.  Will return Stage, Layer, Group, and shape class names such as Rect, Circle, Text, etc.
    * Performance improvements
       * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
    * Pending
