@@ -9,8 +9,8 @@
                                   + <-- Group                                                     
                                                                      
      Canvas <-- + <-- SceneCanvas
-                 |
-                 + <-- HitCanvas
+                |
+                + <-- HitCanvas
 
 
 
