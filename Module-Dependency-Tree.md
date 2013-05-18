@@ -1,4 +1,6 @@
-     Node <-- + <-- Animation <-- DragAndDrop       
+                                  + <-- DragAndDrop    
+                                  |
+     Node <-- + <-- Animation <-- + <-- Tween
               |                                                                                       
               + <-- Container <-- + <-- Stage   
               |                   |
