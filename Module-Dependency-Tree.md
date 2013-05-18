@@ -6,9 +6,9 @@
                                   |
                                   + <-- Group                                                     
                                                                      
-     Canvas <-- + <-- Canvas2D <-- + <-- SceneCanvas
-                                   |
-                                   + <-- HitCanvas
+     Canvas <-- + <-- + <-- SceneCanvas
+                      |
+                      + <-- HitCanvas
 
 
 
