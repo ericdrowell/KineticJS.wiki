@@ -1,13 +1,16 @@
-## 4.5.2 Mid June 2013
+## 4.5.2 Late May 2013
    * API changes
       * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
       * changed getIntersections() method to getAllIntersections() to indicate that you may be getting more than you need.  This is a very slow method, and should only be used for special situations.  getIntersection() is a much better alternative
+      * LabelRect shape inside Label has changed to Tag.  i.e., the Label group is now made up of a Text shape and a Tag shape
    * New features
       * new setAttr() method which can be used to set Kinetic attrs, or even custom attrs.  Custom attrs changes can also be subscribed to, just like Kinetic attrs.  i.e. shape.on('myAttrChange', ...);
       * new getType() to get node type.  Will return Stage, Layer, Group, or Shape
       * new getClassName() to get node class name.  Will return Stage, Layer, Group, and shape class names such as Rect, Circle, Text, etc.
    * Performance improvements
       * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
+
+## 4.5.3 Mid June 2013
    * Pending
       * drag and drop should not trigger click event https://github.com/ericdrowell/KineticJS/issues/357#issuecomment-18054290
       * stage transitions no longer work
@@ -33,7 +36,7 @@
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
      
-## 4.5.3 Sometime in August
+## 4.5.4 Sometime in August
    * Pending
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
