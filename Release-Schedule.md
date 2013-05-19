@@ -17,7 +17,6 @@
 
 ## 4.5.3 Mid June 2013
    * Pending
-      * drag and drop should not trigger click event https://github.com/ericdrowell/KineticJS/issues/357#issuecomment-18054290
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * tween kill() method
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
