@@ -63,7 +63,6 @@
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * moveTo() needs to reassign animation nodes
       * text vertical align (have to get this in because a lot of people need it)
-      * improve documentation.  perhaps starting adding inline example code
       * new Arc and Ring shape
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
