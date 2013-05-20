@@ -13,10 +13,11 @@
       * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
    * Bug fixes
       * stage tweens now work correctly
+      * Label offsets now work correctly
+      * Label serialization and deserialization now work correctly
    * Pending
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
-      * toJSON and load doesn't work with Label.  Need a way to instantiate custom nodes.  Perhaps every class needs a className attribute. https://github.com/ericdrowell/KineticJS/issues/406
-      * label offsets don't work
+      * new children config property when configuring children properties
 
 ## 4.5.3 Mid June 2013
    * Pending
