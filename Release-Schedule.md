@@ -11,8 +11,9 @@
       * getChildren() and getLayers() now return a Kinetic.Collection
    * Performance improvements
       * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
+   * Bug fixes
+      * stage tweens now work correctly
    * Pending
-      * stage transitions no longer work
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
       * toJSON and load doesn't work with Label.  Need a way to instantiate custom nodes.  Perhaps every class needs a className attribute. https://github.com/ericdrowell/KineticJS/issues/406
       * label offsets don't work
@@ -24,11 +25,9 @@
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * tween kill() method
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
-      * use for var n=0, n++ in container clone https://github.com/ericdrowell/KineticJS/blob/master/src/Container.js#L164
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * stage instantiation should clear container DOM
-      * getChildren() should return a KineticJS collection so you can use each().  e.g. animation stress test lab
       * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
       * need a destroyAll()
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
