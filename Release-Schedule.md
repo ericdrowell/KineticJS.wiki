@@ -18,6 +18,7 @@
    * Pending
       * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
       * new children config property when configuring children properties
+      * Tween onFinish issue https://github.com/ericdrowell/KineticJS/issues/460
 
 ## 4.5.3 Mid June 2013
    * Pending
