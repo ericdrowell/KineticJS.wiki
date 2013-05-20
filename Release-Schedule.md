@@ -20,6 +20,7 @@
 
 ## 4.5.3 Mid June 2013
    * Pending
+      * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * clean up Path and TextPath code + docs
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
