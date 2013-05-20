@@ -39,6 +39,7 @@
      
 ## 4.5.4 Sometime in August
    * Pending
+      * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * auto shape caching?  requires a getWidth() and getHeight() to crop the image
