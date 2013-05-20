@@ -17,6 +17,7 @@
 
 ## 4.5.3 Mid June 2013
    * Pending
+      * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * clean up Path and TextPath code + docs
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * tween kill() method
@@ -39,7 +40,6 @@
      
 ## 4.5.4 Sometime in August
    * Pending
-      * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * auto shape caching?  requires a getWidth() and getHeight() to crop the image
