@@ -5,7 +5,6 @@
       * Label config API was rewritten.  You now need to instantiate individual Text and Tag shapes, and then add them to the Label group.  Please check the tutorials for examples.
       * LabelRect shape inside Label has changed to Tag.  i.e., the Label group is now made up of a Text shape and a Tag shape
    * New features
-      * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
       * add event is now fired when nodes are added.  event object with child property is passed.
       * new setAttr() method which can be used to set Kinetic attrs, or even custom attrs.  Custom attrs changes can also be subscribed to, just like Kinetic attrs.  i.e. shape.on('myAttrChange', ...);
       * new getType() to get node type.  Will return Stage, Layer, Group, or Shape
@@ -24,6 +23,7 @@
 
 ## 4.5.3 Mid June 2013
    * Pending
+      * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * clean up Path and TextPath code + docs
