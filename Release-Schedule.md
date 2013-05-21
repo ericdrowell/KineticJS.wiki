@@ -2,6 +2,7 @@
    * API changes
       * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
       * changed getIntersections() method to getAllIntersections() to indicate that you may be getting more than you need.  This is a very slow method, and should only be used for special situations.  getIntersection() is a much better alternative
+      * Label config API was rewritten.  You now need to instantiate individual Text and Tag shapes, and then add them to the Label group.  Please check the tutorials for examples.
       * LabelRect shape inside Label has changed to Tag.  i.e., the Label group is now made up of a Text shape and a Tag shape
    * New features
       * new setAttr() method which can be used to set Kinetic attrs, or even custom attrs.  Custom attrs changes can also be subscribed to, just like Kinetic attrs.  i.e. shape.on('myAttrChange', ...);
