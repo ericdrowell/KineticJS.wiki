@@ -18,8 +18,7 @@
       * Label offsets now work correctly
       * Label serialization and deserialization now work correctly
       * When setting Layer visibility during instantiation, a JS error is no longer thrown
-   * Pending
-      * Tween onFinish issue https://github.com/ericdrowell/KineticJS/issues/460
+      * Tween onFinish now only fires once if you're tweening more than one property
 
 ## 4.5.3 Mid June 2013
    * Pending
