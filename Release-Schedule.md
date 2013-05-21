@@ -17,8 +17,8 @@
       * stage tweens now work correctly
       * Label offsets now work correctly
       * Label serialization and deserialization now work correctly
+      * When setting Layer visibility during instantiation, a JS error is no longer thrown
    * Pending
-      * script error when setting visible=false in layer constructor https://github.com/ericdrowell/KineticJS/issues/414
       * Tween onFinish issue https://github.com/ericdrowell/KineticJS/issues/460
 
 ## 4.5.3 Mid June 2013
