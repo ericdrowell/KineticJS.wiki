@@ -4,6 +4,7 @@
       * changed getIntersections() method to getAllIntersections() to indicate that you may be getting more than you need.  This is a very slow method, and should only be used for special situations.  getIntersection() is a much better alternative
       * Label config API was rewritten.  You now need to instantiate individual Text and Tag shapes, and then add them to the Label group.  Please check the tutorials for examples.
       * LabelRect shape inside Label has changed to Tag.  i.e., the Label group is now made up of a Text shape and a Tag shape
+      * nodeType and shapeType properties have been removed from toJSON output in favor of className.  when creating an element with Node.create, make sure that the json string contains a className property for each node
    * New features
       * add event is now fired when nodes are added.  event object with child property is passed.
       * new setAttr() method which can be used to set Kinetic attrs, or even custom attrs.  Custom attrs changes can also be subscribed to, just like Kinetic attrs.  i.e. shape.on('myAttrChange', ...);
