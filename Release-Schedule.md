@@ -1,26 +1,3 @@
-## 4.5.2 Late May 2013
-   * API changes
-      * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
-      * changed getIntersections() method to getAllIntersections() to indicate that you may be getting more than you need.  This is a very slow method, and should only be used for special situations.  getIntersection() is a much better alternative
-      * Label config API was rewritten.  You now need to instantiate individual Text and Tag shapes, and then add them to the Label group.  Please check the tutorials for examples.
-      * LabelRect shape inside Label has changed to Tag.  i.e., the Label group is now made up of a Text shape and a Tag shape
-      * nodeType and shapeType properties have been removed from toJSON output in favor of className.  when creating an element with Node.create, make sure that the json string contains a className property for each node
-   * New features
-      * add event is now fired when nodes are added.  event object with child property is passed.
-      * new setAttr() method which can be used to set Kinetic attrs, or even custom attrs.  Custom attrs changes can also be subscribed to, just like Kinetic attrs.  i.e. shape.on('myAttrChange', ...);
-      * new getType() to get node type.  Will return Stage, Layer, Group, or Shape
-      * new getClassName() to get node class name.  Will return Stage, Layer, Group, and shape class names such as Rect, Circle, Text, etc.
-   * Enhancements
-      * getChildren() and getLayers() now return a Kinetic.Collection
-   * Performance improvements
-      * attr and draw changes no longer bubble.  This increases update/draw performance by about 25%
-   * Bug fixes
-      * stage tweens now work correctly
-      * Label offsets now work correctly
-      * Label serialization and deserialization now work correctly
-      * When setting Layer visibility during instantiation, a JS error is no longer thrown
-      * Tween onFinish now only fires once if you're tweening more than one property
-
 ## 4.5.3 Mid June 2013
    * Pending
       * really need to get jshint hooked into the build
