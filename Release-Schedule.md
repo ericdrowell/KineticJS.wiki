@@ -1,4 +1,4 @@
-## 4.5.3 Mid June 2013
+## 4.5.3 Late June 2013
    * Pending
       * really need to get jshint hooked into the build
       * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
@@ -22,7 +22,7 @@
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
      
-## 4.5.4 Sometime in August
+## 4.5.4 Sometime in September
    * Pending
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
