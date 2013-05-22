@@ -1,5 +1,6 @@
 ## 4.5.3 Late June 2013
    * Pending
+      * create special test suite for different custom build combos
       * really need to get jshint hooked into the build
       * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
