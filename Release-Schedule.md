@@ -1,5 +1,6 @@
 ## 4.5.3 Late June 2013
    * Pending
+      * JS hint.  missing commas everywhere
       * drag and drop to fast produces cancel pointer in new versions of chrome.  add preventDefault to stage DOM to prevent this  https://github.com/ericdrowell/KineticJS/issues/457
       * create special test suite for different custom build combos
       * really need to get jshint hooked into the build
