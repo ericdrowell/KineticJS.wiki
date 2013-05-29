@@ -1,6 +1,6 @@
 ## 4.5.3 Late June 2013
    * Pending
-      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455
+      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
       * need a getTextLines() method which returns the textArr property
       * new positionFunc method that works like dragFunc, except for positioning.
       * JS hint.  missing commas everywhere
