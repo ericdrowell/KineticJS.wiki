@@ -9,6 +9,7 @@
 
 ## 4.5.4 Late June 2013
    * Pending
+      * new Arrow plugin
       * need a getTextLines() method which returns the textArr property
       * new positionFunc method that works like dragFunc, except for positioning.
       * create special test suite for different custom build combos
