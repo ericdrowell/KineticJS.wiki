@@ -1,14 +1,19 @@
-## 4.5.3 Late June 2013
+## 4.5.3 Late May 2013
    * Pending
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
+      * drag and drop to fast produces cancel pointer in new versions of chrome.  add preventDefault to stage DOM to prevent this  https://github.com/ericdrowell/KineticJS/issues/457
+      * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
+      * stage instantiation should clear container DOM
+      * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
+      * need a destroyAll()
+
+## 4.5.4 Late June 2013
+   * Pending
       * need a getTextLines() method which returns the textArr property
       * new positionFunc method that works like dragFunc, except for positioning.
-      * JS hint.  missing commas everywhere
-      * drag and drop to fast produces cancel pointer in new versions of chrome.  add preventDefault to stage DOM to prevent this  https://github.com/ericdrowell/KineticJS/issues/457
       * create special test suite for different custom build combos
       * really need to get jshint hooked into the build
       * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
-      * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * clean up Path and TextPath code + docs
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
@@ -16,9 +21,6 @@
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
-      * stage instantiation should clear container DOM
-      * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
-      * need a destroyAll()
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
@@ -28,7 +30,7 @@
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
      
-## 4.5.4 Sometime in September
+## 4.5.5 Sometime in September
    * Pending
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
