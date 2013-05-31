@@ -3,6 +3,7 @@
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
       * drag and drop to fast produces cancel pointer in new versions of chrome.  add preventDefault to stage DOM to prevent this  https://github.com/ericdrowell/KineticJS/issues/457
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
+      * rectangles sometimes don't render in chrome
       * stage instantiation should clear container DOM
       * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
       * need a destroyAll()
