@@ -30,6 +30,7 @@
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
+      * consider creating stage pannable property
      
 ## 4.5.5 Sometime in September
    * Pending
