@@ -1,6 +1,6 @@
 ## 4.5.3 Late May 2013
-   * Pending
-      * drag and drop to fast produces cancel pointer in new versions of chrome.  add preventDefault to stage DOM to prevent this  https://github.com/ericdrowell/KineticJS/issues/457
+   * Patch for Chrome 27
+      * drag and drop no longer gets hung up in Chrome 27.  https://github.com/ericdrowell/KineticJS/issues/457
 
 ## 4.5.4 Late June 2013
    * Pending
