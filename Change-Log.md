@@ -1,4 +1,9 @@
-## 4.5.2 May 21 2013 (Current)
+## 4.5.3 Late May 2013 (Current)
+   * Bug Fixes
+      * drag and drop no longer gets hung up in Chrome 27
+      * custom builds that don't include the drag and drop module no longer throw a JS error
+
+## 4.5.2 May 21 2013
    * API changes
       * Deprecated Ellipse shape.  Ellipses can be made by stretching a circle.  You can also maintain the stroke width using strokeScaleEnabled = false
       * changed getIntersections() method to getAllIntersections() to indicate that you may be getting more than you need.  This is a very slow method, and should only be used for special situations.  getIntersection() is a much better alternative
