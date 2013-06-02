@@ -1,8 +1,3 @@
-## 4.5.3 Late May 2013
-   * Bug Fixes
-      * drag and drop no longer gets hung up in Chrome 27
-      * custom builds that don't include the drag and drop module no longer throw a JS error
-
 ## 4.5.4 Late June 2013
    * Pending
       * create a mechanism for tweening points
