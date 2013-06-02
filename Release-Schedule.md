@@ -5,6 +5,7 @@
 
 ## 4.5.4 Late June 2013
    * Pending
+      * create a mechanism for tweening points
       * take another look at on() and off().  it looks a bit messy
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
@@ -15,7 +16,6 @@
       * need a getTextLines() method which returns the textArr property
       * new positionFunc method that works like dragFunc, except for positioning.
       * create special test suite for different custom build combos
-      * really need to get jshint hooked into the build
       * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * clean up Path and TextPath code + docs
