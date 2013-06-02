@@ -1,6 +1,6 @@
 ## 4.5.4 Late June 2013
    * Pending
-      * create a mechanism for tweening points
+      * create a mechanism for tweening points.  would also be cool if you could tween a polygon of say 5 points, to a polygon of 8 points.
       * take another look at on() and off().  it looks a bit messy
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
