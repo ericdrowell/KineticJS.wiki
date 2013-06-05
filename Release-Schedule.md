@@ -32,6 +32,7 @@
      
 ## 4.5.5 Sometime in September
    * Pending
+      * change offset property to origin (back compat!)
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
       * auto shape caching?  requires a getWidth() and getHeight() to crop the image
