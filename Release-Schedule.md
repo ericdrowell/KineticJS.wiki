@@ -1,4 +1,10 @@
-## 4.5.4 Late June 2013
+## 4.5.4 Early June 2013
+   * Enhancements
+      * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
+   * Bug Fixes
+      * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
+   
+## 4.5.5 Late June 2013
    * Pending
       * create a mechanism for tweening points
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
@@ -30,7 +36,7 @@
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * consider creating stage pannable property
      
-## 4.5.5 Sometime in September
+## 4.5.6 Sometime in September
    * Pending
       * change offset property to center (back compat!)
       * getWidth() getHeight() for all shapes where possible
