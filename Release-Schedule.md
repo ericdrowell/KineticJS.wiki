@@ -9,15 +9,20 @@
    * Bug Fixes
       * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
       * removeChildren() now works correctly when the children have children
-   
+   * Pending
+      * create points getter and setter.  remove inheritance pattern for Line, Spline, Polygon, and Blob
+      * stage instantiation should clear container DOM
+      * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
+      * tween kill() method
+      * stage.hide() doesn't work.  already setup unit test
+      * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
+      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
+
 ## 4.5.5 Late June 2013
    * Pending
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
       * take another look at on() and off().  it looks a bit messy
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
-      * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
-      * stage instantiation should clear container DOM
-      * need a destroyAll()
       * new Arrow plugin
       * need a getTextLines() method which returns the textArr property
       * new positionFunc method that works like dragFunc, except for positioning.
@@ -26,14 +31,10 @@
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * clean up Path and TextPath code + docs
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
-      * tween kill() method
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
-      * stage.hide() doesn't work.  already setup unit test
-      * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
-      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
