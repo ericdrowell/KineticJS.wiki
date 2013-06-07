@@ -15,7 +15,6 @@
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * stage instantiation should clear container DOM
-      * removeAll() doesn't work when children have children https://github.com/ericdrowell/KineticJS/issues/395
       * need a destroyAll()
       * new Arrow plugin
       * need a getTextLines() method which returns the textArr property
