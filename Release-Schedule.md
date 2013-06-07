@@ -3,8 +3,10 @@
       * Brought back Ellipse
    * Enhancements
       * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
+      * All applicable methods now return this
    * Bug Fixes
       * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
+      * removeChildren() now works correctly when the children have children
    
 ## 4.5.5 Late June 2013
    * Pending
