@@ -1,4 +1,6 @@
 ## 4.5.4 Early June 2013
+   * API Changs
+      * Brought back Ellipse
    * Enhancements
       * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
    * Bug Fixes
