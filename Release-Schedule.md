@@ -20,6 +20,7 @@
 
 ## 4.5.5 Late June 2013
    * Pending
+      * change offset to center.  i.e. centerX, centerY
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
       * take another look at on() and off().  it looks a bit messy
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
