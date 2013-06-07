@@ -1,5 +1,5 @@
 ## 4.5.4 Early June 2013
-   * API Changs
+   * API Changes
       * Brought back Ellipse
    * New Features
       * New destroyChildren() method that destroys all children and descendants 
