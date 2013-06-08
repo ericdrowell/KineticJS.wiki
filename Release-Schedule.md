@@ -6,11 +6,11 @@
    * Enhancements
       * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
       * All applicable methods now return this
+      * when a new stage is instantiated, its container DOM element is first emptied
    * Bug Fixes
       * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
       * removeChildren() now works correctly when the children have children
    * Pending
-      * stage instantiation should clear container DOM
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * tween kill() method
       * stage.hide() doesn't work.  already setup unit test
