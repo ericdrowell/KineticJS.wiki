@@ -10,16 +10,15 @@
       * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
       * removeChildren() now works correctly when the children have children
    * Pending
-      * create points getter and setter.  remove inheritance pattern for Line, Spline, Polygon, and Blob
       * stage instantiation should clear container DOM
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * tween kill() method
       * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
-      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
 
 ## 4.5.5 Late June 2013
    * Pending
+      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
       * take another look at on() and off().  it looks a bit messy
