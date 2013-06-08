@@ -6,7 +6,7 @@
    * Enhancements
       * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
       * All applicable methods now return this
-      * when a new stage is instantiated, its container DOM element is first emptied
+      * when a new stage is instantiated, its container DOM element is now emptied first
    * Bug Fixes
       * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
       * removeChildren() now works correctly when the children have children
