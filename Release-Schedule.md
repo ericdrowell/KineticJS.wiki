@@ -10,10 +10,10 @@
    * Bug Fixes
       * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
       * removeChildren() now works correctly when the children have children
+      * stage.destroy() now correctly destroys children
    * Pending
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * tween kill() method
-      * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
 
 ## 4.5.5 Late June 2013
    * Pending
