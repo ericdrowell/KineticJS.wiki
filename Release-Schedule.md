@@ -11,12 +11,10 @@
       * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
       * removeChildren() now works correctly when the children have children
       * stage.destroy() now correctly destroys children
-   * Pending
-      * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
-      * tween kill() method
 
 ## 4.5.5 Late June 2013
    * Pending
+      * tween kill() method
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
