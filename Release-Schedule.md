@@ -13,7 +13,6 @@
    * Pending
       * multiple tween bug https://github.com/ericdrowell/KineticJS/issues/446
       * tween kill() method
-      * stage.hide() doesn't work.  already setup unit test
       * stage.destroy() doesn't work https://github.com/ericdrowell/KineticJS/issues/352
 
 ## 4.5.5 Late June 2013
