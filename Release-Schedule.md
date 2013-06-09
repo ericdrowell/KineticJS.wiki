@@ -6,7 +6,7 @@
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
       * take another look at on() and off().  it looks a bit messy
-      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433
+      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * new Arrow plugin
       * need a getTextLines() method which returns the textArr property
       * new positionFunc method that works like dragFunc, except for positioning.
@@ -42,7 +42,6 @@
       * rect rounded corners can accept an array.  images should also be able to use rounded corners
       * Label corner radius
       * Anchor plugin
-      * new SpriteSheet Plugin
       * nodejs support
       * new Glow filter
       * don't preventDefault for events that are not related to drag and drop https://github.com/ericdrowell/KineticJS/issues/162#issuecomment-11675103
@@ -57,8 +56,8 @@
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
       * right and middle click should not trigger drag and drop
-      * more chainable methods like on and off
-      * destroy() needs to also remove event handlers, ids, names, etc.
+      * make all appropriate methods chainable
+      * destroy() needs to also remove event handlers etc.
       * off() with no param should remove all listeners
       * investigate Sprite image hit region using an image source with transparent pixels
       * investigate true collision detection.  Lots of people need this
@@ -66,7 +65,6 @@
 
 ## Eventually
    * Pending
-      * investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * text path drag and drop
@@ -74,7 +72,6 @@
       * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * investigate optimizations for mobile, such as an option to not generate hit canvases
       * create memory test page and make sure that node removal reduces memory footprint
-      * decouple drag and drop logic from Stage
       * enhance AMD support by wrapping entire Kinetic namespace in define()
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
       * remove all cases of kineticjs specific listeners if possible.  otherwise I need to tweak the off() method such that kineticjs specific listeners aren't removed
