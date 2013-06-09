@@ -27,6 +27,7 @@
      
 ## 4.5.6 Sometime in September
    * Pending
+      * possibly rethink sprite.  should it work more like tween?  play and reverse? seek? etc.
       * change offset property to center (back compat!)
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
