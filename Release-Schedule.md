@@ -1,4 +1,4 @@
-## 4.5.5 Late June 2013
+## 4.5.5 Mid July 2013
    * Pending
       * transition color stops
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
