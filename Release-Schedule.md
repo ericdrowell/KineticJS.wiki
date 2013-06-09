@@ -3,7 +3,7 @@
       * Brought back Ellipse
    * New Features
       * new destroyChildren() method that destroys all children and descendants
-      * new Tween destroy() method which appropriately cleans up memory usage when you're done with a tween  
+      * new Tween destroy() method which appropriately cleans up memory when you're done with a tween  
    * Enhancements
       * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
       * All applicable methods now return this
