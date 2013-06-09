@@ -1,4 +1,19 @@
-## 4.5.3 Late May 2013 (Current)
+## 4.5.4 June 9 2013 (Current)
+   * API Changes
+      * Brought back Ellipse
+   * New Features
+      * new destroyChildren() method that destroys all children and descendants
+      * new Tween destroy() method which appropriately cleans up memory when you're done with a tween  
+   * Enhancements
+      * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
+      * All applicable methods now return this
+      * when a new stage is instantiated, its container DOM element is now emptied first
+   * Bug Fixes
+      * Worked around a Chrome 27 Bug which sometimes draws rectangles as circles when a stroke is applied
+      * removeChildren() now works correctly when the children have children
+      * stage.destroy() now correctly destroys children
+
+## 4.5.3 May 31 2013
    * Bug Fixes
       * drag and drop no longer gets hung up in Chrome 27
       * custom builds that don't include the drag and drop module no longer throw a JS error
