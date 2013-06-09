@@ -2,7 +2,8 @@
    * API Changes
       * Brought back Ellipse
    * New Features
-      * New destroyChildren() method that destroys all children and descendants 
+      * new destroyChildren() method that destroys all children and descendants
+      * new Tween destroy() method which appropriately cleans up memory usage when you're done with a tween  
    * Enhancements
       * Points can now be tweened.  This means that you can tween the geometry of shapes, such as lines, splines, polygons, and blobs
       * All applicable methods now return this
@@ -14,7 +15,6 @@
 
 ## 4.5.5 Late June 2013
    * Pending
-      * tween kill() method
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
