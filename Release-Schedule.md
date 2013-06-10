@@ -1,6 +1,7 @@
 ## 4.5.5 Mid July 2013
    * Pending
-      * transition color stops
+      * tween setAttr, removeAttr, setDuration, setEasing, etc.
+      * tween color stops
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
