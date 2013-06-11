@@ -1,5 +1,7 @@
 ## 4.5.5 Mid July 2013
    * Pending
+      * change filterRadius to blurRadius, and filterBrightness to brightness.
+      * Brighten filter should auto round inputs
       * tween setAttr, removeAttr, setDuration, setEasing, etc.
       * tween color stops
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
