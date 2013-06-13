@@ -27,6 +27,7 @@
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * consider creating stage pannable property
+      * tween onReset https://github.com/ericdrowell/KineticJS/pull/480
      
 ## 4.5.6 Sometime in September
    * Pending
