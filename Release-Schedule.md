@@ -31,6 +31,7 @@
      
 ## 4.5.6 Sometime in September
    * Pending
+      * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
       * possibly rethink sprite.  should it work more like tween?  play and reverse? seek? etc.
       * change offset property to center (back compat!)
       * getWidth() getHeight() for all shapes where possible
