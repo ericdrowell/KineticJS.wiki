@@ -24,6 +24,7 @@
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
+      * pixel ratio + clipping function is broken: http://stackoverflow.com/questions/17077427/scaling-issue-with-custom-clipfunc-on-retina-kineticjs/17091875#17091875
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
