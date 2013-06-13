@@ -1,5 +1,6 @@
 ## 4.5.5 Mid July 2013
    * Pending
+      * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * change filterRadius to blurRadius, and filterBrightness to brightness.
       * Brighten filter should auto round inputs.  The range should be -1 to 1
       * tween setAttr, removeAttr, setDuration, setEasing, etc.
