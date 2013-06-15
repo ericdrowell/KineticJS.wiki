@@ -1,5 +1,6 @@
 ## 4.5.5 Mid July 2013
    * Pending
+      * batch draw isn't working as expected.  It causes way too many redraws on mousemove (meteor charts)
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * change filterRadius to blurRadius, and filterBrightness to brightness.
