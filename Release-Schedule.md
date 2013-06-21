@@ -12,6 +12,8 @@
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
       * take another look at on() and off().  it looks a bit messy
+      * would be cool if the custom hit region could use Kinetic.Shapes so you don't have to simulate them.  
+        example use case: draw a line that's 1 px thick, but draw a hit graph thats 5px thick 
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * new Arrow plugin
       * need a getTextLines() method which returns the textArr property
