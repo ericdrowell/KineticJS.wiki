@@ -90,6 +90,7 @@
       * getChildren should have some filtering smarts https://github.com/ericdrowell/KineticJS/issues/313
       * events, and drag and drop no longer works when container element is scaled with CSS3
       * new once() method
+      * ability to blend shapes together, i.e. composites such as multiply
       * event object continues to bubble past the canvas when cancelBubble = true
       * mousewheel click and scroll support   
       * investigate adding stage management methods to the Kinetic namespace											
