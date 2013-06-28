@@ -1,4 +1,6 @@
 ## 4.5.5 Mid July 2013
+   * New Features
+      * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
    * Pending
       * batch draw isn't working as expected.  It causes way too many redraws on mousemove (meteor charts)
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
