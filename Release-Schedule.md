@@ -2,6 +2,7 @@
    * New Features
       * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
    * Pending
+      * need ability to add event listeners to stage again, regardless if a shape is below the pointer
       * when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
       * batch draw isn't working as expected.  It causes way too many redraws on mousemove (meteor charts)
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
