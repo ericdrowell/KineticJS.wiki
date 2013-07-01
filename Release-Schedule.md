@@ -1,4 +1,4 @@
-## 4.5.5 Mid July 2013
+## 4.5.5 Late July 2013
    * New Features
       * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
    * Pending
