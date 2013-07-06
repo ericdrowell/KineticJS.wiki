@@ -5,6 +5,7 @@
       * mouse and touch events can now be bound directly to the stage, i.e. mousedown, mouseup, click, dblclick, etc.  ex. stage.on('click', ...), when clicking on the an empty space on the stage, you will still get a click event fired, whose target node is the stage.
       * further optimized batchDraw logic.  Each layer now has its own instance of a batch draw animation
    * Pending
+      * need stage.batchDraw()
       * stage.draw() does not trigger draw event for individual layers
       * need ability to add event listeners to stage again, regardless if a shape is below the pointer
       * when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
