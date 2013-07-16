@@ -46,6 +46,7 @@
      
 ## 4.5.6 Sometime in September
    * Pending
+      * it appears that most browsers support drawImage(svg) which would perform much better than the Path shape.  look into this http://stackoverflow.com/questions/17581415/does-kineticjs-have-library-support-for-svg
       * possibly rethink sprite.  should it work more like tween?  play and reverse? seek? etc.
       * change offset property to center (back compat!)
       * getWidth() getHeight() for all shapes where possible
