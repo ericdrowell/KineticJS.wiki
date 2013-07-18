@@ -88,6 +88,7 @@
 
 ## Eventually
    * Pending
+      * attrs could also be set to functions to improve flexibility https://github.com/ericdrowell/KineticJS/issues/533
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * text path drag and drop
