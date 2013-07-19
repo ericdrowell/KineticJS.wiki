@@ -5,6 +5,7 @@
       * mouse and touch events can now be bound directly to the stage, i.e. mousedown, mouseup, click, dblclick, etc.  ex. stage.on('click', ...), when clicking on the an empty space on the stage, you will still get a click event fired, whose target node is the stage.
       * further optimized batchDraw logic.  Each layer now has its own instance of a batch draw animation
    * Pending
+      * need a full build, core build, filters build, shapes build, and plugins build
       * canvas elements need left and top set to zero
       * ability to tween multiple nodes with a single tween to ensure that the nodes are tweened together
       * need stage.batchDraw()
