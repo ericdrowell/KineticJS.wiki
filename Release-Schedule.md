@@ -7,6 +7,7 @@
       * mouse and touch events can now be bound directly to the stage, i.e. mousedown, mouseup, click, dblclick, etc.  ex. stage.on('click', ...), when clicking on the an empty space on the stage, you will still get a click event fired, whose target node is the stage.
       * you can now use .get() with multiple selectors, such as layer.get('#myRect, .foo, Text');
       * further optimized batchDraw logic.  Each layer now has its own instance of a batch draw animation
+      * you can now listen to tween reset events with the onReset config parameter.  This is handy for knowing when a tween has resetted after reversing it. (Thanks Keldon Jones!)
    * Pending
       * need a full build, core build, filters build, shapes build, and plugins build
       * canvas elements need left and top set to zero
