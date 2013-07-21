@@ -51,6 +51,7 @@
      
 ## 4.5.6 Sometime in September
    * Pending
+      * multiple tweens on the same node seems broken in the manual tests.  see 'simple tween' test
       * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
       * consider changing Path to SVG.  A lot of people don't realize that it's an SVG importer
