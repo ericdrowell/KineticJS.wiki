@@ -1,5 +1,6 @@
 ## 4.5.5 Late July 2013
    * New Features
+      * new stage.batchDraw() method
       * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
       * new Color Pack filters (thanks [ippo](https://github.com/ippo615)!)
       * new Convolute Pack filters (thanks [ippo](https://github.com/ippo615)!)
@@ -10,9 +11,8 @@
       * you can now listen to tween reset events with the onReset config parameter.  This is handy for knowing when a tween has resetted after reversing it. (Thanks Keldon Jones!)
       * preventDefault() is no longer fired on mobile devices when the touch position is over an object that is not listening.  This is handy for cases when you want to be able to scroll the whole page by touch dragging pieces of the stage that aren't listening for events (Thanks Gabriel Florit for getting this started!)
       * getListening() and isListening() no longer takes ancestor listening state into account.  The listening state of a node should not be effected by its parents
+      * beforeDraw and draw events are now fired when calling drawScene().  They are still fired with draw(), and are not fired with drawHit()
    * Pending
-      * need stage.batchDraw()
-      * stage.draw() does not trigger draw event for individual layers
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
