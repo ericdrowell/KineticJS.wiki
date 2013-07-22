@@ -84,6 +84,7 @@
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * moveTo() needs to reassign animation nodes
+      * take a second look at extend() https://github.com/ericdrowell/KineticJS/pull/497
       * text vertical align (have to get this in because a lot of people need it)
       * new Arc and Ring shape
       * string coordinates concatenate.  need to convert to number https://github.com/ericdrowell/KineticJS/issues/286
