@@ -11,7 +11,6 @@
       * preventDefault() is no longer fired on mobile devices when the touch position is over an object that is not listening.  This is handy for cases when you want to be able to scroll the whole page by touch dragging pieces of the stage that aren't listening for events (Thanks Gabriel Florit for getting this started!)
       * getListening() and isListening() no longer takes ancestor listening state into account.  The listening state of a node should not be effected by its parents
    * Pending
-      * canvas elements need left and top set to zero
       * need stage.batchDraw()
       * stage.draw() does not trigger draw event for individual layers
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
