@@ -58,7 +58,6 @@
       * consider changing Path to SVG.  A lot of people don't realize that it's an SVG importer
       * it appears that most browsers support drawImage(svg) which would perform much better than the Path shape.  look into this http://stackoverflow.com/questions/17581415/does-kineticjs-have-library-support-for-svg
       * possibly rethink sprite.  should it work more like tween?  play and reverse? seek? etc.
-      * if stage draggable=true and listening=false, the stage is still draggable.  it shouldn't be.
       * change offset property to center (back compat!)
       * getWidth() getHeight() for all shapes where possible
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
