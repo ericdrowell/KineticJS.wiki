@@ -8,6 +8,7 @@
       * you can now use .get() with multiple selectors, such as layer.get('#myRect, .foo, Text');
       * further optimized batchDraw logic.  Each layer now has its own instance of a batch draw animation
       * you can now listen to tween reset events with the onReset config parameter.  This is handy for knowing when a tween has resetted after reversing it. (Thanks Keldon Jones!)
+      * preventDefault() is no longer fired on mobile devices when the touch position is over an object that is not listening.  This is handy for cases when you want to be able to scroll the whole page by touch dragging pieces of the stage that aren't listening for events (Thanks Gabriel Florit for getting this started!)
    * Pending
       * need a full build, core build, filters build, shapes build, and plugins build
       * canvas elements need left and top set to zero
