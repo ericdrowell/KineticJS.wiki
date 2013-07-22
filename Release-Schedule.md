@@ -16,6 +16,7 @@
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
+      * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
@@ -56,7 +57,6 @@
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * pixel ratio + clipping function is broken: http://stackoverflow.com/questions/17077427/scaling-issue-with-custom-clipfunc-on-retina-kineticjs/17091875#17091875
-      * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * consider creating stage pannable property
       * multiple tweens on the same node seems broken in the manual tests.  see 'simple tween' test
       * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
