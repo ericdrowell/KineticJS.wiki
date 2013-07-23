@@ -4,6 +4,7 @@
       * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
       * new Color Pack filters (thanks [ippo](https://github.com/ippo615)!)
       * new Convolute Pack filters (thanks [ippo](https://github.com/ippo615)!)
+      * new add() validation.  An error is thrown if invalid children are added to a parent, for example, when adding a layer to another layer.
    * Enhancements
       * mouse and touch events can now be bound directly to the stage, i.e. mousedown, mouseup, click, dblclick, etc.  ex. stage.on('click', ...), when clicking on the an empty space on the stage, you will still get a click event fired, whose target node is the stage.
       * you can now use .get() with multiple selectors, such as layer.get('#myRect, .foo, Text');
@@ -17,7 +18,6 @@
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
-      * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
