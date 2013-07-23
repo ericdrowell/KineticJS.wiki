@@ -15,12 +15,12 @@
       * beforeDraw and draw events are now fired when calling drawScene().  They are still fired with draw(), and are not fired with drawHit()
    * Bug Fixes
       * shape shadow no longer renders when shadowOpacity is set to zero, and other shadow attrs are present
+      * click event no longer fires after dragging and dropping
    * Pending
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
-      * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
       * off should not remove kinetic specic event handlers
 
 ## 4.6.0 Mid September
