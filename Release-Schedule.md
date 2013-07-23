@@ -17,10 +17,7 @@
       * shape shadow no longer renders when shadowOpacity is set to zero, and other shadow attrs are present
       * click event no longer fires after dragging and dropping
    * Pending
-      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
-      * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
-      * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * off should not remove kinetic specic event handlers
 
 ## 4.6.0 Mid September
@@ -29,6 +26,10 @@
       * [CACHE] when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
       * [CACHE] cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
       * [CACHE] reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
+      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
+      * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop and clip
+      * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
+      * change Path to SVG
 
 ## Eventually
    * Pending
