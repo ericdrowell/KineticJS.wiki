@@ -15,7 +15,6 @@
    * Pending
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
-      * initializer createAttrs() method is weird.  _init* is weird.  should all be _init();
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * add logic which enforces that Layers can only be added to Stage, and Shapes and Groups can only added to Layers or Groups
