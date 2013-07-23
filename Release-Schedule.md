@@ -20,7 +20,7 @@
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * off should not remove kinetic specic event handlers
 
-## 4.6.0 Mid September
+## 4.6.0 Late August
   * Pending
       * [CACHE] new caching mechanism to cache everything
       * [CACHE] when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
