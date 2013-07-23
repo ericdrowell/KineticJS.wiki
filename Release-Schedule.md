@@ -19,7 +19,6 @@
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
-      * drag and drop doesn't work correctly when layer has an offset https://github.com/ericdrowell/KineticJS/issues/276
       * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * off should not remove kinetic specic event handlers
 
