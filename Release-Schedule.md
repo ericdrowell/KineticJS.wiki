@@ -13,13 +13,14 @@
       * preventDefault() is no longer fired on mobile devices when the touch position is over an object that is not listening.  This is handy for cases when you want to be able to scroll the whole page by touch dragging pieces of the stage that aren't listening for events (Thanks Gabriel Florit for getting this started!)
       * getListening() and isListening() no longer takes ancestor listening state into account.  The listening state of a node should not be effected by its parents
       * beforeDraw and draw events are now fired when calling drawScene().  They are still fired with draw(), and are not fired with drawHit()
+   * Bug Fixes
+      * shape shadow no longer renders when shadowOpacity is set to zero, and other shadow attrs are present
    * Pending
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * click event should not happen after DD https://github.com/ericdrowell/KineticJS/issues/357
-      * check opacity = 0 https://github.com/ericdrowell/KineticJS/issues/400
       * off should not remove kinetic specic event handlers
 
 ## 4.6.0 Mid September
