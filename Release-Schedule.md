@@ -2,8 +2,6 @@
    * New Features
       * new stage.batchDraw() method
       * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
-      * new Color Pack filters (thanks [ippo](https://github.com/ippo615)!)
-      * new Convolute Pack filters (thanks [ippo](https://github.com/ippo615)!)
       * new add() validation.  An error is thrown if invalid children are added to a parent, for example, when adding a layer to another layer.
    * Enhancements
       * mouse and touch events can now be bound directly to the stage, i.e. mousedown, mouseup, click, dblclick, etc.  ex. stage.on('click', ...), when clicking on the an empty space on the stage, you will still get a click event fired, whose target node is the stage.
