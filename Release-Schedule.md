@@ -22,6 +22,7 @@
       * [CACHE] when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
       * [CACHE] cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
       * [CACHE] reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
+      * new filters by ippo615 https://github.com/ippo615
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop and clip
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
