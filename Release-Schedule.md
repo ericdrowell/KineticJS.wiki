@@ -16,8 +16,7 @@
    * Bug Fixes
       * shape shadow no longer renders when shadowOpacity is set to zero, and other shadow attrs are present
       * click event no longer fires after dragging and dropping
-   * Pending
-      * off should not remove kinetic specic event handlers
+      * all kinetic specific event bindings are now added with a kinetic namespace.  Using off to remove a listener no longer removes kinetic specific handlers, unless you force the removal by using the .kinetic namespace
 
 ## 4.6.0 Late August
   * Pending
@@ -35,7 +34,6 @@
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
-      * take another look at on() and off().  it looks a bit messy
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
