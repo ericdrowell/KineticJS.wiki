@@ -17,7 +17,6 @@
       * shape shadow no longer renders when shadowOpacity is set to zero, and other shadow attrs are present
       * click event no longer fires after dragging and dropping
    * Pending
-      * tension points order bug https://github.com/ericdrowell/KineticJS/issues/291
       * off should not remove kinetic specic event handlers
 
 ## 4.6.0 Late August
