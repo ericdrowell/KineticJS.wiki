@@ -1,4 +1,23 @@
-## 4.5.4 June 9 2013 (Current)
+## 4.5.5 July 28 2013 (Current)
+   * New Features
+      * new stage.batchDraw() method
+      * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
+      * new add() validation.  An error is thrown if invalid children are added to a parent, for example, when adding a layer to another layer.
+   * Enhancements
+      * mouse and touch events can now be bound directly to the stage, i.e. mousedown, mouseup, click, dblclick, etc.  ex. stage.on('click', ...), when clicking on the an empty space on the stage, you will still get a click event fired, whose target node is the stage.
+      * you can now use .get() with multiple selectors, such as layer.get('#myRect, .foo, Text');
+      * further optimized batchDraw logic.  Each layer now has its own instance of a batch draw animation
+      * you can now listen to tween reset events with the onReset config parameter.  This is handy for knowing when a tween has resetted after reversing it. (Thanks Keldon Jones!)
+      * preventDefault() is no longer fired on mobile devices when the touch position is over an object that is not listening.  This is handy for cases when you want to be able to scroll the whole page by touch dragging pieces of the stage that aren't listening for events (Thanks Gabriel Florit for getting this started!)
+      * getListening() and isListening() no longer takes ancestor listening state into account.  The listening state of a node should not be effected by its parents
+      * beforeDraw and draw events are now fired when calling drawScene().  They are still fired with draw(), and are not fired with drawHit()
+   * Bug Fixes
+      * shape shadow no longer renders when shadowOpacity is set to zero, and other shadow attrs are present
+      * click event no longer fires after dragging and dropping
+      * all kinetic specific event bindings are now added with a kinetic namespace.  Using off to remove a listener no longer removes kinetic specific handlers, unless you force the removal by using the .kinetic namespace
+      * mouseover events are now fired before mouseout events when both events are subscribed to
+
+## 4.5.4 June 9 2013
    * API Changes
       * Brought back Ellipse
    * New Features
