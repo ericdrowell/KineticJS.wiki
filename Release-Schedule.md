@@ -10,6 +10,7 @@
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * change Path to SVG
       * Kinetic.Text() with no config throws exception
+      * if layer is not listening, but shape is listening, calling layer.draw() will not draw the shape.  need to come up with a high performance solution to this problem
 
 ## 4.6.1 Late September
   * Pending
