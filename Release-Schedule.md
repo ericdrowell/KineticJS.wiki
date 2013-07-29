@@ -12,6 +12,7 @@
       * Kinetic.Text() with no config throws exception
       * if layer is not listening, but shape is listening, calling layer.draw() will not draw the shape.  need to come up with a high performance solution to this problem
       * draw events should not bubble.  period.
+      * event delegation at stage level is getting weird.  perhaps stage.on() should work as it did before, and I could introduce a new stage.getContent().on() functionality.
 
 ## 4.6.1 Late September
   * Pending
