@@ -11,6 +11,7 @@
       * change Path to SVG
       * Kinetic.Text() with no config throws exception
       * if layer is not listening, but shape is listening, calling layer.draw() will not draw the shape.  need to come up with a high performance solution to this problem
+      * draw events should not bubble.  period.
 
 ## 4.6.1 Late September
   * Pending
