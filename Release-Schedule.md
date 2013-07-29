@@ -9,6 +9,7 @@
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop and clip
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * change Path to SVG
+      * Kinetic.Text() with no config throws exception
 
 ## 4.6.1 Late September
   * Pending
