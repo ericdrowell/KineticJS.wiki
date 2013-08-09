@@ -16,6 +16,7 @@
 
 ## 4.6.1 Late September
   * Pending
+      * text defaults are pretty terrible.  Should default to black color, etc.
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
