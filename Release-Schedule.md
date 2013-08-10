@@ -1,5 +1,7 @@
 ## 4.6.0 Late August
-  * Pending
+   * Enhancements
+      * in an effort to improve performance, draw events no longer bubble.  Now only layers fire draw events.  For example, lets say you have 100 shapes, each inside of a group, and you redraw the layer.  This would fire 100 (shapes) + 100 (groups) + 1 (layer) + 1 (stage) = 202 draw events.  That's a lot of work for the browser.  Now, only one event will be fired at the layer level
+   * Pending
       * [CACHE] new caching mechanism to cache everything
       * [CACHE] when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
       * [CACHE] cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
@@ -11,7 +13,6 @@
       * change Path to SVG
       * Kinetic.Text() with no config throws exception
       * if layer is not listening, but shape is listening, calling layer.draw() will not draw the shape.  need to come up with a high performance solution to this problem
-      * draw events should not bubble.  period.
       * event delegation at stage level is getting weird.  perhaps stage.on() should work as it did before, and I could introduce a new stage.getContent().on() functionality.
 
 ## 4.6.1 Late September
