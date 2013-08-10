@@ -5,7 +5,6 @@
    * Pending
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * new filters by ippo615 https://github.com/ippo615
-      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop and clip
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * change Path to SVG
@@ -15,6 +14,7 @@
 
 ## 4.6.1 Late September
   * Pending
+      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * getVisible should return visible attr, isVisible should return calculated value
       * text defaults are pretty terrible.  Should default to black color, etc.
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
