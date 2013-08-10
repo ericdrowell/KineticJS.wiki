@@ -2,7 +2,7 @@
    * Enhancements
       * in an effort to improve performance, draw events no longer bubble.  Now only layers fire draw events.  For example, lets say you have 100 shapes, each inside of a group, and you redraw the layer.  This would fire 100 (shapes) + 100 (groups) + 1 (layer) + 1 (stage) = 202 draw events.  That's a lot of work for the browser.  Now, only one event will be fired at the layer level
    * Pending
-      * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid shape to create the shadow?
+      * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * [CACHE] new caching mechanism to cache everything
       * [CACHE] when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
       * [CACHE] cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
