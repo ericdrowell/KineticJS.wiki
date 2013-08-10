@@ -18,7 +18,6 @@
 
 ## 4.6.1 Late September
   * Pending
-      * stage.hide() no longer works
       * text defaults are pretty terrible.  Should default to black color, etc.
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
