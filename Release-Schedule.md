@@ -1,12 +1,9 @@
 ## 4.6.0 Late August
    * Enhancements
+      * Now using an internal caching system for all expensive operations, which has increased rendering performance by about 10%
       * in an effort to improve performance, draw events no longer bubble.  Now only layers fire draw events.  For example, lets say you have 100 shapes, each inside of a group, and you redraw the layer.  This would fire 100 (shapes) + 100 (groups) + 1 (layer) + 1 (stage) = 202 draw events.  That's a lot of work for the browser.  Now, only one event will be fired at the layer level
    * Pending
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
-      * [CACHE] new caching mechanism to cache everything
-      * [CACHE] when changing spline or blob points, invalidate the all points cache, and then reset it in the draw function to improve performance
-      * [CACHE] cache stage and layer for every node.  getStage() will return this.stage.  _getStage() will traverse the tree and determine the stage.  same for layer
-      * [CACHE] reinvestigate draw performance.  How can we make it even faster?  Maybe we shouldn't use the _applyAncestorTransform for each draw, but instead keep track of the transform stack as the draw propagates through the children
       * new filters by ippo615 https://github.com/ippo615
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop and clip
