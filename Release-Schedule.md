@@ -11,7 +11,6 @@
    * Pending
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * new filters by ippo615 https://github.com/ippo615
-      * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * Kinetic.Text() with no config throws exception
       * event delegation at stage level is getting weird.  perhaps stage.on() should work as it did before, and I could introduce a new stage.getContent().on() functionality.
 
