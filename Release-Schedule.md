@@ -1,10 +1,13 @@
 ## 4.6.0 Late August
+   * New Features
+      * new clip attr, and the following new methods, setClip(), setClipX(), setClipY(), setClipWidth(), setClipHeight(), getClilp(), getClipX(), getClipY(), getClipWidth(), getClipHeight()
    * Enhancements
       * Now using an internal caching system for all expensive operations.  This has increased rendering performance by about 10%
       * in an effort to improve performance, draw events no longer bubble.  Now only layers fire draw events.  For example, lets say you have 100 shapes, each inside of a group, and you redraw the layer.  This would fire 100 (shapes) + 100 (groups) + 1 (layer) + 1 (stage) = 202 draw events.  That's a lot of work for the browser.  Now, only one event will be fired at the layer level
       * new image cropping methods.  getCrop(), getCropX(), getCropY(), getCropWidth(), getCropHeight(), setCrop(), setCropX(), setCropY(), setCropWidth(), and setCropHeight()
       * getVisible returns the visible attr.  isVisible determines if the node is visible by taking ancestors into account
       * getListening returns the listening attr.  isListening determins if the node is listening by taking ancestors into account
+      * deprecated the clipFunc attr in favor of clip, which has a rectangular perimeter
    * Pending
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * new filters by ippo615 https://github.com/ippo615
