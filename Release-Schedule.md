@@ -2,12 +2,12 @@
    * Enhancements
       * Now using an internal caching system for all expensive operations.  This has increased rendering performance by about 10%
       * in an effort to improve performance, draw events no longer bubble.  Now only layers fire draw events.  For example, lets say you have 100 shapes, each inside of a group, and you redraw the layer.  This would fire 100 (shapes) + 100 (groups) + 1 (layer) + 1 (stage) = 202 draw events.  That's a lot of work for the browser.  Now, only one event will be fired at the layer level
+      * new image cropping methods.  getCrop(), getCropX(), getCropY(), getCropWidth(), getCropHeight(), setCrop(), setCropX(), setCropY(), setCropWidth(), and setCropHeight()
       * getVisible returns the visible attr.  isVisible determines if the node is visible by taking ancestors into account
       * getListening returns the listening attr.  isListening determins if the node is listening by taking ancestors into account
    * Pending
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * new filters by ippo615 https://github.com/ippo615
-      * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop and clip
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
       * Kinetic.Text() with no config throws exception
       * event delegation at stage level is getting weird.  perhaps stage.on() should work as it did before, and I could introduce a new stage.getContent().on() functionality.
