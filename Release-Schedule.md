@@ -9,7 +9,6 @@
       * new filters by ippo615 https://github.com/ippo615
       * need a addSizeGetterSetter method which builds x, y, width, and height methods.  i.e. image crop and clip
       * clipX, clipY, clipWidth, and clipHeight attrs.  this would enable clipping transitions
-      * change Path to SVG
       * Kinetic.Text() with no config throws exception
       * event delegation at stage level is getting weird.  perhaps stage.on() should work as it did before, and I could introduce a new stage.getContent().on() functionality.
 
