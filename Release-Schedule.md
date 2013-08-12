@@ -10,13 +10,13 @@
       * getListening returns the listening attr.  isListening determins if the node is listening by taking ancestors into account
       * deprecated the clipFunc attr in favor of clip, which has a rectangular perimeter
    * Pending
-      * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
-      * new filters by ippo615 https://github.com/ippo615
       * Kinetic.Text() with no config throws exception
 
 
 ## 4.6.1 Late September
   * Pending
+      * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
+      * new filters by ippo615 https://github.com/ippo615
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * getVisible should return visible attr, isVisible should return calculated value
       * text defaults are pretty terrible.  Should default to black color, etc.
