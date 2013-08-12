@@ -13,7 +13,7 @@
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * new filters by ippo615 https://github.com/ippo615
       * Kinetic.Text() with no config throws exception
-      * event delegation at stage level is getting weird.  perhaps stage.on() should work as it did before, and I could introduce a new stage.getContent().on() functionality.
+
 
 ## 4.6.1 Late September
   * Pending
@@ -49,6 +49,7 @@
 
 ## Eventually
    * Pending
+      * investigation: is stage event delegation the best it can be?  it's not consistent with other nodes, but it does make it easy to bind events to the content element.  should it be stage.getContent().on() instead?
       * need a full build, core build, filters build, shapes build, and plugins build
       * ability to tween multiple nodes with a single tween to ensure that the nodes are tweened together
       * change filterRadius to blurRadius, and filterBrightness to brightness.
