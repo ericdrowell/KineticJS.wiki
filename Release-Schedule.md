@@ -2,6 +2,7 @@
    * New Features
       * new clip attr, and the following new methods, setClip(), setClipX(), setClipY(), setClipWidth(), setClipHeight(), getClilp(), getClipX(), getClipY(), getClipWidth(), getClipHeight()
       * layer.clear() can now accept a clipping region.  Coupled with using the clearBeforeDraw: false flag, this enables you to manually clear areas of a layer before each redraw to fine tune performance.
+      * new Edge, Emboss, Colorize, ShiftHue, UnsharpMask, and SoftBlur filters.  (Thank you [ippo615](https://github.com/ippo615)!)
    * Enhancements
       * Now using an internal caching system for all expensive operations.  This has increased rendering performance by about **18%**
       * in an effort to improve performance, draw events no longer bubble.  Now only layers fire draw events.  For example, lets say you have 100 shapes, each inside of a group, and you redraw the layer.  This would fire 100 (shapes) + 100 (groups) + 1 (layer) + 1 (stage) = 202 draw events.  That's a lot of work for the browser.  Now, only one event will be fired at the layer level
@@ -14,7 +15,6 @@
   * Pending
       * Kinetic.Text() with no config throws exception
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
-      * new filters by ippo615 https://github.com/ippo615
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * text defaults are pretty terrible.  Should default to black color, etc.
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
