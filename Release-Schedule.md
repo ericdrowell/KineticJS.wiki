@@ -9,16 +9,13 @@
       * getVisible returns the visible attr.  isVisible determines if the node is visible by taking ancestors into account
       * getListening returns the listening attr.  isListening determins if the node is listening by taking ancestors into account
       * deprecated the clipFunc attr in favor of clip, which has a rectangular perimeter
-   * Pending
-      * Kinetic.Text() with no config throws exception
-
 
 ## 4.6.1 Late September
   * Pending
+      * Kinetic.Text() with no config throws exception
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * new filters by ippo615 https://github.com/ippo615
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
-      * getVisible should return visible attr, isVisible should return calculated value
       * text defaults are pretty terrible.  Should default to black color, etc.
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
