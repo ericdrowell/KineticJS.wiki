@@ -1,4 +1,17 @@
-## 4.5.5 July 28 2013 (Current)
+## 4.6.0 Aug 12 2013 (Current)
+   * New Features
+      * new clip attr, and the following new methods, setClip(), setClipX(), setClipY(), setClipWidth(), setClipHeight(), getClilp(), getClipX(), getClipY(), getClipWidth(), getClipHeight()
+      * layer.clear() can now accept a clipping region.  Coupled with using the clearBeforeDraw: false flag, this enables you to manually clear areas of a layer before each redraw to fine tune performance.
+      * new Edge, Emboss, Colorize, ShiftHue, UnsharpMask, and SoftBlur filters.  (Thank you [ippo615](https://github.com/ippo615)!)
+   * Enhancements
+      * Now using an internal caching system for all expensive operations.  This has increased rendering performance by about **18%**
+      * in an effort to improve performance, draw events no longer bubble.  Now only layers fire draw events.  For example, lets say you have 100 shapes, each inside of a group, and you redraw the layer.  This would fire 100 (shapes) + 100 (groups) + 1 (layer) + 1 (stage) = 202 draw events.  That's a lot of work for the browser.  Now, only one event will be fired at the layer level
+      * new image cropping methods.  getCrop(), getCropX(), getCropY(), getCropWidth(), getCropHeight(), setCrop(), setCropX(), setCropY(), setCropWidth(), and setCropHeight()
+      * getVisible returns the visible attr.  isVisible determines if the node is visible by taking ancestors into account
+      * getListening returns the listening attr.  isListening determins if the node is listening by taking ancestors into account
+      * deprecated the clipFunc attr in favor of clip, which has a rectangular perimeter
+
+## 4.5.5 July 28 2013
    * New Features
       * new stage.batchDraw() method
       * new addPoint() method for lines, splines, blobs, and polygons.  This enables you to quickly add a point to the points array without swapping out the entire array.
