@@ -33,6 +33,7 @@
 
 ## Eventually
    * Pending
+      * need to rework opacity mechanism.  if you have two shapes layered on top of eachother inside of a layer, and you set the layer opacity to 0.5, you'll be able to see the bottom shape below the top shape, because 0.5 was applied to each shape individually.  This is incorrect.
       * investigation: is stage event delegation the best it can be?  it's not consistent with other nodes, but it does make it easy to bind events to the content element.  should it be stage.getContent().on() instead?
       * need a full build, core build, filters build, shapes build, and plugins build
       * ability to tween multiple nodes with a single tween to ensure that the nodes are tweened together
