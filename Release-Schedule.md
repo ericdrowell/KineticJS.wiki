@@ -1,5 +1,7 @@
 ## 4.6.1 Late September
-  * Pending
+   * Bug Fixes
+      * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
+   * Pending
       * Kinetic.Text() with no config throws exception
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
