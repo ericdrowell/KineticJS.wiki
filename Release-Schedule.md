@@ -20,6 +20,7 @@
 
 ## 4.6.2 Late October
   * Pending
+      * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
       * need a public node.setTransform() method, and possibly also a node.setAbsoluteTransform() method https://github.com/ericdrowell/KineticJS/pull/566
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
