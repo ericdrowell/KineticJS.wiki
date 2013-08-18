@@ -2,6 +2,7 @@
    * Bug Fixes
       * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
    * Pending
+      * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
       * add enableStrokeScale docs to shape config, and other related attrs
       * Kinetic.Text() with no config throws exception
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
