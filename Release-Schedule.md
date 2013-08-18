@@ -77,7 +77,7 @@
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
       * right and middle click should not trigger drag and drop
       * make all appropriate methods chainable
-      * off() with no param should remove all listeners
+      * off() with no param should remove all listeners https://github.com/ericdrowell/KineticJS/issues/229
       * investigate Sprite image hit region using an image source with transparent pixels
       * investigate true collision detection.  Lots of people need this
       * accelerated canvas support / CocoonJS https://github.com/ericdrowell/KineticJS/issues/225
