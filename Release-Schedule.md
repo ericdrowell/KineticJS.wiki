@@ -2,6 +2,7 @@
    * Bug Fixes
       * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
    * Pending
+      * getAbsolutePosition produces the wrong cached result with shape has an offset https://github.com/ericdrowell/KineticJS/issues/577
       * dash array issues https://github.com/ericdrowell/KineticJS/issues/569 - probably need to update dash array logic in Canvas class
       * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
       * add return info to every method that returns something (docs)
