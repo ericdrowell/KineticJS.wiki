@@ -12,18 +12,18 @@
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * text defaults are pretty terrible.  Should default to black color, etc.
       * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
-      * remove animation._handleAnimation.  make sure only one RAF is active at a time.
-      * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
-      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
-      * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
       * pixel ratio + clipping function is broken: http://stackoverflow.com/questions/17077427/scaling-issue-with-custom-clipfunc-on-retina-kineticjs/17091875#17091875
-      * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
 
 ## 4.6.2 Late October
   * Pending
+      * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
+      * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
+      * remove animation._handleAnimation.  make sure only one RAF is active at a time.
+      * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
+      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
       * need a public node.setTransform() method, and possibly also a node.setAbsoluteTransform() method https://github.com/ericdrowell/KineticJS/pull/566
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
