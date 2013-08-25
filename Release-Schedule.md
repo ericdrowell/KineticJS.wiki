@@ -1,9 +1,10 @@
 ## 4.6.1 Late September
    * Bug Fixes
       * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
+      * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels (Thanks Andrew!)
+      * calling getAbsolutePosition() no longer affects the node's relative position.  This was a regression bug introduced in v4.6.0
    * Pending
       * link to http://codepen.io/GreenSock/pen/9b88a17e04e8d29ee6fb22ae0af37085
-      * getAbsolutePosition produces the wrong cached result with shape has an offset https://github.com/ericdrowell/KineticJS/issues/577
       * dash array issues https://github.com/ericdrowell/KineticJS/issues/569 - probably need to update dash array logic in Canvas class
       * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
       * add return info to every method that returns something (docs)
@@ -12,7 +13,6 @@
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * text defaults are pretty terrible.  Should default to black color, etc.
-      * brighten filter tween causes opacity https://github.com/ericdrowell/KineticJS/issues/462#issuecomment-18667837
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
