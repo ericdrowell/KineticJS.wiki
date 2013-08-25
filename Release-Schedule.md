@@ -1,7 +1,7 @@
 ## 4.6.1 Late September
    * Bug Fixes
       * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
-      * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels (Thanks Andrew!)
+      * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels (Thanks [Andrew](https://github.com/ippo615)!)
       * calling getAbsolutePosition() no longer affects the node's relative position.  This was a regression bug introduced in v4.6.0
    * Pending
       * link to http://codepen.io/GreenSock/pen/9b88a17e04e8d29ee6fb22ae0af37085
