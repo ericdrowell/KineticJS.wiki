@@ -5,6 +5,7 @@
       * calling getAbsolutePosition() no longer affects the node's relative position.  This was a regression bug introduced in v4.6.0
       * clipping regions now work correctly when the device pixel ratio != 1 (Thanks for the help [Mark](https://github.com/Riball)!)
    * Pending
+      * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * link to http://codepen.io/GreenSock/pen/9b88a17e04e8d29ee6fb22ae0af37085
       * dash array issues https://github.com/ericdrowell/KineticJS/issues/569 - probably need to update dash array logic in Canvas class
       * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
