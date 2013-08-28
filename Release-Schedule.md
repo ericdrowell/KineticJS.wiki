@@ -1,9 +1,10 @@
 ## 4.6.1 Late September
    * Bug Fixes
       * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
-      * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels (Thanks [Andrew](https://github.com/ippo615)!)
+      * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels.  Thanks [Andrew](https://github.com/ippo615)!
       * calling getAbsolutePosition() no longer affects the node's relative position.  This was a regression bug introduced in v4.6.0
-      * clipping regions now work correctly when the device pixel ratio != 1 (Thanks for the help [Mark](https://github.com/Riball)!)
+      * clipping regions now work correctly when the device pixel ratio != 1.  Thanks for the help [Mark](https://github.com/Riball)!
+      * fixed wrong condition to detect whether look for a new path segment if an arc is used within the path.  Thanks [therth](https://github.com/therth)!
    * Pending
       * improve text.getHeight() docs https://github.com/ericdrowell/KineticJS/issues/586#issuecomment-23384259
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
