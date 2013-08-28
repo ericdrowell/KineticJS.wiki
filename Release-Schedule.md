@@ -11,7 +11,6 @@
       * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
       * add return info to every method that returns something (docs)
       * add enableStrokeScale docs to shape config, and other related attrs
-      * pixel ratio + clipping function is broken: http://stackoverflow.com/questions/17077427/scaling-issue-with-custom-clipfunc-on-retina-kineticjs/17091875#17091875
 
 ## 4.6.2 Late October
   * Pending
