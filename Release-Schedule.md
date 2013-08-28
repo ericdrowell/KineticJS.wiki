@@ -5,23 +5,23 @@
       * calling getAbsolutePosition() no longer affects the node's relative position.  This was a regression bug introduced in v4.6.0
       * clipping regions now work correctly when the device pixel ratio != 1 (Thanks for the help [Mark](https://github.com/Riball)!)
    * Pending
+      * improve text.getHeight() docs https://github.com/ericdrowell/KineticJS/issues/586#issuecomment-23384259
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
-      * link to http://codepen.io/GreenSock/pen/9b88a17e04e8d29ee6fb22ae0af37085
       * dash array issues https://github.com/ericdrowell/KineticJS/issues/569 - probably need to update dash array logic in Canvas class
       * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
       * add return info to every method that returns something (docs)
       * add enableStrokeScale docs to shape config, and other related attrs
+      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
+      * pixel ratio + clipping function is broken: http://stackoverflow.com/questions/17077427/scaling-issue-with-custom-clipfunc-on-retina-kineticjs/17091875#17091875
+
+## 4.6.2 Late October
+  * Pending
       * Kinetic.Text() with no config throws exception
       * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * text defaults are pretty terrible.  Should default to black color, etc.
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
-      * pixel ratio seems to be causing problems on mobile when setting stage width and height http://stackoverflow.com/questions/15682589/kineticjs-on-mobile-setting-2-different-width-and-sizes pixel ratio also seems to break on Samsung galaxy Android device.  Scene is scaled incorrectly.
-      * pixel ratio + clipping function is broken: http://stackoverflow.com/questions/17077427/scaling-issue-with-custom-clipfunc-on-retina-kineticjs/17091875#17091875
-
-## 4.6.2 Late October
-  * Pending
       * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
