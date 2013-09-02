@@ -4,6 +4,7 @@
       * canvas.fill(shape) changed to context.fillShape(shape)
       * canvas.stroke(shape) changed to context.strokeShape(shape)
       * canvas.fillStroke(shape) changed to context.fillStrokeShape(shape)
+      * when creating custom shapes, it's no longer necessary to use canvas.getContext().  The Kinetic.Context object is passed directly into the draw function.
    * New Features
       * if you set the Kinetic.enableTrace flag to true, you'll have access to a new context trace, which records every context method execution and property setter.  This is very useful if you plan on writing unit tests for custom shapes.  You can access the trace string with context.getTrace(), or you can access the trace array directly via context.traceArr
    * Bug Fixes
