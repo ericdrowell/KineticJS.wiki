@@ -1,4 +1,11 @@
 ## 4.6.1 Late September
+   * API Changes
+      * Split the Canvas class into Canvas and Context.  Canvas is now a complete wrapper around the HTML5 canvas element, and Context is a complete wrapper around the HTML5 canvas context.  Shape draw functons are now passed a Kinetic.Context which is used for all rendering.
+      * canvas.fill(shape) changed to context.fillShape(shape)
+      * canvas.stroke(shape) changed to context.strokeShape(shape)
+      * canvas.fillStroke(shape) changed to context.fillStrokeShape(shape)
+   * New Features
+      * if you set the Kinetic.enableTrace flag to true, you'll have access to a new context trace, which records every context method execution and property setter.  This is very useful if you plan on writing unit tests for custom shapes.  You can access the trace string with context.getTrace(), or you can access the trace array directly via context.traceArr
    * Bug Fixes
       * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
       * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels.  Thanks [Andrew](https://github.com/ippo615)!
