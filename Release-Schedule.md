@@ -1,4 +1,4 @@
-## 4.6.1 Late September
+## 4.7.0 Mid September
    * API Changes
       * Split the Canvas class into Canvas and Context.  Canvas is now a complete wrapper around the HTML5 canvas element, and Context is a complete wrapper around the HTML5 canvas context.  Shape draw functons are now passed a Kinetic.Context which is used for all rendering.
       * canvas.fill(shape) changed to context.fillShape(shape)
@@ -21,7 +21,7 @@
       * add return info to every method that returns something (docs)
       * add enableStrokeScale docs to shape config, and other related attrs
 
-## 4.6.2 Late October
+## 4.7.1 Late October
   * Pending
       * Kinetic.Text() with no config throws exception
       * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
