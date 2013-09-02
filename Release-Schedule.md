@@ -16,7 +16,7 @@
 ## 4.6.2 Late October
   * Pending
       * Kinetic.Text() with no config throws exception
-      * reinvestigate shadow application logic.  Do we really need to call _fill twice?  can we draw a solid transparent shape to create the shadow?
+      * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * text defaults are pretty terrible.  Should default to black color, etc.
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
