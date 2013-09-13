@@ -14,6 +14,7 @@
       * clipping regions now work correctly when the device pixel ratio != 1.  Thanks for the help [Mark](https://github.com/Riball)!
       * fixed wrong condition to detect whether look for a new path segment if an arc is used within the path.  Thanks [therth](https://github.com/therth)!
    * Pending
+      * disable pixel ratio for FF
       * just go ahead and render the hit graph on each animation frame if listening = true.
       * improve text.getHeight() docs https://github.com/ericdrowell/KineticJS/issues/586#issuecomment-23384259
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
