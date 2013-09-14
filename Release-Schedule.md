@@ -17,7 +17,7 @@
       * fixed wrong condition to detect whether look for a new path segment if an arc is used within the path.  Thanks [therth](https://github.com/therth)!
    * Pending
       * improve text.getHeight() docs https://github.com/ericdrowell/KineticJS/issues/586#issuecomment-23384259
-      * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
+      
       * dash array issues https://github.com/ericdrowell/KineticJS/issues/569 - probably need to update dash array logic in Canvas class
       * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
       * add return info to every method that returns something (docs)
@@ -26,6 +26,7 @@
 ## 4.7.1 Late October
   * Pending
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
+      * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * Kinetic.Text() with no config throws exception
       * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
