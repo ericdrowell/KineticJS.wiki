@@ -7,7 +7,7 @@
       * when creating custom shapes, it's no longer necessary to use canvas.getContext().  The Kinetic.Context object is passed directly into the draw function.
    * New Features
       * if you set the Kinetic.enableTrace flag to true, you'll have access to a new context trace, which records every context method execution and property setter.  This is very useful if you plan on writing unit tests for custom shapes.  You can access the trace string with context.getTrace(), or you can access the trace array directly via context.traceArr
-     * you can now override the device pixel ratio by setting Kinetic.pixelRatio to a numeric value, such as 1 or 2
+      * you can now override the device pixel ratio by setting Kinetic.pixelRatio to a numeric value, such as 1 or 2
    * Bug Fixes
       * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
       * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels.  Thanks [Andrew](https://github.com/ippo615)!
