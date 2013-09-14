@@ -17,7 +17,6 @@
       * fixed wrong condition to detect whether look for a new path segment if an arc is used within the path.  Thanks [therth](https://github.com/therth)!
    * Pending
       * improve text.getHeight() docs https://github.com/ericdrowell/KineticJS/issues/586#issuecomment-23384259
-      
       * dash array issues https://github.com/ericdrowell/KineticJS/issues/569 - probably need to update dash array logic in Canvas class
       * remove clipFunc from container config docs.  add clip, clipx, clipy, etc.
       * add return info to every method that returns something (docs)
