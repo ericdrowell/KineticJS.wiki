@@ -31,29 +31,25 @@
       * text defaults are pretty terrible.  Should default to black color, etc.
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
-      * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
-      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
       * need a public node.setTransform() method, and possibly also a node.setAbsoluteTransform() method https://github.com/ericdrowell/KineticJS/pull/566
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
-      * store array for ids https://github.com/ericdrowell/KineticJS/issues/375
+      * an array for ids or not? https://github.com/ericdrowell/KineticJS/issues/375
       * drag and drop + moveTo https://github.com/ericdrowell/KineticJS/issues/122
       * applying filters to a resized image has the wrong result https://github.com/ericdrowell/KineticJS/pull/157
       * toDataURL generates black background for jpg mimetype (this was fixed before).  Moved the manual tests to unit tests.  Will need to update these tests as well
       * moveTo() needs to reassign animation nodes
       * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
       * destroy() needs to also remove event handlers etc.
-      * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
-      * event object continues to bubble past the canvas when cancelBubble = true
-      * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
-      * JS error when dragging from one stage into another stage
 
 ## Eventually
    * Pending
+      * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
+      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * consider enabling an array of nodes for a tween.  It would be interesting to be able to tween the same properties of multiple nodes with a single tween.
       * need to rework opacity mechanism.  if you have two shapes layered on top of eachother inside of a layer, and you set the layer opacity to 0.5, you'll be able to see the bottom shape below the top shape, because 0.5 was applied to each shape individually.  This is incorrect.
       * investigation: is stage event delegation the best it can be?  it's not consistent with other nodes, but it does make it easy to bind events to the content element.  should it be stage.getContent().on() instead?
@@ -63,6 +59,10 @@
       * Brighten filter should auto round inputs.  The range should be -1 to 1
       * tween setAttr, removeAttr, setDuration, setEasing, etc.
       * tween color stops
+      * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
+      * event object continues to bubble past the canvas when cancelBubble = true
+      * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
+      * JS error when dragging from one stage into another stage
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
       * would be cool if the custom hit region could use Kinetic.Shapes so you don't have to simulate them.  
         example use case: draw a line that's 1 px thick, but draw a hit graph thats 5px thick 
