@@ -21,7 +21,7 @@
       * add return info to every method that returns something (docs)
       * add enableStrokeScale docs to shape config, and other related attrs
 
-## 4.7.1 Late October
+## 4.7.1 Early November
   * Pending
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
