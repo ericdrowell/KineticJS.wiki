@@ -28,6 +28,7 @@
 
 ## 4.7.2 Late November
   * Pending
+      * replace Sprite afterFrame with fire('frameChange');
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * text defaults are pretty terrible.  Should default to black color, etc.
@@ -35,7 +36,7 @@
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
-      * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
+      * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the image width and height is defaulted to the original image width and height
       * need a public node.setTransform() method, and possibly also a node.setAbsoluteTransform() method https://github.com/ericdrowell/KineticJS/pull/566
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
