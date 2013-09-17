@@ -7,6 +7,7 @@
       * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
+      * createImageHitRegion should hook into caching system
 
 ## 4.7.2 Late November
   * Pending
