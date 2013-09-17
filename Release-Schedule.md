@@ -16,7 +16,7 @@
       * pixel ratio adjustments now work correctly in Firefox
       * fixed wrong condition to detect whether look for a new path segment if an arc is used within the path.  Thanks [therth](https://github.com/therth)!
 
-## 4.7.1 Early November
+## 4.7.1 Late October
   * Pending
       * new stage.on('contentClick') and other mouse events to hook into dom events
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
@@ -31,6 +31,9 @@
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the iamge width and height is defaulted to the original image width and height
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
+
+## 4.7.2 Late November
+  * Pending
       * need a public node.setTransform() method, and possibly also a node.setAbsoluteTransform() method https://github.com/ericdrowell/KineticJS/pull/566
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
       * enable multiple names per node https://github.com/ericdrowell/KineticJS/issues/375
