@@ -1,6 +1,7 @@
 ## 4.7.1 Late October
   * Pending
       * investigate out of sync tween behavior of clown lab
+      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * clone should not copy over id.  create an attr blacklist map
       * new stage.on('contentClick') and other mouse events to hook into dom events
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
