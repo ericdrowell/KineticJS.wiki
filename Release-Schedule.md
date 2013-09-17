@@ -18,10 +18,10 @@
 
 ## 4.7.1 Early November
   * Pending
+      * new stage.on('contentClick') and other mouse events to hook into dom events
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
-      * Kinetic.Text() with no config throws exception
       * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * text defaults are pretty terrible.  Should default to black color, etc.
@@ -44,11 +44,11 @@
 
 ## Eventually
    * Pending
+      * Kinetic.Text() with no config throws exception
       * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
       * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * consider enabling an array of nodes for a tween.  It would be interesting to be able to tween the same properties of multiple nodes with a single tween.
       * need to rework opacity mechanism.  if you have two shapes layered on top of eachother inside of a layer, and you set the layer opacity to 0.5, you'll be able to see the bottom shape below the top shape, because 0.5 was applied to each shape individually.  This is incorrect.
-      * investigation: is stage event delegation the best it can be?  it's not consistent with other nodes, but it does make it easy to bind events to the content element.  should it be stage.getContent().on() instead?
       * need a full build, core build, filters build, shapes build, and plugins build
       * ability to tween multiple nodes with a single tween to ensure that the nodes are tweened together
       * change filterRadius to blurRadius, and filterBrightness to brightness.
