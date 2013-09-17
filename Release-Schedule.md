@@ -1,21 +1,3 @@
-## 4.7.0 Mid September
-   * API Changes
-      * Split the Canvas class into Canvas and Context.  Canvas is now a complete wrapper around the HTML5 canvas element, and Context is a complete wrapper around the HTML5 canvas context.  Shape draw functons are now passed a Kinetic.Context which is used for all rendering.
-      * canvas.fill(shape) changed to context.fillShape(shape)
-      * canvas.stroke(shape) changed to context.strokeShape(shape)
-      * canvas.fillStroke(shape) changed to context.fillStrokeShape(shape)
-      * when creating custom shapes, it's no longer necessary to use canvas.getContext().  The Kinetic.Context object is passed directly into the draw function.
-   * New Features
-      * if you set the Kinetic.enableTrace flag to true, you'll have access to a new context trace, which records every context method execution and property setter.  This is very useful if you plan on writing unit tests for custom shapes.  You can access the trace string with context.getTrace(), or you can access the trace array directly via context.traceArr
-      * you can now override the device pixel ratio by setting Kinetic.pixelRatio to a numeric value, such as 1 or 2
-   * Bug Fixes
-      * mouseout event now fires before mousemove (Thanks [Elliot](https://github.com/ElliotChong)!)
-      * Applying filters to PNG images with semi-transparent pixels multiple times no longer dilutes the transparent pixels.  Thanks [Andrew](https://github.com/ippo615)!
-      * calling getAbsolutePosition() no longer affects the node's relative position.  This was a regression bug introduced in v4.6.0
-      * clipping regions now work correctly when the device pixel ratio != 1.  Thanks for the help [Mark](https://github.com/Riball)!
-      * pixel ratio adjustments now work correctly in Firefox
-      * fixed wrong condition to detect whether look for a new path segment if an arc is used within the path.  Thanks [therth](https://github.com/therth)!
-
 ## 4.7.1 Late October
   * Pending
       * investigate out of sync tween behavior of clown lab
