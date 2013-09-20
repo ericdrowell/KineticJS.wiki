@@ -1,11 +1,12 @@
 ## 4.7.1 Late October
    * API changes
       * deprecated get() method.  added find().  The change is backwards compatable.
+   * Enhancements
+      * new stage content events that can be used to bind events to the content dom node without using a library like jQuery.  These include contentMousedown, contentMouseup, contentMousemove, contentMouseout, contentMouseover, contentClick, and contentDblclick, contentTouchstart, contentTouchend, contentTouchmove, contentTap, and contentDbltap.
    * Pending
       * investigate out of sync tween behavior of clown lab
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * need to support id arrays for clone use case.
-      * new stage.on('contentClick') and other mouse events to hook into dom events
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
       * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
