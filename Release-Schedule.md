@@ -1,6 +1,7 @@
 ## 4.7.1 Late October
-  * Pending
-      * deprecate .get().  replace with find()
+   * API changes
+      * deprecated get() method.  added find().  The change is backwards compatable.
+   * Pending
       * investigate out of sync tween behavior of clown lab
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * clone should not copy over id.  create an attr blacklist map
