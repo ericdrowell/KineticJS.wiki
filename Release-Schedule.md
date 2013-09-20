@@ -4,7 +4,7 @@
    * Pending
       * investigate out of sync tween behavior of clown lab
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
-      * clone should not copy over id.  create an attr blacklist map
+      * need to support id arrays for clone use case.
       * new stage.on('contentClick') and other mouse events to hook into dom events
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
       * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
