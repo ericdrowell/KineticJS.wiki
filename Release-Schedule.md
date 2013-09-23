@@ -3,6 +3,8 @@
       * deprecated get() method.  added find().  The change is backwards compatable.
    * Enhancements
       * new stage content events that can be used to bind events to the content dom node without using a library like jQuery.  These include contentMousedown, contentMouseup, contentMousemove, contentMouseout, contentMouseover, contentClick, and contentDblclick, contentTouchstart, contentTouchend, contentTouchmove, contentTap, and contentDbltap.
+   * Bug Fixes
+      * TextPath shapes are no longer offset when draw() is triggered multiple times
    * Pending
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
