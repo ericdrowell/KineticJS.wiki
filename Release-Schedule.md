@@ -3,7 +3,7 @@
       * deprecated get() method.  added find().  The change is backwards compatable.
    * Enhancements
       * new stage content events that can be used to bind events to the content dom node without using a library like jQuery.  These include contentMousedown, contentMouseup, contentMousemove, contentMouseout, contentMouseover, contentClick, and contentDblclick, contentTouchstart, contentTouchend, contentTouchmove, contentTap, and contentDbltap.
-     * layer.clear() now also clears the hit graph (this mirrors draw() which draws both the scene and hit graph)
+      * layer.clear() now also clears the hit graph (this mirrors draw() which draws both the scene and hit graph)
    * Bug Fixes
       * layer.clear() now correctly clears the layer
       * TextPath shapes are no longer offset when draw() is triggered multiple times
