@@ -1,10 +1,14 @@
-## 4.7.1 Late October
+## 4.7.1 Sep 23 2013
    * API changes
       * deprecated get() method.  added find().  The change is backwards compatable.
    * Enhancements
       * new stage content events that can be used to bind events to the content dom node without using a library like jQuery.  These include contentMousedown, contentMouseup, contentMousemove, contentMouseout, contentMouseover, contentClick, and contentDblclick, contentTouchstart, contentTouchend, contentTouchmove, contentTap, and contentDbltap.
+     * layer.clear() now also clears the hit graph (this mirrors draw() which draws both the scene and hit graph)
    * Bug Fixes
+      * layer.clear() now correctly clears the layer
       * TextPath shapes are no longer offset when draw() is triggered multiple times
+
+## 4.7.2 Late October
    * Pending
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
@@ -15,7 +19,7 @@
       * need to support id arrays for clone use case.
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
 
-## 4.7.2 Late November
+## 4.7.3 Late November
   * Pending
       * replace Sprite afterFrame with fire('frameChange');
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
