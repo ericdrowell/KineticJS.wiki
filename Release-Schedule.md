@@ -1,6 +1,8 @@
 ## 4.7.2 Early October
    * Bug Fixes
       * mouse and touch events now work correctly with Sprites
+   * Pending
+      * Bower support
 
 ## 4.7.3 Early November
    * Pending
