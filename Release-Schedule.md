@@ -4,6 +4,7 @@
    * Pending
       * stage is no longer draggable
       * Bower support
+      * JS error thrown in regards to setMousePosition https://github.com/ericdrowell/KineticJS/issues/606
 
 ## 4.7.3 Early November
    * Pending
