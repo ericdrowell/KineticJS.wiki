@@ -1,4 +1,8 @@
-## 4.7.2 Late October
+## 4.7.2 Early October
+   * Bug Fixes
+      * mouse and touch events now work correctly with Sprites
+
+## 4.7.3 Early November
    * Pending
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
@@ -9,7 +13,7 @@
       * need to support id arrays for clone use case.
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
 
-## 4.7.3 Late November
+## 4.7.4 Late November
   * Pending
       * replace Sprite afterFrame with fire('frameChange');
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
