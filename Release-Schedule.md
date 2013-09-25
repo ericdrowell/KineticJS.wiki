@@ -1,10 +1,10 @@
 ## 4.7.2 Early October
    * Bug Fixes
       * mouse and touch events now work correctly with Sprites
+      * Newer versions of Chrome no longer throw warnings about layerX/layerY deprecation
    * Pending
       * stage is no longer draggable
       * Bower support
-      * JS error thrown in regards to setMousePosition https://github.com/ericdrowell/KineticJS/issues/606
 
 ## 4.7.3 Early November
    * Pending
