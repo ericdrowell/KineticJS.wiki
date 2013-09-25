@@ -2,6 +2,7 @@
    * Bug Fixes
       * mouse and touch events now work correctly with Sprites
    * Pending
+      * stage is no longer draggable
       * Bower support
 
 ## 4.7.3 Early November
