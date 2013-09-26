@@ -2,6 +2,7 @@
    * Bug Fixes
       * mouse and touch events now work correctly with Sprites
       * Newer versions of Chrome no longer throw warnings about layerX/layerY deprecation
+      * Line and Spline shadows no longer affect the stroke opacity
    * Pending
       * stage is no longer draggable
       * Bower support
