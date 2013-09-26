@@ -5,10 +5,11 @@
       * Line and Spline shadows no longer affect the stroke opacity
    * Pending
       * stage is no longer draggable
-      * Bower support
+      
 
 ## 4.7.3 Early November
    * Pending
+      * Bower support
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * shadow logic needs to be redone.  shapes with fill and stroke don't get shadows applied correctly.  I'm using a double rendering logic which isn't performant, and causes jagged edges.  If shadows are being used, we need to convert the shape into an image, draw it, and apply a shadow.  This will require synchronous toImage
