@@ -3,11 +3,9 @@
       * mouse and touch events now work correctly with Sprites
       * Newer versions of Chrome no longer throw warnings about layerX/layerY deprecation
       * Line and Spline shadows no longer affect the stroke opacity
+      * Stage drag and drop is now working correctly
    * Enhancements
       * shadow logic was rewritten.  Shadows are now applied to both the fill and stroke, not one or the other.  Shape and shadow opacities now work well together.  Shadow logic has been removed from the shape classes.
-   * Pending
-      * stage is no longer draggable
-      
 
 ## 4.7.3 Early November
    * Pending
