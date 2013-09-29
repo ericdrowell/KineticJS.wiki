@@ -6,6 +6,7 @@
       * Stage drag and drop is now working correctly
    * Enhancements
       * shadow logic was rewritten.  Shadows are now applied to both the fill and stroke, not one or the other.  Shape and shadow opacities now work well together.  Shadow logic has been removed from the shape classes.
+      * fill and stroke opacity are now applied together.  This is an issue with the native canvas API.  When a shape has both a fill and stroke, and also an opacity, the shape is first drawn onto a buffer canvas, and then copied over to the scene canvas with an opacity applied.
 
 ## 4.7.3 Early November
    * Pending
