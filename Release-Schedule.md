@@ -4,6 +4,7 @@
       * Newer versions of Chrome no longer throw warnings about layerX/layerY deprecation
       * Line and Spline shadows no longer affect the stroke opacity
       * Stage drag and drop is now working correctly
+      * Filtering cropped images now works correctly.  Thanks [Eduplus](https://github.com/eduplus) and [Andrew](https://github.com/ippo615)!
    * Enhancements
       * shadow logic was rewritten.  Shadows are now applied to both the fill and stroke, not one or the other.  Shape and shadow opacities now work well together.  Shadow logic has been removed from the shape classes.
       * fill and stroke opacity are now applied together.  This is an issue with the native canvas API.  When a shape has both a fill and stroke, and also an opacity, the shape is first drawn onto a buffer canvas, and then copied over to the scene canvas with an opacity applied.
