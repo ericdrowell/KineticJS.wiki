@@ -1,6 +1,7 @@
 ## 4.7.3 Early November
    * Pending
       * Bower support
+      * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
