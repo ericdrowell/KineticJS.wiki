@@ -1,4 +1,15 @@
-## 4.7.1 Sep 23 2013 (Current)
+## 4.7.2 Sep 29 2013 (Current)
+   * Bug Fixes
+      * mouse and touch events now work correctly with Sprites
+      * Newer versions of Chrome no longer throw warnings about layerX/layerY deprecation
+      * Line and Spline shadows no longer affect the stroke opacity
+      * Stage drag and drop is now working correctly
+      * Filtering cropped images now works correctly.  Thanks [Eduplus](https://github.com/eduplus) and [Andrew](https://github.com/ippo615)!
+   * Enhancements
+      * shadow logic was rewritten.  Shadows are now applied to both the fill and stroke, not one or the other.  Shape and shadow opacities now work well together.  Shadow logic has been removed from the shape classes.
+      * fill and stroke opacity are now applied together.  This is an issue with the native canvas API.  When a shape has both a fill and stroke, and also an opacity, the shape is first drawn onto a buffer canvas, and then copied over to the scene canvas with an opacity applied.
+
+## 4.7.1 Sep 23 2013
    * API changes
       * deprecated get() method.  added find().  The change is backwards compatable.
    * Enhancements
