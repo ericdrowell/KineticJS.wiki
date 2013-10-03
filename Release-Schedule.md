@@ -1,5 +1,6 @@
 ## 4.7.3 Early November
    * Pending
+      * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * Bower support
       * if line points are undefined, you get a js error
       * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
