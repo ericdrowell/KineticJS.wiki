@@ -1,5 +1,6 @@
 ## 4.7.3 Early November
    * Pending
+      * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * Bower support
       * if line points are undefined, you get a js error
