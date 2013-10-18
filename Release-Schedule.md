@@ -1,6 +1,7 @@
 ## 4.7.3 Early November
    * Enhancements
       * Added Bower support.  Thanks [Evan](https://github.com/EvanHahn)!
+      * Added CocoonJS support.  Thanks [Mihhail ](https://github.com/mihhail-lapushkin)
       * Mouse and Touch events can now be used together during a single Kinetic session
    * Bug Fixes
       * Fixed an issue where enableShadow/disableShadow doesn't work after a shape added into the layer.  Thanks [Kun](https://github.com/kzhdev)!
