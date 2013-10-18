@@ -1,4 +1,6 @@
 ## 4.7.3 Early November
+   * Enhancements
+      * Mouse and Touch events can now be used together during a single Kinetic session
    * Bug Fixes
       * Fixed an issue where enableShadow/disableShadow doesn't work after a shape added into the layer.  Thanks [Kun](https://github.com/kzhdev)!
       * Text Path events now correctly respond to events.  Thanks [Jason](https://github.com/jfollas)!
