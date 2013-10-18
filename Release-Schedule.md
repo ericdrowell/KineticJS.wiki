@@ -1,5 +1,6 @@
 ## 4.7.3 Early November
    * Enhancements
+      * Added Bower support.  Thanks [Evan](https://github.com/EvanHahn)!
       * Mouse and Touch events can now be used together during a single Kinetic session
    * Bug Fixes
       * Fixed an issue where enableShadow/disableShadow doesn't work after a shape added into the layer.  Thanks [Kun](https://github.com/kzhdev)!
@@ -8,7 +9,6 @@
    * Pending
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
-      * Bower support
       * if line points are undefined, you get a js error
       * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
