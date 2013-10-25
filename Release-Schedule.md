@@ -19,6 +19,7 @@
 
 ## 4.7.4 Late November
   * Pending
+      * combine Line with Spline, and Polygon with Blob.  replace tension with interpolation
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * need to support id arrays for clone use case.
