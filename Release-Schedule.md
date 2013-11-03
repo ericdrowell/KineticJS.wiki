@@ -13,6 +13,9 @@
 
 ## 4.7.4 Late November
   * Pending
+      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
+      * createImageHitRegion should hook into caching system
+      * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * if line points are undefined, you get a js error
@@ -21,8 +24,6 @@
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
       * investigate out of sync tween behavior of clown lab
       * combine Line with Spline, and Polygon with Blob.  replace tension with interpolation
-      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
-      * createImageHitRegion should hook into caching system
       * need to support id arrays for clone use case.
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
       * replace Sprite afterFrame with fire('frameChange');
