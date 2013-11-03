@@ -8,8 +8,10 @@
       * Text Path events now correctly respond to events.  Thanks [Jason](https://github.com/jfollas)!
       * changing the draggable property on mouse click no longer throws a JS error.  Thanks [Kun](https://github.com/kzhdev)!
    * Pending
-      * content div element should be role=presentation
       * multiple tickets about pixel ratio issues, scaling, and drag and drop.  Need to get all of these fixed
+
+## 4.7.4 Late November
+  * Pending
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * if line points are undefined, you get a js error
@@ -17,9 +19,6 @@
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
       * investigate out of sync tween behavior of clown lab
-
-## 4.7.4 Late November
-  * Pending
       * combine Line with Spline, and Polygon with Blob.  replace tension with interpolation
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
