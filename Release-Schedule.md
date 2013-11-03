@@ -7,8 +7,9 @@
       * Fixed an issue where enableShadow/disableShadow doesn't work after a shape added into the layer.  Thanks [Kun](https://github.com/kzhdev)!
       * Text Path events now correctly respond to events.  Thanks [Jason](https://github.com/jfollas)!
       * changing the draggable property on mouse click no longer throws a JS error.  Thanks [Kun](https://github.com/kzhdev)!
-   * Pending
-      * multiple tickets about pixel ratio issues, scaling, and drag and drop.  Need to get all of these fixed
+      * fixed pixel ratio issue with createImageHitRegion()
+      * fixed pixel ratio issue with toImage()
+      * fixed pixel ratio issue with toDataURL()
 
 ## 4.7.4 Late November
   * Pending
