@@ -1,4 +1,6 @@
 ## 4.7.3 Early November
+   * API Changes
+      * getMousePosition() and getTouchPosition() have been deprecated.  Use getPointerPosition() instead which works for both desktop and mobile.
    * Enhancements
       * Added Bower support.  Thanks [Evan](https://github.com/EvanHahn)!
       * Added CocoonJS support.  Thanks [Mihhail ](https://github.com/mihhail-lapushkin)
