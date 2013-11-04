@@ -3,6 +3,7 @@
       * Added Bower support.  Thanks [Evan](https://github.com/EvanHahn)!
       * Added CocoonJS support.  Thanks [Mihhail ](https://github.com/mihhail-lapushkin)
       * Mouse and Touch events can now be used together during a single Kinetic session
+      * default text font family changed from Calibri to Arial, which is supported in all browsers.
    * Bug Fixes
       * Fixed an issue where enableShadow/disableShadow doesn't work after a shape added into the layer.  Thanks [Kun](https://github.com/kzhdev)!
       * Text Path events now correctly respond to events.  Thanks [Jason](https://github.com/jfollas)!
@@ -13,6 +14,7 @@
 
 ## 4.7.4 Late November
   * Pending
+      * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
