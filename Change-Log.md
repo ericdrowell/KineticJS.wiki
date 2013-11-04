@@ -1,4 +1,21 @@
-## 4.7.2 Sep 29 2013 (Current)
+## 4.7.3 Nov 3 2013 (Current)
+   * API Changes
+      * getMousePosition() and getTouchPosition() have been deprecated.  Use getPointerPosition() instead which works for both desktop and mobile.
+   * Enhancements
+      * Added Bower support.  Thanks [Evan](https://github.com/EvanHahn)!
+      * Added CocoonJS support.  Thanks [Mihhail ](https://github.com/mihhail-lapushkin)
+      * Mouse and Touch events can now be used together during a single Kinetic session
+      * default text font family changed from Calibri to Arial, which is supported in all browsers.
+   * Bug Fixes
+      * Fixed an issue where enableShadow/disableShadow doesn't work after a shape added into the layer.  Thanks [Kun](https://github.com/kzhdev)!
+      * Text Path events now correctly respond to events.  Thanks [Jason](https://github.com/jfollas)!
+      * changing the draggable property on mouse click no longer throws a JS error.  Thanks [Kun](https://github.com/kzhdev)!
+      * fixed pixel ratio issue with buffer canvas creation
+      * fixed pixel ratio issue with createImageHitRegion()
+      * fixed pixel ratio issue with toImage()
+      * fixed pixel ratio issue with toDataURL()
+
+## 4.7.2 Sep 29 2013
    * Bug Fixes
       * mouse and touch events now work correctly with Sprites
       * Newer versions of Chrome no longer throw warnings about layerX/layerY deprecation
