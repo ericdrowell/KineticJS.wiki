@@ -1,27 +1,31 @@
 ## 4.7.4 Late November
   * Pending
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
+      * create web worker system for expensive operations (i.e. pixel manipulations
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * if line points are undefined, you get a js error
-      * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  This algo could be a Shape method (otherwise every shape would depend on Line)
       * investigate out of sync tween behavior of clown lab
       * combine Line with Spline, and Polygon with Blob.  replace tension with interpolation
+      * replace Sprite afterFrame with fire('frameChange');
+      * remove animation._handleAnimation.  make sure only one RAF is active at a time.
+
+## 4.7.5 Late December
+  * Pending
+      * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
       * need to support id arrays for clone use case.
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
-      * replace Sprite afterFrame with fire('frameChange');
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * text defaults are pretty terrible.  Should default to black color, etc.
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
-      * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the image width and height is defaulted to the original image width and height
       * need a public node.setTransform() method, and possibly also a node.setAbsoluteTransform() method https://github.com/ericdrowell/KineticJS/pull/566
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
