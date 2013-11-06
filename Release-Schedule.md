@@ -1,4 +1,4 @@
-## 4.7.4 Late November
+## 4.8.0 Late November
   * Pending
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
@@ -14,7 +14,7 @@
       * replace Sprite afterFrame with fire('frameChange');
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
 
-## 4.7.5 Late December
+## 4.8.1 Late December
   * Pending
       * create web worker system for expensive operations (i.e. pixel manipulations
       * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
