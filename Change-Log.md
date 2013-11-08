@@ -1,4 +1,4 @@
-## 4.7.3 Nov 8 2013 (Current)
+## 4.7.4 Nov 8 2013 (Current)
    * Hot fix
       * touchend events are now working correctly
 
