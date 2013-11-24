@@ -40,6 +40,7 @@
 
 ## Eventually
    * Pending
+      * create special animation mechanism when the layer only contains sprites https://github.com/ericdrowell/KineticJS/issues/700
       * get rid of getters setters.  Just overload a single method
       * Kinetic.Text() with no config throws exception
       * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
