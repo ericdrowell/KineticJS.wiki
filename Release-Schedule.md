@@ -37,6 +37,7 @@
       * moveTo() needs to reassign animation nodes
       * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
       * destroy() needs to also remove event handlers etc.
+      * stage.clone() doesn't work correctly https://github.com/ericdrowell/KineticJS/issues/707
 
 ## Eventually
    * Pending
