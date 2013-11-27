@@ -1,5 +1,7 @@
 ## 4.8.0 Early December
-  * Pending
+   * Bug Fixes
+      * stage.setDraggable(false) no correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
+   * Pending
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
       * rewrite applyFilter method (the logic isn't very clean)
