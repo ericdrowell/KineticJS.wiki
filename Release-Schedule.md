@@ -1,5 +1,6 @@
 ## 4.8.0 Early December
   * Pending
+      * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
       * rewrite applyFilter method (the logic isn't very clean)
       * unit test for filter applied to image with set width and height https://github.com/ericdrowell/KineticJS/commit/0c38e3cf391e80195af29bc2b75e3e967748c62b
