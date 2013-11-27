@@ -1,5 +1,6 @@
 ## 4.8.0 Early December
   * Pending
+      * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior.
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
