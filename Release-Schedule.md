@@ -13,7 +13,7 @@
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * if line points are undefined, you get a js error
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
-      * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob)
+      * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
       * investigate out of sync tween behavior of clown lab
       * combine Line with Spline, and Polygon with Blob.  replace tension with interpolation
       * replace Sprite afterFrame with fire('frameChange');
