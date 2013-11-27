@@ -40,6 +40,7 @@
 
 ## Eventually
    * Pending
+      * ability to access a node's tweens.  Maybe even support tween selectors.
       * create special animation mechanism when the layer only contains sprites https://github.com/ericdrowell/KineticJS/issues/700
       * get rid of getters setters.  Just overload a single method
       * Kinetic.Text() with no config throws exception
