@@ -1,5 +1,6 @@
 ## 4.8.0 Early December
   * Pending
+      * create unit test for toJSON change https://github.com/ericdrowell/KineticJS/pull/661
       * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
