@@ -1,5 +1,7 @@
 ## 4.8.0 Early December
   * Pending
+      * rewrite applyFilter method (the logic isn't very clean)
+      * unit test for filter applied to image with set width and height https://github.com/ericdrowell/KineticJS/commit/0c38e3cf391e80195af29bc2b75e3e967748c62b
       * node.js support https://github.com/ericdrowell/KineticJS/pulls?direction=asc&page=1&sort=created&state=open
       * create unit test for toJSON change https://github.com/ericdrowell/KineticJS/pull/661
       * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
