@@ -1,6 +1,4 @@
 ## 4.8.0 Early December
-   * Enhancements
-      * shape edge anti-aliased pixel event detection now works correctly. 
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter]!(https://github.com/Moeriki)
