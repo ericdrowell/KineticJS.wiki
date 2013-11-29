@@ -1,4 +1,4 @@
-## 4.8.0 Early December
+## 4.8.0 Mid December
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
@@ -6,31 +6,31 @@
    * Pending
       * auto use listening=false if no events are bound
       * auto bypass transform matrix if not needed
-      * see if it's possible to force subscribe on events to improve performance
       * investigate _fill _stroke perf once again.  It's a major problem.  Maybe I should get rid of it entirely and just require devs to define it themselves.
-      * unit test for https://github.com/ericdrowell/KineticJS/pull/676
-      * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
       * rewrite applyFilter method (the logic isn't very clean)
-      * unit test for filter applied to image with set width and height https://github.com/ericdrowell/KineticJS/commit/0c38e3cf391e80195af29bc2b75e3e967748c62b
-      * node.js support https://github.com/ericdrowell/KineticJS/pulls?direction=asc&page=1&sort=created&state=open
-      * create unit test for toJSON change https://github.com/ericdrowell/KineticJS/pull/661
       * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
-      * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
-      * if line points are undefined, you get a js error
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
       * investigate out of sync tween behavior of clown lab
       * combine Line with Spline, and Polygon with Blob.  replace tension with interpolation
-      * replace Sprite afterFrame with fire('frameChange');
-      * remove animation._handleAnimation.  make sure only one RAF is active at a time.
 
-## 4.8.1 Mid January
+## Eventually
   * Pending
+      * see if it's possible to force subscribe on events to improve performance
+      * consider removing all instances of slice.call in order to improve performance.  require a standard param signature 
+      * unit test for https://github.com/ericdrowell/KineticJS/pull/676
+      * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
+      * unit test for filter applied to image with set width and height https://github.com/ericdrowell/KineticJS/commit/0c38e3cf391e80195af29bc2b75e3e967748c62b
+      * node.js support https://github.com/ericdrowell/KineticJS/pulls?direction=asc&page=1&sort=created&state=open
+      * create unit test for toJSON change https://github.com/ericdrowell/KineticJS/pull/661
+      * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
+      * if line points are undefined, you get a js error
+      * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * create web worker system for expensive operations (i.e. pixel manipulations
       * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
       * need to support id arrays for clone use case.
@@ -53,9 +53,6 @@
       * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
       * destroy() needs to also remove event handlers etc.
       * stage.clone() doesn't work correctly https://github.com/ericdrowell/KineticJS/issues/707
-
-## Eventually
-   * Pending
       * ability to access a node's tweens.  Maybe even support tween selectors.
       * create special animation mechanism when the layer only contains sprites https://github.com/ericdrowell/KineticJS/issues/700
       * get rid of getters setters.  Just overload a single method
