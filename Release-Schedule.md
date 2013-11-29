@@ -1,9 +1,10 @@
-## 4.8.0 Mid December
+## 5.0.0 Mid December
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
 !
    * Pending
+      * function overloading.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable()
       * auto use listening=false if no events are bound
       * auto bypass transform matrix if not needed
       * investigate _fill _stroke perf once again.  It's a major problem.  Maybe I should get rid of it entirely and just require devs to define it themselves.
