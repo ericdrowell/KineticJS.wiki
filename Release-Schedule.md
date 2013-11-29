@@ -4,6 +4,10 @@
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
 !
    * Pending
+      * auto use listening=false if no events are bound
+      * auto bypass transform matrix if not needed
+      * see if it's possible to force subscribe on events to improve performance
+      * investigate _fill _stroke perf once again.  It's a major problem.  Maybe I should get rid of it entirely and just require devs to define it themselves.
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
       * rewrite applyFilter method (the logic isn't very clean)
