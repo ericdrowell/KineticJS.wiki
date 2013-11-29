@@ -23,7 +23,7 @@
 ## Eventually
   * Pending
       * see if it's possible to force subscribe on events to improve performance
-      * consider removing all instances of slice.call in order to improve performance.  require a standard param signature 
+      * consider removing all instances of getPoint, getPoints, getXY, and getSize in order to improve performance.  require a standard param signature 
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
       * unit test for filter applied to image with set width and height https://github.com/ericdrowell/KineticJS/commit/0c38e3cf391e80195af29bc2b75e3e967748c62b
