@@ -1,9 +1,13 @@
 ## 5.0.0 Late December
+   * API changes
+      * Line, Spline, Polygon, and Blob have been combined into Line.  A spline is a line with tension.  A polygon is a line with closed=true.  A blob is a line with tension and closed=true.
+      * all multi-dimensional inputs and outputs must be object literals for performance reasons.  i.e. shape.setScale(1) will no longer work.  You need to use shape.setScale({x: 1, y: 1});  
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
 !
    * Pending
+      * support rgba with util color getter
       * function overloading.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable()
       * auto use listening=false if no events are bound
       * auto bypass transform matrix if not needed
@@ -18,7 +22,7 @@
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
       * investigate out of sync tween behavior of clown lab
-      * combine Line with Spline, and Polygon with Blob.  replace tension with interpolation
+      * replace tension with interpolation
 
 ## Eventually
   * Pending
