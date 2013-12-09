@@ -3,6 +3,7 @@
       * Line, Spline, Polygon, and Blob have been combined into Line.  A spline is a line with tension.  A polygon is a line with closed=true.  A blob is a line with tension and closed=true.
       * all multi-dimensional inputs and outputs must be object literals for performance reasons.  i.e. shape.setScale(1) will no longer work.  You need to use shape.setScale({x: 1, y: 1}); 
       * before* events have been deprecated due to performance reasons.  They were causing a performance overhead that isn't really necessary.
+      * the listening attribute can now be set to true, false, or "inherit".  The default is "inherit".  Explicitly setting a node's listening attribute to false will now disable listening, and not behave as an inherit.
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
@@ -10,8 +11,6 @@
    * Pending
       * support rgba with util color getter
       * function overloading.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable()
-      * auto use listening=false if no events are bound
-      * auto bypass transform matrix if not needed
       * investigate _fill _stroke perf once again.  It's a major problem.  Maybe I should get rid of it entirely and just require devs to define it themselves.
       * rewrite applyFilter method (the logic isn't very clean)
       * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
