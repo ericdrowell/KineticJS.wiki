@@ -4,6 +4,7 @@
       * all multi-dimensional inputs and outputs must be object literals for performance reasons.  i.e. shape.setScale(1) will no longer work.  You need to use shape.setScale({x: 1, y: 1}); 
       * before* events have been deprecated due to performance reasons.  They were causing a performance overhead that isn't really necessary.
       * the listening attribute can now be set to true, false, or "inherit".  The default is "inherit".  Explicitly setting a node's listening attribute to false will now disable listening, and not behave as an inherit.
+      * the visible attribute can now be set to true, false, or "inherit".  The default is "inherit".  Explicitly setting a node's visible attribute to false will now force the element to be hidden, and not behave as an inherit.
       * every method that does not return something now returns this
       * new layer hitGraphEnabled flag allows you to explicitly enable or disable the hit graph in order to improve drawing performance when it's not needed
       * new node ancestorTransformsEnabled attr allows you to explicitly enable or disable ancestor transforms to improve drawing performance.  This is useful if you want your app to perform as fast as possible and you don't plan on rotating or scaling containers such as the stage, layers, or groups.
