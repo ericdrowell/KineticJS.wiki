@@ -15,7 +15,6 @@
    * Pending
       * support rgba with util color getter
       * function overloading.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable()
-      * investigate _fill _stroke perf once again.  It's a major problem.  Maybe I should get rid of it entirely and just require devs to define it themselves.
       * rewrite applyFilter method (the logic isn't very clean)
       * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
