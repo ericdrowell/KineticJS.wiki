@@ -6,7 +6,8 @@
       * the listening attribute can now be set to true, false, or "inherit".  The default is "inherit".  Explicitly setting a node's listening attribute to false will now disable listening, and not behave as an inherit.
       * every method that does not return something now returns this
       * new layer hitGraphEnabled flag allows you to explicitly enable or disable the hit graph in order to improve drawing performance when it's not needed
-      * new stage nestedTransformsEnabled flag allows you to explicitly enable or disable nested transforms in order to improve drawing performance
+      * new node ancestorTransformsEnabled attr allows you to explicitly enable or disable ancestor transforms to improve drawing performance.  This is useful if you want your app to perform as fast as possible and you don't plan on rotating or scaling containers such as the stage, layers, or groups.
+      * new node transformsEnabled attr allows you to explicitly enable or disable transforms entirely to further improve drawing performance.  This is useful if you want your app to perform as fast as possible, and you don't plan on rotating or scaling your shapes.
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
