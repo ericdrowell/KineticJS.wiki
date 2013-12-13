@@ -10,7 +10,7 @@
       * new node ancestorTransformsEnabled attr allows you to explicitly enable or disable ancestor transforms to improve drawing performance.  This is useful if you want your app to perform as fast as possible and you don't plan on rotating or scaling containers such as the stage, layers, or groups.
       * new node transformsEnabled attr allows you to explicitly enable or disable transforms entirely to further improve drawing performance.  This is useful if you want your app to perform as fast as possible, and you don't plan on rotating or scaling your shapes.
 
-   *New Features
+   * New Features
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
 
    * Bug Fixes
