@@ -16,6 +16,7 @@
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
 !
    * Pending
+      * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
       * support rgba with util color getter
       * function overloading.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable()
       * rewrite applyFilter method (the logic isn't very clean)
