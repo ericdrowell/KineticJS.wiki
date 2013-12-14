@@ -1,5 +1,6 @@
-## 5.0.0 Late December
+## 5.0.0 Early January
    * API changes
+      * new overloaded getters and setters.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable().  The verbose getter and setters are still available, but developers are encouraged to use the overloaded functions.
       * Line, Spline, Polygon, and Blob have been combined into Line.  A spline is a line with tension.  A polygon is a line with closed=true.  A blob is a line with tension and closed=true.
       * all multi-dimensional inputs and outputs must be object literals for performance reasons.  i.e. shape.setScale(1) will no longer work.  You need to use shape.setScale({x: 1, y: 1}); 
       * before* events have been deprecated due to performance reasons.  They were causing a performance overhead that isn't really necessary.
@@ -11,14 +12,13 @@
       * new node transformsEnabled attr allows you to explicitly enable or disable transforms entirely to further improve drawing performance.  This is useful if you want your app to perform as fast as possible, and you don't plan on rotating or scaling your shapes.
    * New Features
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
+      * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
 !
    * Pending
-      * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
       * support rgba with util color getter
-      * function overloading.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable()
       * rewrite applyFilter method (the logic isn't very clean)
       * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
@@ -33,8 +33,8 @@
 
 ## Eventually
   * Pending
+      * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
       * see if it's possible to force subscribe on events to improve performance
-      * consider removing all instances of getPoint, getPoints, getXY, and getSize in order to improve performance.  require a standard param signature 
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
       * unit test for filter applied to image with set width and height https://github.com/ericdrowell/KineticJS/commit/0c38e3cf391e80195af29bc2b75e3e967748c62b
