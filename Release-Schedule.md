@@ -21,7 +21,6 @@
       * support rgba with util color getter
       * rewrite applyFilter method (the logic isn't very clean)
       * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
-      * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
@@ -33,6 +32,7 @@
 
 ## Eventually
   * Pending
+      * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
       * see if it's possible to force subscribe on events to improve performance
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
