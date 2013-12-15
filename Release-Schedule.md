@@ -12,6 +12,8 @@
    * New Features
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
       * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
+   * Enhancements
+      * Sprite afterFrame() method has been deprecated.  You can achieve the same functionality, with more flexibility, by listening for the index attr change.  i.e. sprite.on('indexChange', function(){...});
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
@@ -19,7 +21,6 @@
    * Pending
       * support rgba with util color getter
       * rewrite applyFilter method (the logic isn't very clean)
-      * remove sprite afterFrame.  just fire a frameChange event.  Remove function deletion behavior. https://github.com/ericdrowell/KineticJS/pull/664
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
