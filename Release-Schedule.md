@@ -13,6 +13,7 @@
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
       * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
    * Enhancements
+      * new caching mechanism.  Rather than using toImage() to create an image, and then instantiating a Kinetic.Image shape, you can how just use shape.cache().  You can also use shape.clearCache() to clear the cache.
       * Sprite afterFrame() method has been deprecated.  You can achieve the same functionality, with more flexibility, by listening for the index attr change.  i.e. sprite.on('indexChange', function(){...});
       * Star numPoints attr is defaulted to 5
    * Bug Fixes
