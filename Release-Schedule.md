@@ -20,21 +20,21 @@
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
 !
    * Pending
-      * support rgba with util color getter
       * rewrite applyFilter method (the logic isn't very clean)
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
-      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
-      * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
-      * investigate out of sync tween behavior of clown lab
-      * replace tension with interpolation
 
 ## Eventually
   * Pending
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
+      * support rgba with util color getter
+      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
+      * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
+      * investigate out of sync tween behavior of clown lab
+      * replace tension with interpolation
       * see if it's possible to force subscribe on events to improve performance
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
