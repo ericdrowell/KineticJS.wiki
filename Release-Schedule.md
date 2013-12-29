@@ -18,8 +18,8 @@
       * Star numPoints attr is defaulted to 5
    * Bug Fixes
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
-      * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)
-!
+      * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)!
+      * clipping now correctly clips the hit graph
    * Pending
       * rewrite applyFilter method (the logic isn't very clean)
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
