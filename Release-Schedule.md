@@ -9,11 +9,15 @@
       * every method that does not return something now returns this
       * new layer hitGraphEnabled flag allows you to explicitly enable or disable the hit graph in order to improve drawing performance when it's not needed
       * new node transformsEnabled attr allows you to explicitly enable or disable transforms for a particular node to greatly improve drawing performance.  This is useful if you want your app to perform as fast as possible, and you don't plan on rotating or scaling your shapes, or using nested transforms.  The transformsEnabled attr can be set to "all", "none", or "position"
+      * filters are now set with the filters() method.  The setFilter() method has been deprecated
+      * All filter APIs have changed.  Please see the documentation for new methods.
    * New Features
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
       * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
    * Enhancements
       * new caching mechanism.  Rather than using toImage() to create an image, and then instantiating a Kinetic.Image shape, you can how just use shape.cache().  You can also use shape.clearCache() to clear the cache.
+      * now anything can be filtered, not just images.  This includes shapes, groups, and even entire layers
+      * multiple filters can now be applied, in any order
       * Sprite afterFrame() method has been deprecated.  You can achieve the same functionality, with more flexibility, by listening for the index attr change.  i.e. sprite.on('indexChange', function(){...});
       * Star numPoints attr is defaulted to 5
    * Bug Fixes
