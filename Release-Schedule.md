@@ -11,6 +11,7 @@
       * new node transformsEnabled attr allows you to explicitly enable or disable transforms for a particular node to greatly improve drawing performance.  This is useful if you want your app to perform as fast as possible, and you don't plan on rotating or scaling your shapes, or using nested transforms.  The transformsEnabled attr can be set to "all", "none", or "position"
       * filters are now set with the filters() method.  The setFilter() method has been deprecated
       * All filter APIs have changed.  Please see the documentation for new methods.
+      * Node getLevel() method changed to getDepth()
    * New Features
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
       * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
