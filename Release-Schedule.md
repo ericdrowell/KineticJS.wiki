@@ -13,6 +13,7 @@
       * All filter APIs have changed.  Please see the documentation for new methods.
       * Node getLevel() method changed to getDepth()
    * New Features
+      * New filters.  KineticJS now supports Blur, Brighten, Emboss, Enhance, Grayscale, HSV, Invert, Mask, Noise, Pixelate, Posterize, RGB, Sepia, Solarize, and Threshold
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
       * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
    * Enhancements
