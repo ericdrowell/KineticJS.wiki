@@ -31,6 +31,7 @@
    * Pending
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
+
 ## Eventually
   * Pending
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
