@@ -29,13 +29,12 @@
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)!
       * clipping now correctly clips the hit graph
    * Pending
-      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * createImageHitRegion should hook into caching system
       * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
-      * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
-
 ## Eventually
   * Pending
+      * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
+      * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
       * support rgba with util color getter
