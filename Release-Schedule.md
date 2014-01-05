@@ -30,9 +30,6 @@
       * shape edge anti-aliased pixel event detection now works correctly.  Thanks [fogbrain99](https://github.com/fogbrain99) for getting this started!
       * stage.setDraggable(false) now correctly disables drag and drop for the stage.  Thanks [Dieter](https://github.com/Moeriki)!
       * clipping now correctly clips the hit graph
-   * Pending
-      * createImageHitRegion should hook into caching system
-      * imageHitRegion -> cachedHitCanvas, filterCanvas -> cachedCanvas for all nodes, not just Image.
 
 ## Eventually
   * Pending
