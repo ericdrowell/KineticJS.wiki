@@ -116,7 +116,6 @@
       * Text gradients and patterns
       * take a second look at extend() https://github.com/ericdrowell/KineticJS/pull/497
       * text vertical align (have to get this in because a lot of people need it)
-      * new Arc and Ring shape
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
       * right and middle click should not trigger drag and drop
       * make all appropriate methods chainable
