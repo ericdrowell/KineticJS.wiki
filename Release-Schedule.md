@@ -14,10 +14,12 @@
       * Node getLevel() method changed to getDepth()
       * drawFunc() changed to sceneFunc() and drawHitFunc() changed to hitFunc() for consistency.  the draw() method internally uses the sceneFunc function to render the scene graph and the hitFunc function to render the hit graph.  the drawScene() method only uses the sceneFunc function and the drawHit() method only uses the hitFunc function.
       * the offset attribute changed to center because its purpose is to define a node's center relative to its default position.  i.e. node.center({x: 10, y: 50})
+      * the Image createImageHitRegion method has been replaced with the Shape drawHitFromCache() method which works for all shapes, not just images.  In addition to giving us the ability to create more accurate hit regions for images with transparent pixels, it also allows us to create hit regions for filtered shapes.
    * New Features
       * New filters.  KineticJS now supports Blur, Brighten, Emboss, Enhance, Grayscale, HSV, Invert, Mask, Noise, Pixelate, Posterize, RGB, Sepia, Solarize, and Threshold
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
       * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
+      * You can now create hit regions for filtered shapes using drawHitFromCache()
    * Enhancements
       * new caching mechanism.  Rather than using toImage() to create an image, and then instantiating a Kinetic.Image shape, you can how just use shape.cache().  You can also use shape.clearCache() to clear the cache.
       * now anything can be filtered, not just images.  This includes shapes, groups, and even entire layers
