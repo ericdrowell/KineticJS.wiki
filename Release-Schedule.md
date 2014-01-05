@@ -12,6 +12,8 @@
       * filters are now set with the filters() method.  The setFilter() method has been deprecated
       * All filter APIs have changed.  Please see the documentation for new methods.
       * Node getLevel() method changed to getDepth()
+      * drawFunc() changed to sceneFunc() and drawHitFunc() changed to hitFunc() for consistency.  the draw() method internally uses the sceneFunc function to render the scene graph and the hitFunc function to render the hit graph.  the drawScene() method only uses the sceneFunc function and the drawHit() method only uses the hitFunc function.
+      * the offset attribute changed to center because its purpose is to define a node's center.  i.e. node.center({x: 10, y: 50})
    * New Features
       * New filters.  KineticJS now supports Blur, Brighten, Emboss, Enhance, Grayscale, HSV, Invert, Mask, Noise, Pixelate, Posterize, RGB, Sepia, Solarize, and Threshold
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
