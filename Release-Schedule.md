@@ -2,6 +2,8 @@
    * API changes
       * new overloaded getters and setters.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable().  The verbose getter and setters are still available, but developers are encouraged to use the overloaded functions.
       * Line, Spline, Polygon, and Blob have been combined into Line.  A spline is a line with tension.  A polygon is a line with closed=true.  A blob is a line with tension and closed=true.
+      * Sprite animations keys are now an array of numbers, not an array of object literals with x, y, width and height keys.  This drastically cuts down the verbosity of Sprite instantiation
+      * Sprite index attr changed to frameIndex
       * all multi-dimensional inputs and outputs must be object literals for performance reasons.  i.e. shape.setScale(1) will no longer work.  You need to use shape.setScale({x: 1, y: 1}); 
       * before* events have been deprecated due to performance reasons.  They were causing a performance overhead that isn't really necessary.
       * the listening attribute can now be set to true, false, or "inherit".  The default is "inherit".  Explicitly setting a node's listening attribute to false will now disable listening, and not behave as an inherit.
