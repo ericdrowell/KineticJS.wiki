@@ -16,7 +16,7 @@
       * the offset attribute changed to center because its purpose is to define a node's center relative to its default position.  i.e. node.center({x: 10, y: 50})
       * the Image createImageHitRegion method has been replaced with the Shape drawHitFromCache() method which works for all shapes, not just images.  In addition to giving us the ability to create more accurate hit regions for images with transparent pixels, it also allows us to create hit regions for filtered shapes.
    * New Features
-      * New filters.  KineticJS now supports Blur, Brighten, Emboss, Enhance, Grayscale, HSV, Invert, Mask, Noise, Pixelate, Posterize, RGB, Sepia, Solarize, and Threshold
+      * New filters.  KineticJS now supports Blur, Brighten, Emboss, Enhance, Grayscale, HSV, Invert, Kaleidoscope, Mask, Noise, Pixelate, Posterize, RGB, Sepia, Solarize, and Threshold
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
       * New Ring shape.  Thanks [binoculars](https://github.com/binoculars)!
       * You can now create hit regions for filtered shapes using drawHitFromCache()
