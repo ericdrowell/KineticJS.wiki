@@ -18,6 +18,7 @@
       * the offset attribute changed to center because its purpose is to define a node's center relative to its default position.  i.e. node.center({x: 10, y: 50})
       * the Image createImageHitRegion method has been replaced with the Shape drawHitFromCache() method which works for all shapes, not just images.  In addition to giving us the ability to create more accurate hit regions for images with transparent pixels, it also allows us to create hit regions for filtered shapes.
       * the color component API has changed a lot.  fillR() has changed to fillRed(), fillB() has changed to fillBlue(), etc.  The same goes for stroke and shadowColor components.  The RGB() methods have been removed because they have muddied up the API.  i.e. fillRGB(), strokeRGB(), and shadowColorRGB() have been removed.  The components are now actual attrs.  the fill attr has priority over components.  i.e. if you set fill to 'blue' but you set the fillRed and fillGreen values, the fill will resolve to blue.
+      * changed dashArray attr to dash
    * New Features
       * New filters.  KineticJS now supports Blur, Brighten, Emboss, Enhance, Grayscale, HSV, Invert, Kaleidoscope, Mask, Noise, Pixelate, Posterize, RGB, Sepia, Solarize, and Threshold
       * New Arc shape.  Thanks [binoculars](https://github.com/binoculars)!
