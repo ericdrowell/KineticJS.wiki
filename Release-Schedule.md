@@ -1,5 +1,6 @@
 ## 5.0.0 Early January
    * API changes
+      * all rotations are in degrees.  i.e. shape.rotate() is in degrees, not radians.  The shape.rotateDeg() has been deprecated
       * new overloaded getters and setters.  i.e. setDraggable(true) -> draggable(true) and getDraggable() --> draggable().  The verbose getter and setters are still available, but developers are encouraged to use the overloaded functions.
       * Line, Spline, Polygon, and Blob have been combined into Line.  A spline is a line with tension.  A polygon is a line with closed=true.  A blob is a line with tension and closed=true.
       * Sprite animations keys are now an array of numbers, not an array of object literals with x, y, width and height keys.  This drastically cuts down the verbosity of Sprite instantiation
