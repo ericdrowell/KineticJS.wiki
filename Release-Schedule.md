@@ -1,15 +1,18 @@
-## Eventually
-  * Pending
+## Late March
+   * Pending
       * consider creating new fill priority, 'rgb' and 'hsv' to handle rgb and hsv components
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
-      * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
-      * support rgba with util color getter
-      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
       * investigate out of sync tween behavior of clown lab
       * replace tension with interpolation
+
+## Eventually
+   * Pending
+      * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
+      * support rgba with util color getter
+      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * see if it's possible to force subscribe on events to improve performance
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
@@ -43,16 +46,11 @@
       * stage.clone() doesn't work correctly https://github.com/ericdrowell/KineticJS/issues/707
       * ability to access a node's tweens.  Maybe even support tween selectors.
       * create special animation mechanism when the layer only contains sprites https://github.com/ericdrowell/KineticJS/issues/700
-      * get rid of getters setters.  Just overload a single method
       * Kinetic.Text() with no config throws exception
-      * investigate 8 pixel fallback for anti-aliasing problem https://github.com/ericdrowell/KineticJS/issues/382#issuecomment-21283814
-      * anti-aliased pixels break event model when nodes are nested https://github.com/ericdrowell/KineticJS/issues/455, https://github.com/ericdrowell/KineticJS/issues/433 investigate anti-alias pixel detection.  It's an issue for some people: https://github.com/ericdrowell/KineticJS/issues/382
       * consider enabling an array of nodes for a tween.  It would be interesting to be able to tween the same properties of multiple nodes with a single tween.
       * need to rework opacity mechanism.  if you have two shapes layered on top of eachother inside of a layer, and you set the layer opacity to 0.5, you'll be able to see the bottom shape below the top shape, because 0.5 was applied to each shape individually.  This is incorrect.
       * need a full build, core build, filters build, shapes build, and plugins build
       * ability to tween multiple nodes with a single tween to ensure that the nodes are tweened together
-      * change filterRadius to blurRadius, and filterBrightness to brightness.
-      * Brighten filter should auto round inputs.  The range should be -1 to 1
       * tween setAttr, removeAttr, setDuration, setEasing, etc.
       * tween color stops
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
@@ -71,7 +69,6 @@
       * multiple tweens on the same node seems broken in the manual tests.  see 'simple tween' test
       * it appears that most browsers support drawImage(svg) which would perform much better than the Path shape.  look into this http://stackoverflow.com/questions/17581415/does-kineticjs-have-library-support-for-svg
       * possibly rethink sprite.  should it work more like tween?  play and reverse? seek? etc.
-      * change offset property to center (back compat!)
       * getWidth() getHeight() for all shapes where possible
       * auto shape caching?  requires a getWidth() and getHeight() to crop the image
       * investigate custom fonts
@@ -85,7 +82,6 @@
       * text vertical align (have to get this in because a lot of people need it)
       * latest version of FF fails sometimes with image onload, may consider using try catch - https://github.com/ericdrowell/KineticJS/issues/285
       * right and middle click should not trigger drag and drop
-      * make all appropriate methods chainable
       * off() with no param should remove all listeners https://github.com/ericdrowell/KineticJS/issues/229
       * investigate Sprite image hit region using an image source with transparent pixels
       * investigate true collision detection.  Lots of people need this
@@ -105,7 +101,6 @@
       * investigate adding stage management methods to the Kinetic namespace											
       * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
       * .add([node1, node2, node3, node4])
-      * give ability to apply opacity to stroke and fill separately.
       * MSGesture and MSPointer events for IE10
       * true multi touch
       * full screen mode
