@@ -37,6 +37,7 @@
 
 ## Eventually
   * Pending
+      * consider creating new fill priority, 'rgb' and 'hsv' to handle rgb and hsv components
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
