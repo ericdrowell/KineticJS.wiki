@@ -4,6 +4,7 @@
    * Pending
       * doc improvements https://github.com/ericdrowell/KineticJS/pull/739
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
+      * hook Bower package into grunt full build https://github.com/ericdrowell/KineticJS/issues/571#issuecomment-32154564
       * if line points are undefined, you get a js error
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * text defaults are pretty terrible.  Should default to black color, etc.
