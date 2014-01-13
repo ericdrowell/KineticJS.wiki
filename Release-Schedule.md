@@ -1,18 +1,28 @@
-## Late March
+## 5.0.1 Late Jan 2014
+   * Bug Fixes
+      * fill pattern scale now correctly defaults to 1 instead of 0
+   * Pending
+      * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
+      * if line points are undefined, you get a js error
+      * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
+      * text defaults are pretty terrible.  Should default to black color, etc.
+
+## 5.0.2 Late Mar 2014
    * Pending
       * consider creating new fill priority, 'rgb' and 'hsv' to handle rgb and hsv components
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
-      * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
       * investigate out of sync tween behavior of clown lab
       * replace tension with interpolation
+      * support rgba with util color getter
+      * new HSVcolor components
+      * fillPriority for RGB and HSV
+      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
 
 ## Eventually
    * Pending
       * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
-      * support rgba with util color getter
-      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * see if it's possible to force subscribe on events to improve performance
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
@@ -20,15 +30,12 @@
       * node.js support https://github.com/ericdrowell/KineticJS/pulls?direction=asc&page=1&sort=created&state=open
       * create unit test for toJSON change https://github.com/ericdrowell/KineticJS/pull/661
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
-      * if line points are undefined, you get a js error
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
       * create web worker system for expensive operations (i.e. pixel manipulations
       * move opacity and shadow logic from shape level to container level.  Otherwise, when applying opacity or shadows to a container level, the result is not correct
       * need to support id arrays for clone use case.
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
-      * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
-      * text defaults are pretty terrible.  Should default to black color, etc.
       * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
       * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
       * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
