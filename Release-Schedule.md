@@ -2,6 +2,7 @@
    * Bug Fixes
       * fill pattern scale now correctly defaults to 1 instead of 0
    * Pending
+      * doc improvements https://github.com/ericdrowell/KineticJS/pull/739
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * if line points are undefined, you get a js error
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
