@@ -2,6 +2,7 @@
    * Bug Fixes
       * fill pattern scale now correctly defaults to 1 instead of 0
    * Pending
+      * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * add Collection method which takes in a constructor and maps each() for all methods
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * doc improvements https://github.com/ericdrowell/KineticJS/pull/739
