@@ -2,6 +2,7 @@
    * Bug Fixes
       * fill pattern scale now correctly defaults to 1 instead of 0
    * Pending
+      * add Collection method which takes in a constructor and maps each() for all methods
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * doc improvements https://github.com/ericdrowell/KineticJS/pull/739
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
