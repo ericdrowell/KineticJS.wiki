@@ -4,6 +4,7 @@
    * Bug Fixes
       * fill pattern scale now correctly defaults to 1 instead of 0
    * Pending
+      * Firefox no longer renders black shapes when using RGB components https://github.com/ericdrowell/KineticJS/issues/755#issuecomment-32770541
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
 
