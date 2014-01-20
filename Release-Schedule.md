@@ -1,19 +1,20 @@
 ## 5.0.1 Late Jan 2014
+   * New Features
+      * all methods are now available with collections.  This means that you can now do things like layer.find('Circle').fill('green'); which will fill all of the circles inside layer with green
    * Bug Fixes
       * fill pattern scale now correctly defaults to 1 instead of 0
    * Pending
-      * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
-      * add Collection method which takes in a constructor and maps each() for all methods
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * doc improvements https://github.com/ericdrowell/KineticJS/pull/739
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * hook Bower package into grunt full build https://github.com/ericdrowell/KineticJS/issues/571#issuecomment-32154564
-      * if line points are undefined, you get a js error
-      * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
-      * text defaults are pretty terrible.  Should default to black color, etc.
 
 ## 5.0.2 Late Mar 2014
    * Pending
+      * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
+      * if line points are undefined, you get a js error
+      * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
+      * text defaults are pretty terrible.  Should default to black color, etc.
       * consider creating new fill priority, 'rgb' and 'hsv' to handle rgb and hsv components
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
