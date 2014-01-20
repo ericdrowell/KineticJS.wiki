@@ -7,7 +7,6 @@
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * doc improvements https://github.com/ericdrowell/KineticJS/pull/739
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
-      * hook Bower package into grunt full build https://github.com/ericdrowell/KineticJS/issues/571#issuecomment-32154564
 
 ## 5.0.2 Late Mar 2014
    * Pending
