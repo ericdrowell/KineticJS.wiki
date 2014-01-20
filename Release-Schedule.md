@@ -1,10 +1,11 @@
 ## 5.0.1 Late Jan 2014
    * New Features
       * all methods are now available with collections.  This means that you can now do things like layer.find('Circle').fill('green'); which will fill all of the circles inside layer with green
+      * all color components now have alpha components as well.  e.g. you can set a fill alpha separately from the stroke using fillAlpha(0.5).
    * Bug Fixes
       * fill pattern scale now correctly defaults to 1 instead of 0
+      * Firefox no longer renders black shapes when using RGB components
    * Pending
-      * Firefox no longer renders black shapes when using RGB components https://github.com/ericdrowell/KineticJS/issues/755#issuecomment-32770541
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
 
