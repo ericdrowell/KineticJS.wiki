@@ -22,7 +22,6 @@
       * replace tension with interpolation
       * support rgba with util color getter
       * new HSVcolor components
-      * fillPriority for RGB and HSV
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
 
 ## Eventually
