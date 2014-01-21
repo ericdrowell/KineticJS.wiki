@@ -5,6 +5,7 @@
    * Bug Fixes
       * fill pattern scale now correctly defaults to 1 instead of 0
       * Firefox no longer renders black shapes when using RGB components
+      * toObject() on a stage that contains an image no longer throws a JS error
 
 ## 5.0.2 Late Mar 2014
    * Pending
