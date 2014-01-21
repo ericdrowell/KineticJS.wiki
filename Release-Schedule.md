@@ -6,11 +6,11 @@
       * fill pattern scale now correctly defaults to 1 instead of 0
       * Firefox no longer renders black shapes when using RGB components
    * Pending
-      * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
 
 ## 5.0.2 Late Mar 2014
    * Pending
+      * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * if line points are undefined, you get a js error
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
