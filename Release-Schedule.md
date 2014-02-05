@@ -1,5 +1,6 @@
 ## 5.0.2 Late Mar 2014
    * Pending
+      * it's not possible to define custom filters because of the Node dependency order issue https://github.com/ericdrowell/KineticJS/issues/796#issuecomment-34138750  Need to come up with a clean way to solve this
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
