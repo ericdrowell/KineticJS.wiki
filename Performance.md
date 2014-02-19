@@ -1,0 +1,1 @@
+* KineticJS vs Fabric - http://jsperf.com/fabricjs-vs-kineticjs/10 Fabric is slightly faster because of the new StaticCanvas class.  When using regular Canvas, KineticJS is much faster.  It might be cool to create a StaticStage or StaticLayer class for Kinetic
