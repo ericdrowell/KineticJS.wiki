@@ -8,7 +8,7 @@
 
 
 ## 5.0.3 Early Apr 2014
-
+   * Pending
       * shape.size() doesn't work.  overloader is probably not hooked up.
       * it's not possible to define custom filters because of the Node dependency order issue https://github.com/ericdrowell/KineticJS/issues/796#issuecomment-34138750  Need to come up with a clean way to solve this. 
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
