@@ -1,6 +1,6 @@
 ## 5.0.2 Late Feb 2014
    * Pending
-      * Animation class needs to be redone property - I'm creating a new function on every single animation frame.  I also wonder if new Date() inaccuracies could be causing hiccups.  might try out new performance.now()
+      * Animation class needs to be redone property - I'm creating a new function on every single animation frame.  User requestAnimFrame first to reduce jitter http://www.paulirish.com/2011/requestanimationframe-for-smart-animating/.  I also wonder if new Date() inaccuracies could be causing hiccups.  might try out new performance.now()
       * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
       * create new StaticStage for ultra fast performance.  No layers, no nesting, no events.  Just pure pixel pushing.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
