@@ -1,13 +1,18 @@
-## 5.0.2 Late Mar 2014
+## 5.0.2 Late Feb 2014
    * Pending
-      * create new StaticStage for ultra fast performance.  No layers, no nesting, no events.  Just pure pixel pushing.
-      * shape.size() doesn't work.  overloader is probably not hooked up.
+      * Animation class needs to be redone property - I'm creating a new function on every single animation frame.  
       * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
+      * create new StaticStage for ultra fast performance.  No layers, no nesting, no events.  Just pure pixel pushing.
+      * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * hasShadow now works correctly after setting shadowEnabled attribute https://github.com/ericdrowell/KineticJS/issues/767
+
+
+## 5.0.3 Early Apr 2014
+
+      * shape.size() doesn't work.  overloader is probably not hooked up.
       * it's not possible to define custom filters because of the Node dependency order issue https://github.com/ericdrowell/KineticJS/issues/796#issuecomment-34138750  Need to come up with a clean way to solve this. 
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
-      * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * if line points are undefined, you get a js error
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * text defaults are pretty terrible.  Should default to black color, etc.
