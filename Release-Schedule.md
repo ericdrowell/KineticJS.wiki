@@ -1,5 +1,6 @@
 ## 5.0.2 Late Mar 2014
    * Pending
+      * create new StaticStage for ultra fast performance.  No layers, no nesting, no events.  Just pure pixel pushing.
       * shape.size() doesn't work.  overloader is probably not hooked up.
       * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
       * hasShadow now works correctly after setting shadowEnabled attribute https://github.com/ericdrowell/KineticJS/issues/767
