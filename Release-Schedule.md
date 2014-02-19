@@ -2,7 +2,7 @@
    * Enhancements
       * Animations are now much much smoother.  Made several optimizations in the Animation class.
    * Pending
-      * create new StaticStage for ultra fast performance.  No layers, no nesting, no events.  Just pure pixel pushing.
+      * create new StaticLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * hasShadow now works correctly after setting shadowEnabled attribute https://github.com/ericdrowell/KineticJS/issues/767
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
