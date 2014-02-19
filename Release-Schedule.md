@@ -1,14 +1,16 @@
 ## 5.0.2 Late Feb 2014
+   * Enhancements
+      * Animations are now much much smoother.  Made several optimizations in the Animation class.
    * Pending
-      * Animation class needs to be redone property - I'm creating a new function on every single animation frame.  User requestAnimFrame first to reduce jitter http://www.paulirish.com/2011/requestanimationframe-for-smart-animating/.  I also wonder if new Date() inaccuracies could be causing hiccups.  might try out new performance.now()
-      * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
       * create new StaticStage for ultra fast performance.  No layers, no nesting, no events.  Just pure pixel pushing.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * hasShadow now works correctly after setting shadowEnabled attribute https://github.com/ericdrowell/KineticJS/issues/767
-
+      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
+      * investigate out of sync tween behavior of clown lab
 
 ## 5.0.3 Early Apr 2014
    * Pending
+      * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
       * shape.size() doesn't work.  overloader is probably not hooked up.
       * it's not possible to define custom filters because of the Node dependency order issue https://github.com/ericdrowell/KineticJS/issues/796#issuecomment-34138750  Need to come up with a clean way to solve this. 
       * iOS image squash bug https://github.com/ericdrowell/KineticJS/pull/654#issuecomment-27648187
@@ -20,11 +22,10 @@
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
       * investigate making toImage() synchronous like filters.  Also look into stage.toDataURL
       * cornerRadius should work for Line, and all shapes.  When shapes have cornerRadius defined, it should use the Line algorithm.  Shapes dependent on this would be Rect, Wedge, Line (Spline), Polygon (Blob) close this pull request when done: https://github.com/ericdrowell/KineticJS/pull/158
-      * investigate out of sync tween behavior of clown lab
       * replace tension with interpolation
       * support rgba with util color getter
       * new HSVcolor components
-      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
+      
 
 ## Eventually
    * Pending
