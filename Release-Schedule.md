@@ -2,11 +2,13 @@
    * Enhancements
       * Animations are now much much smoother.  Made several optimizations in the Animation class.
    * Pending
+      * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * create new FastLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * hasShadow now works correctly after setting shadowEnabled attribute https://github.com/ericdrowell/KineticJS/issues/767
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * investigate out of sync tween behavior of clown lab
+      * size() doesn't work
 
 ## 5.1.2 Late Apr 2014
    * Pending
