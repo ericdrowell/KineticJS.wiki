@@ -1,14 +1,14 @@
-## 5.0.2 Late Feb 2014
+## 5.1.0 Late Mar 2014
    * Enhancements
       * Animations are now much much smoother.  Made several optimizations in the Animation class.
    * Pending
-      * create new StaticLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
+      * create new FastLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * hasShadow now works correctly after setting shadowEnabled attribute https://github.com/ericdrowell/KineticJS/issues/767
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * investigate out of sync tween behavior of clown lab
 
-## 5.0.3 Early Apr 2014
+## 5.1.2 Late Apr 2014
    * Pending
       * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
       * shape.size() doesn't work.  overloader is probably not hooked up.
@@ -26,7 +26,6 @@
       * support rgba with util color getter
       * new HSVcolor components
       
-
 ## Eventually
    * Pending
       * 3rd party plugins links.  crosshair: https://github.com/ericdrowell/KineticJS/pull/723
