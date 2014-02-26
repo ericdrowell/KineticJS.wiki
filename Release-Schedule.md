@@ -1,4 +1,6 @@
 ## 5.1.0 Late Mar 2014
+   * Bug Fixes
+      * when users have a browser zoom not equal to 100%, the stage now renders correctly
    * Enhancements
       * Animations are now much much smoother.  Made several optimizations in the Animation class.
    * Pending
