@@ -2,6 +2,7 @@
    * Enhancements
       * Animations are now much much smoother.  Made several optimizations in the Animation class.
    * Pending
+      * d&d now works correctly on older versions of Android.  touchmove and mousemove were interfering. 
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * create new FastLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
