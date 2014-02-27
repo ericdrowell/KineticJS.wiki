@@ -10,6 +10,7 @@
       * HammerJS support for KineticJS nodes.
       * Experimental NodeJS support
    * Pending
+      * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * hasShadow now works correctly after setting shadowEnabled attribute https://github.com/ericdrowell/KineticJS/issues/767
