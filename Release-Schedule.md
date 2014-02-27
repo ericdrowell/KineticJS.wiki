@@ -88,7 +88,7 @@
       * multiple tweens on the same node seems broken in the manual tests.  see 'simple tween' test
       * it appears that most browsers support drawImage(svg) which would perform much better than the Path shape.  look into this http://stackoverflow.com/questions/17581415/does-kineticjs-have-library-support-for-svg
       * possibly rethink sprite.  should it work more like tween?  play and reverse? seek? etc.
-      * getWidth() getHeight() for all shapes where possible
+      * getWidth() getHeight() for all shapes where possible (https://github.com/ericdrowell/KineticJS/issues/525)
       * auto shape caching?  requires a getWidth() and getHeight() to crop the image
       * investigate custom fonts
       * rect rounded corners can accept an array.  images should also be able to use rounded corners
