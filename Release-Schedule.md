@@ -2,9 +2,13 @@
    * Bug Fixes
       * when users have a browser zoom not equal to 100%, the stage now renders correctly
       * drag and drop on Android now works much better
+      * Fix memory leak on stage destroy
    * Enhancements
       * Animations are now much much smoother.  Made several optimizations in the Animation class.
       * improved mobile drag and drop performance
+      * Now you can change frame rate of sprite during animation
+      * HammerJS support for KineticJS nodes.
+      * Experimental NodeJS support
    * Pending
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
