@@ -125,3 +125,4 @@
       * full screen mode
       * touchHold event
       * Cascading Font: https://github.com/ericdrowell/KineticJS/issues/560
+      * Minification friendly code: https://github.com/ericdrowell/KineticJS/issues/331
