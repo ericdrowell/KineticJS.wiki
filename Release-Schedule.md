@@ -124,3 +124,4 @@
       * true multi touch
       * full screen mode
       * touchHold event
+      * Cascading Font: https://github.com/ericdrowell/KineticJS/issues/560
