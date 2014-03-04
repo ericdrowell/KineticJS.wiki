@@ -14,6 +14,7 @@
       * `isRunning` function for `Sprite`
       * optional filter function for `getChildren` method
    * Pending
+      * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
       * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
