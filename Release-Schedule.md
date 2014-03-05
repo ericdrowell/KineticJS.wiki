@@ -42,6 +42,7 @@
       * replace tension with interpolation
       * support rgba with util color getter
       * new HSVcolor components
+      * docs overview section
       
 ## Eventually
    * Pending
