@@ -14,10 +14,8 @@
       * `isRunning` function for `Sprite`
       * optional filter function for `getChildren` method
    * Pending
-      * support both rotation() and rotationDeg
       * verify that tween.play() multiple times does not generate multiple tweens
-      * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
-      * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
+      * create new FastLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
@@ -26,7 +24,9 @@
 
 ## 5.0.3 Late Apr 2014
    * Pending
-      * create new FastLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
+      * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
+      * support both rotation() and rotationDeg
+      * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
       * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
       * shape.size() doesn't work.  overloader is probably not hooked up.
       * it's not possible to define custom filters because of the Node dependency order issue https://github.com/ericdrowell/KineticJS/issues/796#issuecomment-34138750  Need to come up with a clean way to solve this. 
