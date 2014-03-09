@@ -1,4 +1,6 @@
 ## 5.0.2 Late Mar 2014
+   * New Features
+      * new FastLayer for ultra fast rendering.  If you don't need node nesting, mouse and touch interactions, or event pub/sub, you should use FastLayer instead of Layer to create your layers.  It renders about 2x faster than normal layers.
    * Bug Fixes
       * when users have a browser zoom not equal to 100%, the stage now renders correctly
       * drag and drop on Android now works much better
@@ -15,9 +17,7 @@
       * optional filter function for `getChildren` method
    * Pending
       * verify that tween.play() multiple times does not generate multiple tweens
-      * create new FastLayer for ultra fast performance.  No nesting, no events.  Just pure pixel pushing.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
-      * rethink transformsEnabled property https://github.com/ericdrowell/KineticJS/issues/746
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * investigate out of sync tween behavior of clown lab
       * size() doesn't work
