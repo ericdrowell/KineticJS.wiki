@@ -21,6 +21,7 @@
       * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
       * investigate out of sync tween behavior of clown lab
       * size() doesn't work
+      * opacity doesn't affect cached shapes https://github.com/ericdrowell/KineticJS/issues/847
 
 ## 5.0.3 Late Apr 2014
    * Pending
