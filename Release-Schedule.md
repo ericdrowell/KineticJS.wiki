@@ -1,4 +1,4 @@
-## 5.0.2 Late Mar 2014
+## 5.1.0 Late Mar 2014
    * New Features
       * new FastLayer for ultra fast rendering.  If you don't need node nesting, mouse and touch interactions, or event pub/sub, you should use FastLayer instead of Layer to create your layers.  It renders about 2x faster than normal layers.
    * Bug Fixes
@@ -23,7 +23,7 @@
       * size() doesn't work
       * opacity doesn't affect cached shapes https://github.com/ericdrowell/KineticJS/issues/847
 
-## 5.0.3 Late Apr 2014
+## 5.1.1 Late Apr 2014
    * Pending
       * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
       * support both rotation() and rotationDeg
