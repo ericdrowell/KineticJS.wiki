@@ -7,6 +7,7 @@
       * Fix memory leak on stage destroy
       * hasShadow now works correctly after setting shadowEnabled attribute
       * clone method doesn't clone id attribute
+      * you can clone stage. New container will be automaticaly create, but not added to page.
    * Enhancements
       * Animations are now much much smoother.  Made several optimizations in the Animation class.
       * improved mobile drag and drop performance
@@ -15,6 +16,8 @@
       * Experimental NodeJS support
       * `isRunning` function for `Sprite`
       * optional filter function for `getChildren` method
+      * add multiple children to container at once: `layer.add(rect, circle, group)`
+      * `add` works as `moveTo` if node already has parent container
    * Pending
       * verify that tween.play() multiple times does not generate multiple tweens
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
@@ -52,7 +55,6 @@
       * unit test for https://github.com/ericdrowell/KineticJS/pull/676
       * new distortion transform based on https://github.com/ericdrowell/KineticJS/pull/514
       * unit test for filter applied to image with set width and height https://github.com/ericdrowell/KineticJS/commit/0c38e3cf391e80195af29bc2b75e3e967748c62b
-      * node.js support https://github.com/ericdrowell/KineticJS/pulls?direction=asc&page=1&sort=created&state=open
       * create unit test for toJSON change https://github.com/ericdrowell/KineticJS/pull/661
       * clipping regions + shadows causes JS error https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * remove animation._handleAnimation.  make sure only one RAF is active at a time.
@@ -61,9 +63,6 @@
       * need to support id arrays for clone use case.
       * Animations should hook into clip region.  https://github.com/hugo-agbonon/KineticJS/commit/28856e7ba739cb5058466b1169e72d6f54926764
       * when dragging and dropping, render the hit graph, but do not fire mouse events.  This enables people to write custom collision detection algos.  Also, it is currently not possible to detect mouse events on shapes that are animating 
-      * multi touch causes js error https://github.com/ericdrowell/KineticJS/issues/449
-      * jsdom support (easy change) https://github.com/ericdrowell/KineticJS/pull/190
-      * add() should work like moveTo() if the node has already been added to stage  https://github.com/ericdrowell/KineticJS/issues/426 https://github.com/ericdrowell/KineticJS/issues/434
       * if cropping an image, auto set width and height if width and height aren't set.  Otherwise, the image width and height is defaulted to the original image width and height
       * need a public node.setTransform() method, and possibly also a node.setAbsoluteTransform() method https://github.com/ericdrowell/KineticJS/pull/566
       * mouse events don't work with strokeScaleEnabled https://github.com/ericdrowell/KineticJS/issues/530
@@ -75,7 +74,6 @@
       * moveTo() needs to reassign animation nodes
       * circle radius of zero still renders https://github.com/ericdrowell/KineticJS/issues/372
       * destroy() needs to also remove event handlers etc.
-      * stage.clone() doesn't work correctly https://github.com/ericdrowell/KineticJS/issues/707
       * ability to access a node's tweens.  Maybe even support tween selectors.
       * create special animation mechanism when the layer only contains sprites https://github.com/ericdrowell/KineticJS/issues/700
       * Kinetic.Text() with no config throws exception
@@ -88,7 +86,6 @@
       * fill pattern which is offset and has no-repeat option has distorted edges.   https://github.com/ericdrowell/KineticJS/issues/277#issuecomment-13536935
       * event object continues to bubble past the canvas when cancelBubble = true
       * animations keep running after changing tabs https://github.com/ericdrowell/KineticJS/issues/179
-      * JS error when dragging from one stage into another stage
       * auto handle listening = true/false for performance https://github.com/ericdrowell/KineticJS/issues/483#issuecomment-18832158
       * would be cool if the custom hit region could use Kinetic.Shapes so you don't have to simulate them.  
         example use case: draw a line that's 1 px thick, but draw a hit graph thats 5px thick 
@@ -107,7 +104,6 @@
       * rect rounded corners can accept an array.  images should also be able to use rounded corners
       * Label corner radius
       * Anchor plugin
-      * nodejs support
       * new Glow filter
       * Text gradients and patterns
       * take a second look at extend() https://github.com/ericdrowell/KineticJS/pull/497
@@ -122,17 +118,14 @@
       * investigate applying opacity at container and shape level, rather than just the shape level with abs opacity.  This will enable better grouping opacity support
       * stroke patterns and gradients just like fill.  Also need to update stroke tutorial with color stroke, pattern stroke, and dashed stroke 
       * text path drag and drop
-      * toDataURL() needs to handle case where no layer has been added https://github.com/ericdrowell/KineticJS/pull/159
       * create memory test page and make sure that node removal reduces memory footprint
       * enhance AMD support by wrapping entire Kinetic namespace in define()
-      * getChildren should have some filtering smarts https://github.com/ericdrowell/KineticJS/issues/313
       * events, and drag and drop no longer works when container element is scaled with CSS3
       * new once() method
       * ability to blend shapes together, i.e. composites such as multiply
       * mousewheel click and scroll support   
       * investigate adding stage management methods to the Kinetic namespace											
       * cloak and uncloak methods to hide and show shapes while still listening.  or have a listening type, cloak, ghost, or normal
-      * .add([node1, node2, node3, node4])
       * MSGesture and MSPointer events for IE10
       * true multi touch
       * full screen mode
