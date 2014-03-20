@@ -1,19 +1,15 @@
-                                  + <-- DragAndDrop    
+                                  + <== DragAndDrop    
                                   |
-     Node <-- + <-- Animation <-- + <-- Tween
+     Node <-- + <== Animation <== + <== Tween
               |                                                                                       
               + <-- Container <-- + <-- Stage   
               |                   |
-              + <-- Shape         + <-- Layer
-                                  |
-                                  + <-- Group                                                     
+              + <-- Shape         + <-- BaseLayer <-- + <-- Layer
+                                  |                   |
+                                  + <-- Group         + <-- FastLayer                                           
                                                                      
      Canvas <-- + <-- SceneCanvas
                 |
                 + <-- HitCanvas
 
-
-
-
-        
                           
