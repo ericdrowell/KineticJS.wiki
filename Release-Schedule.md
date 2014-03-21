@@ -18,16 +18,14 @@
       * optional filter function for `getChildren` method
       * add multiple children to container at once: `layer.add(rect, circle, group)`
       * `add` works as `moveTo` if node already has parent container
-   * Pending
-      * verify that tween.play() multiple times does not generate multiple tweens
-      * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
-      * multiple tween perf issue https://github.com/ericdrowell/KineticJS/issues/539
-      * investigate out of sync tween behavior of clown lab
-      * size() doesn't work
-      * opacity doesn't affect cached shapes https://github.com/ericdrowell/KineticJS/issues/847
+      * improved performance of starting and stopping multiple tweens at once
+      * `size` method is now overloaded.  You can use it to get or set node sizes
 
 ## 5.1.1 Late Apr 2014
    * Pending
+      * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
+      * investigate out of sync tween behavior of clown lab
+      * opacity doesn't affect cached shapes https://github.com/ericdrowell/KineticJS/issues/847
       * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
       * support both rotation() and rotationDeg
       * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
