@@ -1,6 +1,7 @@
 ## 5.1.0 Late Mar 2014
    * API Changes
       * evt.targetNode has changed to evt.target when using event delegation
+      * the native mouse/touch event object is now referenced by the evt key in the Kinetic event object.  i.e., if you want to access the mouse x position relative to the entire page, you would do this: shape.on('mousemove', function(evt) { var mouseX = evt.evt.clientX});
    * New Features
       * new FastLayer for ultra fast rendering.  If you don't need node nesting, mouse and touch interactions, or event pub/sub, you should use FastLayer instead of Layer to create your layers.  It renders about 2x faster than normal layers.
       * Now passing a Kinetic event object to event handlers which contains a target, type, and evt key that points to the native event object
