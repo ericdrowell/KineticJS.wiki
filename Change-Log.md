@@ -1,4 +1,4 @@
-## 5.0.2 Mar 26 2014 (Current)
+## 5.1.0 Mar 27 2014 (Current)
    * API Changes
       * evt.targetNode has changed to evt.target when using event delegation
       * the native mouse/touch event object is now referenced by the evt key in the Kinetic event object.  i.e., if you want to access the mouse x position relative to the entire page, you would do this: shape.on('mousemove', function(evt) { var mouseX = evt.evt.clientX});
