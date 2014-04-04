@@ -14,6 +14,7 @@
       * if line points are undefined, you get a js error
 
 ## 5.1.1 Late June 2014
+   * Pending
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * text defaults are pretty terrible.  Should default to black color, etc.
       * provide config option to only apply shadows to the fill, and to apply opacity to both fill and stroke without the buffer canvas, for perf reasons.
