@@ -1,4 +1,4 @@
-## 5.1.1 Late May 2014
+## 5.1.1 Mid August 2014
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
@@ -13,7 +13,7 @@
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * if line points are undefined, you get a js error
 
-## 5.1.1 Late June 2014
+## 5.1.1 Late September 2014
    * Pending
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * text defaults are pretty terrible.  Should default to black color, etc.
