@@ -13,7 +13,7 @@
       * pixel ratio issue with cache https://github.com/ericdrowell/KineticJS/issues/750
       * if line points are undefined, you get a js error
 
-## 5.1.1 Late September 2014
+## 5.1.2 Late September 2014
    * Pending
       * drag and drop layer issues.  high priority https://github.com/ericdrowell/KineticJS/issues/404#issuecomment-23283575
       * text defaults are pretty terrible.  Should default to black color, etc.
