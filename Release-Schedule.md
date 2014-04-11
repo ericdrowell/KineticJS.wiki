@@ -1,4 +1,7 @@
 ## 5.1.1 Mid August 2014
+   * Bug Fixes
+      * Correct stage resizing with FastLayer
+      * `batchDraw` method for FastLayer
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
