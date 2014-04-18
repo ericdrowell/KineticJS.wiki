@@ -2,6 +2,8 @@
    * Bug Fixes
       * Correct stage resizing with FastLayer
       * `batchDraw` method for FastLayer
+   * Enhancements
+      * npm package. See https://github.com/ericdrowell/KineticJS#installation
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
