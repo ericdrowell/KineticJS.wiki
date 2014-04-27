@@ -1,7 +1,8 @@
 ## 5.1.1 Mid August 2014
    * Bug Fixes
-      * Correct stage resizing with FastLayer
-      * `batchDraw` method for FastLayer
+      * Correct stage resizing with `FastLayer`
+      * `batchDraw` method for `FastLayer`
+      * Correct mouseover/mouseout/mouseenter/mouseleave events for groups
    * Enhancements
       * npm package. See https://github.com/ericdrowell/KineticJS#installation
    * Pending
