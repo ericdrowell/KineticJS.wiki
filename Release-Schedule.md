@@ -5,6 +5,7 @@
       * Correct mouseover/mouseout/mouseenter/mouseleave events for groups
    * Enhancements
       * npm package. See https://github.com/ericdrowell/KineticJS#installation
+      * much better dragging performance
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
