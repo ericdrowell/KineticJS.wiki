@@ -81,4 +81,4 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 
 ## Links
 
-Please visit the [Home Page](http://kineticjs.com/) for all links you could ever want.
+Please visit the [Home Page](http://kineticjs.com/) for all links you could ever want. Also look at [this community resource](https://github.com/lavrton/kineticjs-tips-and-tools).
