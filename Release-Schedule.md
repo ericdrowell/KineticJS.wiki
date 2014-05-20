@@ -3,9 +3,14 @@
       * Correct stage resizing with `FastLayer`
       * `batchDraw` method for `FastLayer`
       * Correct mouseover/mouseout/mouseenter/mouseleave events for groups
+      * cache node before adding to layer
    * Enhancements
       * npm package. See https://github.com/ericdrowell/KineticJS#installation
       * much better dragging performance
+      * `browserify` support
+      * applying opacity to cached node
+      * remove all events with `node.off()`
+      * mouse dragging only with left button
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
