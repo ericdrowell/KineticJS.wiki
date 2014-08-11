@@ -11,12 +11,12 @@
       * applying opacity to cached node
       * remove all events with `node.off()`
       * mouse dragging only with left button
+      * opacity now affect cached shapes
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * investigate out of sync tween behavior of clown lab
       * smart changing `width`, `height`, `radius` attrs. https://github.com/ericdrowell/KineticJS/issues/987
-      * opacity doesn't affect cached shapes https://github.com/ericdrowell/KineticJS/issues/847
       * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
       * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
       * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
