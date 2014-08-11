@@ -17,6 +17,7 @@
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * investigate out of sync tween behavior of clown lab
       * smart changing `width`, `height`, `radius` attrs. https://github.com/ericdrowell/KineticJS/issues/987
+      * change layer while dragging. https://github.com/ericdrowell/KineticJS/issues/601#issuecomment-51738000
       * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
       * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
       * add array handler builders to Util class for Line and Sprite.  Kinetic.Util.addPointsHandlers(Kinetic.Line);
