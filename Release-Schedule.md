@@ -12,11 +12,13 @@
       * remove all events with `node.off()`
       * mouse dragging only with left button
       * opacity now affect cached shapes
+      * Label corner radius
+      * smart changing `width`, `height`, `radius` attrs for circle, start, ellipse, ring.
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
       * investigate out of sync tween behavior of clown lab
-      * smart changing `width`, `height`, `radius` attrs. https://github.com/ericdrowell/KineticJS/issues/987
+      
       * change layer while dragging. https://github.com/ericdrowell/KineticJS/issues/601#issuecomment-51738000
       * node.fire('foo.bar') does not work if you fire an event with a namespace.  this hsould trigger node.on('foo'), node.on('foo.bar'), and node.on('.bar');
       * layer.show() hide() causes mouseout and contentMouseout events.  maybe we shouldn't physically remove the layer from the dom (maybe try visibility hidden instead)
@@ -96,7 +98,6 @@ https://github.com/ericdrowell/KineticJS/issues/620#issuecomment-25640920
       * auto shape caching?  requires a getWidth() and getHeight() to crop the image
       * investigate custom fonts
       * rect rounded corners can accept an array.  images should also be able to use rounded corners
-      * Label corner radius
       * Anchor plugin
       * new Glow filter
       * Text gradients and patterns
