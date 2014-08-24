@@ -58,6 +58,7 @@ Once you have a stage set up with layers and shapes, you can bind event listener
 * mouseenter
 * mouseleave
 * mousemove
+* mousewheel
 * click
 * dblclick
 * touchstart
