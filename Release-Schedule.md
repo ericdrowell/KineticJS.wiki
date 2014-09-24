@@ -15,7 +15,8 @@
       * Label corner radius
       * smart changing `width`, `height`, `radius` attrs for circle, start, ellipse, ring.
       * `mousewheel` support. Thanks [@vmichnowicz](https://github.com/vmichnowicz)
-      *  new Arrow plugin
+      * new Arrow plugin
+      * multiple names: `node.name('foo bar'); container.find('.foo');` (thanks [@mattslocum](https://github.com/mattslocum))
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
