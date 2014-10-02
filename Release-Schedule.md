@@ -4,6 +4,7 @@
       * `batchDraw` method for `FastLayer`
       * Correct mouseover/mouseout/mouseenter/mouseleave events for groups
       * cache node before adding to layer
+      * `intersects` function now works for shapes with shadow
    * Enhancements
       * npm package. See https://github.com/ericdrowell/KineticJS#installation
       * much better dragging performance
