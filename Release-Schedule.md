@@ -18,6 +18,7 @@
       * `mousewheel` support. Thanks [@vmichnowicz](https://github.com/vmichnowicz)
       * new Arrow plugin
       * multiple names: `node.name('foo bar'); container.find('.foo');` (thanks [@mattslocum](https://github.com/mattslocum))
+      * `Container.findOne()` method. (thanks [@pronebird](https://github.com/pronebird))
    * Pending
       * reinvestigate tween and animation performance.  Sometimes it still looks jerky.
       * for attrs that require a width and height, or x and y, enable overloaded for these cases only.
