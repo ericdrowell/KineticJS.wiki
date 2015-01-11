@@ -1,3 +1,5 @@
+The project if forked to new repo: [https://github.com/lavrton/KineticJS](https://github.com/lavrton/KineticJS)
+
 Documentation on KinetcsJS.com is no longer maintained, but you can find it here 
 [agavestorm.com/kineticjs](http://agavestorm.com/kineticjs)
 
